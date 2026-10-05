@@ -1,7 +1,8 @@
 # BFG corrective-replicator simulation
 
-**Project:** Error correction and adaptive search in rugged fitness landscapes
+**Project:** A corrective constraint increases multi-target attainment under finite adaptive search
 **Authors:** Matthew E. Brashears, Eric Gladstone, Jose Ferrer
+**Data:** https://doi.org/10.17605/OSF.IO/K2PH7
 
 A simulation study of error correction in evolving replicator populations. A population of textual
 replicators (English sentences) mutates and reproduces while evolving toward target sentences that
@@ -11,12 +12,17 @@ correction affects adaptation.
 
 The work has two parts:
 
-- **Single-peak (replication).** Reproduces the earlier result that correction speeds convergence to a
-  single peak and buffers a population against mutational degradation. Interactive HTML/JavaScript builds
+- **Single-peak (replication).** Reproduces, with the current implementation, the single-peak result
+  from the authors' earlier unpublished Java model: correction speeds convergence to a single peak and
+  buffers a population against mutational degradation. Interactive HTML/JavaScript builds
   are in `simulation/`; the replication notebooks are in `analysis/`.
 - **Multi-peak (new).** Replaces global selection with per-peak retention so a population can occupy
-  several peaks at once, then asks whether correction increases how many peaks a population reaches and
-  settles to completion. It does, and the advantage holds as the peaks are moved apart. The multi-peak
+  several peaks at once, then asks whether correction increases how many distinct targets a population
+  reaches exactly within a finite search horizon. It does: correction more than doubles the mean number
+  of targets reached within 500 generations. Extended runs show that much of this advantage reflects
+  faster attainment rather than an established increase in long-run coverage, and the advantage is
+  smaller when the targets are more widely spaced. It depends on the corrector's dictionary preserving the
+  words the targets require; when those words are removed, correction becomes harmful. The multi-peak
   model is `analysis/bfg_stage2.py` with the harnesses and analysis scripts alongside it.
 
 ---
@@ -30,6 +36,10 @@ The work has two parts:
 | Run multi-peak experiments | `analysis/run_stage2.py` (and the `run_*.sh` drivers) |
 | Regenerate the figures | `analysis/make_pub_figures.py`, `analysis/make_schematic.py` |
 | Audit the reported numbers | `analysis/audit_recompute.py` |
+| Robustness analyses (extended horizon, replicated landscapes, colonization criterion, correction threshold) | `analysis/analyze_robustness.py` |
+| Codebook (dictionary) ablation | `analysis/analyze_dict_ablation.py` |
+| Fitness-gated correction | `analysis/analyze_gate.py` |
+| Single-peak baseline figure | `analysis/make_fig2_baseline.py` |
 | Mutation-pool sensitivity check | `analysis/pool_sensitivity.py` (data in `data/pool_sensitivity/`) |
 | Session history and decisions | `docs/BFG_Dev_Log.md` |
 | Audit report | `docs/BFG_Audit_Jul9.md` |
@@ -56,8 +66,21 @@ current code and are reported with standard errors.
 ### Data
 
 To keep the repository lean, `data/` here contains the **manifests and per-run summary CSVs** for each
-experiment, which reproduce every reported number and figure given the code. The full
-**per-generation** output is deposited on the Open Science Framework at https://doi.org/10.17605/OSF.IO/K2PH7.
+experiment, which reproduce the run-level results (targets reached, colonization, final fitness) given the
+code. The full **per-generation** output, needed for the time-course analyses (for example the extended
+horizon and best-fitness trajectories), is deposited on the Open Science Framework at
+https://doi.org/10.17605/OSF.IO/K2PH7 in two archives:
+
+- `bfg_full_data.zip` (July 2026): the core multi-peak runs, distance ladder, niche capacity, disruption,
+  and the exploratory Stage 3/4 runs. Contains `DATA_DICTIONARY.md`.
+- `bfg_additional_data_2026-10.zip` (October 2026): the single-peak baseline (`stage1_baseline`),
+  extended horizon (`asymptotic`), replicated landscapes (`multiland`), codebook ablation
+  (`dict_ablation`, `dict_ablation_relaxed`), fitness-gated correction (`gate_*`, `nogate_check2`),
+  relaxed colonization (`colon_*`), and correction threshold (`simthresh_*`). Contains a README mapping
+  each folder to its figure and script, and MD5 checksums.
+
+Unzip both into the repository root so that the per-generation files sit alongside the summaries in
+`data/<experiment>/`.
 
 ---
 
@@ -79,11 +102,11 @@ The simulation follows a five-component loop each generation:
 | Correction similarity threshold | 0.80 |
 | Mutation rate multipliers | 0.25, 0.5, 1.0, 1.5 |
 | Children per parent | 10 |
-| Max generations | 500 (extended for the disruption experiment) |
+| Max generations | 500 (1,500 for the extended-horizon analysis; longer windows for the disruption experiment) |
 | Exit (exact-match) fitness | 0.99999 |
 | Seeds | 16 |
 | Targets | 100 sentences |
-| Dictionary | 110,879 words (plus target words) |
+| Dictionary | 110,879 words (all target words already present; none added) |
 
 ### Mutation
 
@@ -148,15 +171,16 @@ developed. The table below lists where this implementation deviates from it.
 
 ## Dictionary
 
-110,879 words: a base English dictionary supplemented with all words appearing in the 100 target
-sentences. In the interactive builds it is stored as a gzip-compressed, base64-encoded string with a
+110,879 words: a general English dictionary. All 633 distinct words in the 100 target sentences are
+already present in it, so no words were added (the original Java implementation added the target words at
+load time; for this target set the resulting codebook is identical). In the interactive builds it is stored as a gzip-compressed, base64-encoded string with a
 trigram index built at load time.
 
 ## Citation and license
 
-`[AUTHORS: add a CITATION.cff once the citation form is final, and a LICENSE. MIT for code and CC-BY-4.0
-for text and figures are common choices.]`
+Citation metadata is in `CITATION.cff` (GitHub's "Cite this repository"). Code and data are released
+under CC0 1.0 (see `LICENSE`). The data deposit is https://doi.org/10.17605/OSF.IO/K2PH7.
 
 ---
 
-*Export refreshed July 10, 2026.*
+*Export refreshed October 5, 2026.*

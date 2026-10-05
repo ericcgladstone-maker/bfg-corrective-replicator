@@ -20,6 +20,15 @@ folder.
 - **July 10, 2026 — major refresh (multi-peak work).** Added the entire Stage 2 multi-peak model,
   experiments, analysis, and publication figures. The prior export (April/May) held only the single-peak
   replication. See below for what was added and the data policy.
+- **October 5, 2026: alignment with the npj Complexity submission.** `README.md` and `CITATION.cff`
+  were rewritten to match the manuscript's claims: finite-horizon attainment, not broader or settled
+  coverage. The single-peak result is described as the authors' earlier unpublished work. The
+  dictionary description was corrected (no target words were added), ORCIDs were filled in, and
+  keywords were aligned with the manuscript. Manifests and per-run summaries were added (copied from the
+  canonical `data/`) for the robustness, codebook-ablation, gating, and baseline runs: `asymptotic`,
+  `multiland`, `dict_ablation*`, `gate_*`, `nogate_check2`, `colon_*`, `simthresh_*`, and
+  `stage1_baseline` (manifest plus its per-generation file, following the `v5`/`v6` precedent). The
+  per-generation data for these runs are on OSF in `bfg_additional_data_2026-10.zip`.
 
 ## What was copied (current)
 

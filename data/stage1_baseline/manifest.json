@@ -1,0 +1,22 @@
+{
+  "design": "single-peak baseline (Stage 1, global top-N reaper), full target environment",
+  "scalars": [
+    0.25,
+    0.5,
+    1.0,
+    1.5
+  ],
+  "ecm": [
+    0,
+    1
+  ],
+  "reps": 20,
+  "pop_size": 1000,
+  "n_children": 10,
+  "max_generations": 500,
+  "n_targets": 100,
+  "n_seeds": 16,
+  "bfg_stage2_md5": "da0c3832aca5a80524ad09c47f452ac3",
+  "total_runs": 160,
+  "data_source": "BFG_Simulation_v6.ipynb (canonical dict/targets/seeds)"
+}
