@@ -199,7 +199,7 @@ with the configuration, seeds, and MD5 hashes of the code that produced it.
 | `revision_RSOS_2026-12_iter5/code/` | All revision code: run harnesses (`run_iter2.py`, `run_iter4.py`, `run_iter5.py`), variant wrappers (`bfg_iter2.py`, `bfg_iter5.py`), block definitions, validation tests, analysis and figure scripts |
 | `revision_RSOS_2026-12_iter5/data/` | Per-run summaries, per-generation records, and manifests for every revision experiment (see table below) |
 | `revision_RSOS_2026-12_iter5/outputs/` | Analysis results (JSON) behind the reported estimates |
-| `revision_RSOS_2026-12_iter5/plans/` | Dated plans, prespecification records, and addenda for the later experiments |
+| `revision_RSOS_2026-12_iter5/plans/` | Dated plans, prespecification records, and addenda for all revision experiments, deposited verbatim: `01_…` (instrumented analyses, ESM S17), `10_…` (restricted correctors, coverage, fitness, target sets, timing, retention, ESM S18), `20_…` to `24_…` (replication and retention, ESM S20), `30_…` to `32_…` (random veto, ESM S21) |
 | `revision_RSOS_2026-12_iter5/figures/` | Figures produced by the revision scripts |
 
 | Data folder | Experiment | Analysis script |
