@@ -1,0 +1,21 @@
+{
+ "block": "P0",
+ "n_jobs": 120,
+ "code_md5": {
+  "bfg_stage2.py": "da0c3832aca5a80524ad09c47f452ac3",
+  "bfg_iter2.py": "f3423feadbaeee04bb4a7944f2d64b30",
+  "run_iter2.py": "8919614c2c451ab9a3f4f579890605f7",
+  "blocks.py": "0c7759ea4b7387d53b4bcd0400225abd",
+  "fastcorrect.py": "d8c3012f89b357284cfcf2078b6e589c",
+  "fast_corrector": true
+ },
+ "started": "2026-12-11 23:43:44 EST",
+ "similarity_threshold": 0.8,
+ "fixed": {
+  "slots_per_peak": 10,
+  "valley_capacity": 200,
+  "valley_reaper": "top_fitness",
+  "children_per_parent": 10,
+  "exit_fitness": 0.99999
+ }
+}

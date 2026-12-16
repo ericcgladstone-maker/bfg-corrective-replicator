@@ -1,0 +1,121 @@
+run_id,arm,mutation_scalar,use_ecm,selection,corrector,dict_fraction,dict_draw,dict_words,seed_run_id,seed,generations_run,final_peaks_colonized,per_peak_convergence,colonization_source,offspring_total,offspring_changed_by_corrector,offspring_with_eligible_nonword,seconds
+s0.5_ecm0_top_fitness_vc200_sl10_00,a1_instrumented,0.5,0,niche,dictionary,1.0,,110879,s0.5_ecm0_top_fitness_vc200_sl10_00,1654239700,500,1,"{""3"": 378}","{""3"": ""valley""}",1246760,0,0,51.3
+s1.0_ecm0_top_fitness_vc200_sl10_01,a1_instrumented,1.0,0,niche,dictionary,1.0,,110879,s1.0_ecm0_top_fitness_vc200_sl10_01,1452574005,500,1,"{""1"": 372}","{""1"": ""valley""}",1246760,0,0,57.9
+s1.0_ecm0_top_fitness_vc200_sl10_00,a1_instrumented,1.0,0,niche,dictionary,1.0,,110879,s1.0_ecm0_top_fitness_vc200_sl10_00,2798237039,500,0,{},{},1246760,0,0,58.3
+s1.5_ecm0_top_fitness_vc200_sl10_00,a1_instrumented,1.5,0,niche,dictionary,1.0,,110879,s1.5_ecm0_top_fitness_vc200_sl10_00,4071983269,500,0,{},{},1246760,0,0,61.4
+s0.5_ecm0_top_fitness_vc200_sl10_01,a1_instrumented,0.5,0,niche,dictionary,1.0,,110879,s0.5_ecm0_top_fitness_vc200_sl10_01,519564556,500,0,{},{},1246760,0,0,48.9
+s1.5_ecm0_top_fitness_vc200_sl10_01,a1_instrumented,1.5,0,niche,dictionary,1.0,,110879,s1.5_ecm0_top_fitness_vc200_sl10_01,3893692937,500,0,{},{},1246760,0,0,61.2
+s0.5_ecm1_top_fitness_vc200_sl10_00,a1_instrumented,0.5,1,niche,dictionary,1.0,,110879,s0.5_ecm1_top_fitness_vc200_sl10_00,2802372092,500,2,"{""2"": 171, ""1"": 409}","{""2"": ""valley"", ""1"": ""in_situ""}",1246760,257448,821476,139.8
+s1.0_ecm0_top_fitness_vc200_sl10_02,a1_instrumented,1.0,0,niche,dictionary,1.0,,110879,s1.0_ecm0_top_fitness_vc200_sl10_02,31739773,500,1,"{""1"": 221}","{""1"": ""valley""}",1246760,0,0,50.4
+s0.5_ecm1_top_fitness_vc200_sl10_01,a1_instrumented,0.5,1,niche,dictionary,1.0,,110879,s0.5_ecm1_top_fitness_vc200_sl10_01,3999235960,500,1,"{""2"": 162}","{""2"": ""valley""}",1246760,253612,800681,145.1
+s0.5_ecm0_top_fitness_vc200_sl10_02,a1_instrumented,0.5,0,niche,dictionary,1.0,,110879,s0.5_ecm0_top_fitness_vc200_sl10_02,3363640312,500,0,{},{},1246760,0,0,50.6
+s1.0_ecm1_top_fitness_vc200_sl10_00,a1_instrumented,1.0,1,niche,dictionary,1.0,,110879,s1.0_ecm1_top_fitness_vc200_sl10_00,1539021094,500,1,"{""4"": 422}","{""4"": ""in_situ""}",1246760,440455,1031356,248.6
+s1.0_ecm1_top_fitness_vc200_sl10_01,a1_instrumented,1.0,1,niche,dictionary,1.0,,110879,s1.0_ecm1_top_fitness_vc200_sl10_01,2054898212,500,1,"{""2"": 178}","{""2"": ""valley""}",1246760,445676,1045402,271.6
+s0.5_ecm1_top_fitness_vc200_sl10_02,a1_instrumented,0.5,1,niche,dictionary,1.0,,110879,s0.5_ecm1_top_fitness_vc200_sl10_02,456617161,500,1,"{""2"": 154}","{""2"": ""in_situ""}",1246760,245503,810157,138.1
+s1.5_ecm0_top_fitness_vc200_sl10_02,a1_instrumented,1.5,0,niche,dictionary,1.0,,110879,s1.5_ecm0_top_fitness_vc200_sl10_02,3597638767,500,0,{},{},1246760,0,0,63.5
+s1.0_ecm0_top_fitness_vc200_sl10_03,a1_instrumented,1.0,0,niche,dictionary,1.0,,110879,s1.0_ecm0_top_fitness_vc200_sl10_03,1859246334,500,0,{},{},1246760,0,0,60.5
+s0.5_ecm0_top_fitness_vc200_sl10_03,a1_instrumented,0.5,0,niche,dictionary,1.0,,110879,s0.5_ecm0_top_fitness_vc200_sl10_03,3746591540,500,2,"{""2"": 169, ""1"": 380}","{""2"": ""valley"", ""1"": ""in_situ""}",1246760,0,0,50.8
+s1.0_ecm1_top_fitness_vc200_sl10_02,a1_instrumented,1.0,1,niche,dictionary,1.0,,110879,s1.0_ecm1_top_fitness_vc200_sl10_02,2630884489,500,0,{},{},1246760,404779,1007670,257.7
+s1.5_ecm0_top_fitness_vc200_sl10_03,a1_instrumented,1.5,0,niche,dictionary,1.0,,110879,s1.5_ecm0_top_fitness_vc200_sl10_03,1110857988,500,0,{},{},1246760,0,0,59.5
+s0.5_ecm1_top_fitness_vc200_sl10_03,a1_instrumented,0.5,1,niche,dictionary,1.0,,110879,s0.5_ecm1_top_fitness_vc200_sl10_03,3795121732,500,1,"{""3"": 300}","{""3"": ""in_situ""}",1246760,263607,784425,131.9
+s1.0_ecm0_top_fitness_vc200_sl10_04,a1_instrumented,1.0,0,niche,dictionary,1.0,,110879,s1.0_ecm0_top_fitness_vc200_sl10_04,1185278457,500,0,{},{},1246760,0,0,66.0
+s0.5_ecm0_top_fitness_vc200_sl10_04,a1_instrumented,0.5,0,niche,dictionary,1.0,,110879,s0.5_ecm0_top_fitness_vc200_sl10_04,597154218,500,1,"{""2"": 140}","{""2"": ""valley""}",1246760,0,0,58.4
+s0.5_ecm1_top_fitness_vc200_sl10_04,a1_instrumented,0.5,1,niche,dictionary,1.0,,110879,s0.5_ecm1_top_fitness_vc200_sl10_04,4124115284,500,0,{},{},1246760,242628,800291,152.7
+s1.5_ecm1_top_fitness_vc200_sl10_01,a1_instrumented,1.5,1,niche,dictionary,1.0,,110879,s1.5_ecm1_top_fitness_vc200_sl10_01,2315686448,500,1,"{""1"": 232}","{""1"": ""valley""}",1246760,593281,1143702,534.1
+s1.0_ecm1_top_fitness_vc200_sl10_03,a1_instrumented,1.0,1,niche,dictionary,1.0,,110879,s1.0_ecm1_top_fitness_vc200_sl10_03,3347769623,500,1,"{""1"": 123}","{""1"": ""valley""}",1246760,553117,1013668,355.6
+s1.5_ecm1_top_fitness_vc200_sl10_00,a1_instrumented,1.5,1,niche,dictionary,1.0,,110879,s1.5_ecm1_top_fitness_vc200_sl10_00,636658505,500,1,"{""1"": 180}","{""1"": ""valley""}",1246760,707154,1120355,617.1
+s1.5_ecm0_top_fitness_vc200_sl10_04,a1_instrumented,1.5,0,niche,dictionary,1.0,,110879,s1.5_ecm0_top_fitness_vc200_sl10_04,1290096738,500,0,{},{},1246760,0,0,61.9
+s1.0_ecm0_top_fitness_vc200_sl10_05,a1_instrumented,1.0,0,niche,dictionary,1.0,,110879,s1.0_ecm0_top_fitness_vc200_sl10_05,2568755484,500,0,{},{},1246760,0,0,52.3
+s1.0_ecm1_top_fitness_vc200_sl10_04,a1_instrumented,1.0,1,niche,dictionary,1.0,,110879,s1.0_ecm1_top_fitness_vc200_sl10_04,791103370,500,1,"{""1"": 264}","{""1"": ""in_situ""}",1246760,470419,996576,299.7
+s0.5_ecm0_top_fitness_vc200_sl10_05,a1_instrumented,0.5,0,niche,dictionary,1.0,,110879,s0.5_ecm0_top_fitness_vc200_sl10_05,2840003069,500,1,"{""2"": 199}","{""2"": ""valley""}",1246760,0,0,43.6
+s1.5_ecm0_top_fitness_vc200_sl10_05,a1_instrumented,1.5,0,niche,dictionary,1.0,,110879,s1.5_ecm0_top_fitness_vc200_sl10_05,2586732044,500,1,"{""1"": 386}","{""1"": ""in_situ""}",1246760,0,0,57.4
+s0.5_ecm1_top_fitness_vc200_sl10_05,a1_instrumented,0.5,1,niche,dictionary,1.0,,110879,s0.5_ecm1_top_fitness_vc200_sl10_05,2683555097,500,1,"{""2"": 142}","{""2"": ""valley""}",1246760,256935,830689,125.2
+s1.5_ecm1_top_fitness_vc200_sl10_02,a1_instrumented,1.5,1,niche,dictionary,1.0,,110879,s1.5_ecm1_top_fitness_vc200_sl10_02,3214428036,500,1,"{""1"": 174}","{""1"": ""valley""}",1246760,680833,1113380,554.0
+s1.0_ecm0_top_fitness_vc200_sl10_06,a1_instrumented,1.0,0,niche,dictionary,1.0,,110879,s1.0_ecm0_top_fitness_vc200_sl10_06,393423154,500,1,"{""2"": 236}","{""2"": ""in_situ""}",1246760,0,0,52.6
+s0.5_ecm0_top_fitness_vc200_sl10_06,a1_instrumented,0.5,0,niche,dictionary,1.0,,110879,s0.5_ecm0_top_fitness_vc200_sl10_06,3437059578,500,1,"{""4"": 402}","{""4"": ""valley""}",1246760,0,0,42.9
+s1.0_ecm1_top_fitness_vc200_sl10_05,a1_instrumented,1.0,1,niche,dictionary,1.0,,110879,s1.0_ecm1_top_fitness_vc200_sl10_05,3803136540,500,1,"{""2"": 194}","{""2"": ""valley""}",1246760,421354,1046645,230.7
+s1.5_ecm0_top_fitness_vc200_sl10_06,a1_instrumented,1.5,0,niche,dictionary,1.0,,110879,s1.5_ecm0_top_fitness_vc200_sl10_06,437887197,500,0,{},{},1246760,0,0,52.8
+s0.5_ecm1_top_fitness_vc200_sl10_06,a1_instrumented,0.5,1,niche,dictionary,1.0,,110879,s0.5_ecm1_top_fitness_vc200_sl10_06,2436021044,500,2,"{""1"": 360, ""3"": 488}","{""1"": ""in_situ"", ""3"": ""in_situ""}",1246760,263338,781985,120.5
+s1.5_ecm1_top_fitness_vc200_sl10_03,a1_instrumented,1.5,1,niche,dictionary,1.0,,110879,s1.5_ecm1_top_fitness_vc200_sl10_03,3818727977,500,1,"{""1"": 204}","{""1"": ""valley""}",1246760,686296,1108229,558.5
+s1.0_ecm0_top_fitness_vc200_sl10_07,a1_instrumented,1.0,0,niche,dictionary,1.0,,110879,s1.0_ecm0_top_fitness_vc200_sl10_07,2192311881,500,1,"{""1"": 419}","{""1"": ""valley""}",1246760,0,0,48.4
+s1.5_ecm1_top_fitness_vc200_sl10_04,a1_instrumented,1.5,1,niche,dictionary,1.0,,110879,s1.5_ecm1_top_fitness_vc200_sl10_04,618526000,500,0,{},{},1246760,532206,1158666,374.0
+s0.5_ecm0_top_fitness_vc200_sl10_07,a1_instrumented,0.5,0,niche,dictionary,1.0,,110879,s0.5_ecm0_top_fitness_vc200_sl10_07,1455119870,500,0,{},{},1246760,0,0,40.7
+s1.5_ecm0_top_fitness_vc200_sl10_07,a1_instrumented,1.5,0,niche,dictionary,1.0,,110879,s1.5_ecm0_top_fitness_vc200_sl10_07,3755715515,500,0,{},{},1246760,0,0,53.1
+s1.0_ecm1_top_fitness_vc200_sl10_06,a1_instrumented,1.0,1,niche,dictionary,1.0,,110879,s1.0_ecm1_top_fitness_vc200_sl10_06,2067144928,500,1,"{""0"": 259}","{""0"": ""valley""}",1246760,487123,1114149,282.0
+s0.5_ecm1_top_fitness_vc200_sl10_07,a1_instrumented,0.5,1,niche,dictionary,1.0,,110879,s0.5_ecm1_top_fitness_vc200_sl10_07,2847260397,500,1,"{""1"": 224}","{""1"": ""valley""}",1246760,297668,760236,119.0
+s1.0_ecm0_top_fitness_vc200_sl10_08,a1_instrumented,1.0,0,niche,dictionary,1.0,,110879,s1.0_ecm0_top_fitness_vc200_sl10_08,346485725,500,1,"{""2"": 276}","{""2"": ""valley""}",1246760,0,0,51.5
+s0.5_ecm0_top_fitness_vc200_sl10_08,a1_instrumented,0.5,0,niche,dictionary,1.0,,110879,s0.5_ecm0_top_fitness_vc200_sl10_08,2619657086,500,1,"{""2"": 198}","{""2"": ""valley""}",1246760,0,0,42.4
+s1.0_ecm1_top_fitness_vc200_sl10_07,a1_instrumented,1.0,1,niche,dictionary,1.0,,110879,s1.0_ecm1_top_fitness_vc200_sl10_07,867427826,500,2,"{""2"": 264, ""4"": 448}","{""2"": ""valley"", ""4"": ""in_situ""}",1246760,415338,1068947,225.5
+s1.5_ecm1_top_fitness_vc200_sl10_05,a1_instrumented,1.5,1,niche,dictionary,1.0,,110879,s1.5_ecm1_top_fitness_vc200_sl10_05,2631434250,500,1,"{""1"": 234}","{""1"": ""in_situ""}",1246760,633732,1127365,408.2
+s0.5_ecm1_top_fitness_vc200_sl10_08,a1_instrumented,0.5,1,niche,dictionary,1.0,,110879,s0.5_ecm1_top_fitness_vc200_sl10_08,2850642634,500,1,"{""2"": 162}","{""2"": ""valley""}",1246760,245671,813645,117.8
+s1.5_ecm0_top_fitness_vc200_sl10_08,a1_instrumented,1.5,0,niche,dictionary,1.0,,110879,s1.5_ecm0_top_fitness_vc200_sl10_08,3919210150,500,0,{},{},1246760,0,0,54.0
+s1.5_ecm1_top_fitness_vc200_sl10_06,a1_instrumented,1.5,1,niche,dictionary,1.0,,110879,s1.5_ecm1_top_fitness_vc200_sl10_06,2178729596,500,0,{},{},1246760,596499,1144987,340.1
+s1.0_ecm0_top_fitness_vc200_sl10_09,a1_instrumented,1.0,0,niche,dictionary,1.0,,110879,s1.0_ecm0_top_fitness_vc200_sl10_09,1103451904,500,1,"{""2"": 494}","{""2"": ""valley""}",1246760,0,0,53.4
+s0.5_ecm0_top_fitness_vc200_sl10_09,a1_instrumented,0.5,0,niche,dictionary,1.0,,110879,s0.5_ecm0_top_fitness_vc200_sl10_09,2746049199,500,1,"{""2"": 179}","{""2"": ""valley""}",1246760,0,0,44.1
+s1.0_ecm1_top_fitness_vc200_sl10_08,a1_instrumented,1.0,1,niche,dictionary,1.0,,110879,s1.0_ecm1_top_fitness_vc200_sl10_08,3705529109,500,1,"{""4"": 384}","{""4"": ""valley""}",1246760,461454,1045017,224.9
+s1.5_ecm0_top_fitness_vc200_sl10_09,a1_instrumented,1.5,0,niche,dictionary,1.0,,110879,s1.5_ecm0_top_fitness_vc200_sl10_09,1001428378,500,0,{},{},1246760,0,0,57.5
+s0.5_ecm1_top_fitness_vc200_sl10_09,a1_instrumented,0.5,1,niche,dictionary,1.0,,110879,s0.5_ecm1_top_fitness_vc200_sl10_09,2398627918,500,1,"{""2"": 160}","{""2"": ""valley""}",1246760,257588,837332,125.4
+s1.0_ecm0_top_fitness_vc200_sl10_10,a1_instrumented,1.0,0,niche,dictionary,1.0,,110879,s1.0_ecm0_top_fitness_vc200_sl10_10,827647212,500,1,"{""2"": 235}","{""2"": ""valley""}",1246760,0,0,55.6
+s0.5_ecm0_top_fitness_vc200_sl10_10,a1_instrumented,0.5,0,niche,dictionary,1.0,,110879,s0.5_ecm0_top_fitness_vc200_sl10_10,15864701,500,0,{},{},1246760,0,0,44.2
+s1.5_ecm1_top_fitness_vc200_sl10_07,a1_instrumented,1.5,1,niche,dictionary,1.0,,110879,s1.5_ecm1_top_fitness_vc200_sl10_07,246524137,500,0,{},{},1246760,499682,1187774,384.3
+s1.5_ecm0_top_fitness_vc200_sl10_10,a1_instrumented,1.5,0,niche,dictionary,1.0,,110879,s1.5_ecm0_top_fitness_vc200_sl10_10,2051053502,500,0,{},{},1246760,0,0,52.7
+s0.5_ecm1_top_fitness_vc200_sl10_10,a1_instrumented,0.5,1,niche,dictionary,1.0,,110879,s0.5_ecm1_top_fitness_vc200_sl10_10,3041847452,500,1,"{""1"": 325}","{""1"": ""valley""}",1246760,246892,773795,118.7
+s1.0_ecm1_top_fitness_vc200_sl10_09,a1_instrumented,1.0,1,niche,dictionary,1.0,,110879,s1.0_ecm1_top_fitness_vc200_sl10_09,1531513205,500,2,"{""1"": 325, ""4"": 435}","{""1"": ""in_situ"", ""4"": ""in_situ""}",1246760,445081,1042065,251.7
+s1.0_ecm0_top_fitness_vc200_sl10_11,a1_instrumented,1.0,0,niche,dictionary,1.0,,110879,s1.0_ecm0_top_fitness_vc200_sl10_11,3838297667,500,0,{},{},1246760,0,0,51.7
+s0.5_ecm0_top_fitness_vc200_sl10_11,a1_instrumented,0.5,0,niche,dictionary,1.0,,110879,s0.5_ecm0_top_fitness_vc200_sl10_11,1202037139,500,1,"{""2"": 210}","{""2"": ""valley""}",1246760,0,0,42.1
+s1.5_ecm1_top_fitness_vc200_sl10_08,a1_instrumented,1.5,1,niche,dictionary,1.0,,110879,s1.5_ecm1_top_fitness_vc200_sl10_08,3698899262,500,0,{},{},1246760,495154,1143410,347.9
+s1.0_ecm1_top_fitness_vc200_sl10_10,a1_instrumented,1.0,1,niche,dictionary,1.0,,110879,s1.0_ecm1_top_fitness_vc200_sl10_10,4044639482,500,2,"{""1"": 149, ""3"": 329}","{""1"": ""valley"", ""3"": ""in_situ""}",1246760,484631,1023575,247.9
+s1.5_ecm0_top_fitness_vc200_sl10_11,a1_instrumented,1.5,0,niche,dictionary,1.0,,110879,s1.5_ecm0_top_fitness_vc200_sl10_11,3198882032,500,0,{},{},1246760,0,0,55.5
+s1.0_ecm0_top_fitness_vc200_sl10_12,a1_instrumented,1.0,0,niche,dictionary,1.0,,110879,s1.0_ecm0_top_fitness_vc200_sl10_12,3362797139,500,0,{},{},1246760,0,0,51.3
+s0.5_ecm1_top_fitness_vc200_sl10_11,a1_instrumented,0.5,1,niche,dictionary,1.0,,110879,s0.5_ecm1_top_fitness_vc200_sl10_11,2907932097,500,2,"{""0"": 169, ""2"": 485}","{""0"": ""valley"", ""2"": ""in_situ""}",1246760,309598,906157,156.2
+s0.5_ecm0_top_fitness_vc200_sl10_12,a1_instrumented,0.5,0,niche,dictionary,1.0,,110879,s0.5_ecm0_top_fitness_vc200_sl10_12,2501022229,500,0,{},{},1246760,0,0,41.9
+s1.0_ecm1_top_fitness_vc200_sl10_11,a1_instrumented,1.0,1,niche,dictionary,1.0,,110879,s1.0_ecm1_top_fitness_vc200_sl10_11,2394270540,500,1,"{""1"": 432}","{""1"": ""in_situ""}",1246760,431768,1045909,207.3
+s0.5_ecm1_top_fitness_vc200_sl10_12,a1_instrumented,0.5,1,niche,dictionary,1.0,,110879,s0.5_ecm1_top_fitness_vc200_sl10_12,3050641335,500,1,"{""2"": 179}","{""2"": ""valley""}",1246760,232019,827165,111.7
+s1.5_ecm0_top_fitness_vc200_sl10_12,a1_instrumented,1.5,0,niche,dictionary,1.0,,110879,s1.5_ecm0_top_fitness_vc200_sl10_12,1469505517,500,0,{},{},1246760,0,0,55.3
+s1.5_ecm1_top_fitness_vc200_sl10_09,a1_instrumented,1.5,1,niche,dictionary,1.0,,110879,s1.5_ecm1_top_fitness_vc200_sl10_09,3584300887,500,1,"{""1"": 295}","{""1"": ""valley""}",1246760,683853,1159045,435.8
+s1.0_ecm0_top_fitness_vc200_sl10_13,a1_instrumented,1.0,0,niche,dictionary,1.0,,110879,s1.0_ecm0_top_fitness_vc200_sl10_13,612155240,500,1,"{""2"": 262}","{""2"": ""valley""}",1246760,0,0,51.8
+s1.5_ecm1_top_fitness_vc200_sl10_10,a1_instrumented,1.5,1,niche,dictionary,1.0,,110879,s1.5_ecm1_top_fitness_vc200_sl10_10,723801314,500,1,"{""1"": 350}","{""1"": ""valley""}",1246760,569252,1158264,361.3
+s0.5_ecm0_top_fitness_vc200_sl10_13,a1_instrumented,0.5,0,niche,dictionary,1.0,,110879,s0.5_ecm0_top_fitness_vc200_sl10_13,2523584842,500,1,"{""2"": 161}","{""2"": ""in_situ""}",1246760,0,0,38.8
+s1.5_ecm0_top_fitness_vc200_sl10_13,a1_instrumented,1.5,0,niche,dictionary,1.0,,110879,s1.5_ecm0_top_fitness_vc200_sl10_13,3091952083,500,0,{},{},1246760,0,0,48.7
+s0.5_ecm1_top_fitness_vc200_sl10_13,a1_instrumented,0.5,1,niche,dictionary,1.0,,110879,s0.5_ecm1_top_fitness_vc200_sl10_13,2660308068,500,0,{},{},1246760,240049,806755,105.8
+s1.0_ecm1_top_fitness_vc200_sl10_12,a1_instrumented,1.0,1,niche,dictionary,1.0,,110879,s1.0_ecm1_top_fitness_vc200_sl10_12,2443967394,500,2,"{""0"": 191, ""1"": 277}","{""0"": ""valley"", ""1"": ""in_situ""}",1246760,563598,1050449,300.7
+s1.5_ecm1_top_fitness_vc200_sl10_11,a1_instrumented,1.5,1,niche,dictionary,1.0,,110879,s1.5_ecm1_top_fitness_vc200_sl10_11,3752833589,500,0,{},{},1246760,506957,1130043,326.1
+s1.0_ecm0_top_fitness_vc200_sl10_14,a1_instrumented,1.0,0,niche,dictionary,1.0,,110879,s1.0_ecm0_top_fitness_vc200_sl10_14,199369372,500,1,"{""1"": 319}","{""1"": ""valley""}",1246760,0,0,47.9
+s0.5_ecm0_top_fitness_vc200_sl10_14,a1_instrumented,0.5,0,niche,dictionary,1.0,,110879,s0.5_ecm0_top_fitness_vc200_sl10_14,1718518017,500,0,{},{},1246760,0,0,42.6
+s1.5_ecm0_top_fitness_vc200_sl10_14,a1_instrumented,1.5,0,niche,dictionary,1.0,,110879,s1.5_ecm0_top_fitness_vc200_sl10_14,1472459291,500,0,{},{},1246760,0,0,56.2
+s1.0_ecm1_top_fitness_vc200_sl10_13,a1_instrumented,1.0,1,niche,dictionary,1.0,,110879,s1.0_ecm1_top_fitness_vc200_sl10_13,2105060248,500,1,"{""1"": 229}","{""1"": ""valley""}",1246760,511294,1051573,241.7
+s0.5_ecm1_top_fitness_vc200_sl10_14,a1_instrumented,0.5,1,niche,dictionary,1.0,,110879,s0.5_ecm1_top_fitness_vc200_sl10_14,4240007392,500,0,{},{},1246760,256411,834592,122.8
+s1.0_ecm0_top_fitness_vc200_sl10_15,a1_instrumented,1.0,0,niche,dictionary,1.0,,110879,s1.0_ecm0_top_fitness_vc200_sl10_15,1524424374,500,1,"{""1"": 252}","{""1"": ""valley""}",1246760,0,0,56.0
+s0.5_ecm0_top_fitness_vc200_sl10_15,a1_instrumented,0.5,0,niche,dictionary,1.0,,110879,s0.5_ecm0_top_fitness_vc200_sl10_15,1288131866,500,1,"{""2"": 157}","{""2"": ""valley""}",1246760,0,0,49.9
+s1.0_ecm1_top_fitness_vc200_sl10_14,a1_instrumented,1.0,1,niche,dictionary,1.0,,110879,s1.0_ecm1_top_fitness_vc200_sl10_14,816267067,500,2,"{""2"": 191, ""1"": 259}","{""2"": ""valley"", ""1"": ""in_situ""}",1246760,414439,1047143,210.3
+s1.5_ecm0_top_fitness_vc200_sl10_15,a1_instrumented,1.5,0,niche,dictionary,1.0,,110879,s1.5_ecm0_top_fitness_vc200_sl10_15,3982124925,500,0,{},{},1246760,0,0,55.9
+s0.5_ecm1_top_fitness_vc200_sl10_15,a1_instrumented,0.5,1,niche,dictionary,1.0,,110879,s0.5_ecm1_top_fitness_vc200_sl10_15,292693018,500,1,"{""1"": 481}","{""1"": ""valley""}",1246760,259478,1133633,136.8
+s1.5_ecm1_top_fitness_vc200_sl10_12,a1_instrumented,1.5,1,niche,dictionary,1.0,,110879,s1.5_ecm1_top_fitness_vc200_sl10_12,2674991195,500,1,"{""1"": 160}","{""1"": ""valley""}",1246760,677601,1109695,426.3
+s1.0_ecm0_top_fitness_vc200_sl10_16,a1_instrumented,1.0,0,niche,dictionary,1.0,,110879,s1.0_ecm0_top_fitness_vc200_sl10_16,2352530293,500,0,{},{},1246760,0,0,48.9
+s0.5_ecm0_top_fitness_vc200_sl10_16,a1_instrumented,0.5,0,niche,dictionary,1.0,,110879,s0.5_ecm0_top_fitness_vc200_sl10_16,3219222497,500,1,"{""2"": 157}","{""2"": ""valley""}",1246760,0,0,40.7
+s1.0_ecm1_top_fitness_vc200_sl10_15,a1_instrumented,1.0,1,niche,dictionary,1.0,,110879,s1.0_ecm1_top_fitness_vc200_sl10_15,1184671185,500,1,"{""1"": 374}","{""1"": ""in_situ""}",1246760,513425,1020182,248.9
+s0.5_ecm1_top_fitness_vc200_sl10_16,a1_instrumented,0.5,1,niche,dictionary,1.0,,110879,s0.5_ecm1_top_fitness_vc200_sl10_16,3875048321,500,0,{},{},1246760,242562,762998,105.9
+s1.5_ecm0_top_fitness_vc200_sl10_16,a1_instrumented,1.5,0,niche,dictionary,1.0,,110879,s1.5_ecm0_top_fitness_vc200_sl10_16,3537992838,500,0,{},{},1246760,0,0,55.8
+s1.5_ecm1_top_fitness_vc200_sl10_13,a1_instrumented,1.5,1,niche,dictionary,1.0,,110879,s1.5_ecm1_top_fitness_vc200_sl10_13,339372814,500,1,"{""1"": 226}","{""1"": ""in_situ""}",1246760,666444,1136189,437.6
+s1.0_ecm0_top_fitness_vc200_sl10_17,a1_instrumented,1.0,0,niche,dictionary,1.0,,110879,s1.0_ecm0_top_fitness_vc200_sl10_17,1252102648,500,1,"{""1"": 188}","{""1"": ""valley""}",1246760,0,0,46.3
+s0.5_ecm0_top_fitness_vc200_sl10_17,a1_instrumented,0.5,0,niche,dictionary,1.0,,110879,s0.5_ecm0_top_fitness_vc200_sl10_17,1337573619,500,0,{},{},1246760,0,0,41.1
+s1.0_ecm1_top_fitness_vc200_sl10_16,a1_instrumented,1.0,1,niche,dictionary,1.0,,110879,s1.0_ecm1_top_fitness_vc200_sl10_16,3847267777,500,1,"{""1"": 117}","{""1"": ""in_situ""}",1246760,550263,990994,268.8
+s0.5_ecm1_top_fitness_vc200_sl10_17,a1_instrumented,0.5,1,niche,dictionary,1.0,,110879,s0.5_ecm1_top_fitness_vc200_sl10_17,126328559,500,2,"{""2"": 179, ""1"": 236}","{""2"": ""valley"", ""1"": ""in_situ""}",1246760,249922,820116,110.1
+s1.5_ecm0_top_fitness_vc200_sl10_17,a1_instrumented,1.5,0,niche,dictionary,1.0,,110879,s1.5_ecm0_top_fitness_vc200_sl10_17,4237664432,500,0,{},{},1246760,0,0,53.4
+s1.5_ecm1_top_fitness_vc200_sl10_14,a1_instrumented,1.5,1,niche,dictionary,1.0,,110879,s1.5_ecm1_top_fitness_vc200_sl10_14,3686483840,500,1,"{""1"": 202}","{""1"": ""valley""}",1246760,677880,1124629,442.1
+s1.0_ecm0_top_fitness_vc200_sl10_18,a1_instrumented,1.0,0,niche,dictionary,1.0,,110879,s1.0_ecm0_top_fitness_vc200_sl10_18,2435340472,500,0,{},{},1246760,0,0,49.4
+s0.5_ecm0_top_fitness_vc200_sl10_18,a1_instrumented,0.5,0,niche,dictionary,1.0,,110879,s0.5_ecm0_top_fitness_vc200_sl10_18,359973588,500,1,"{""2"": 180}","{""2"": ""in_situ""}",1246760,0,0,41.7
+s1.0_ecm1_top_fitness_vc200_sl10_17,a1_instrumented,1.0,1,niche,dictionary,1.0,,110879,s1.0_ecm1_top_fitness_vc200_sl10_17,1590391860,500,1,"{""3"": 244}","{""3"": ""in_situ""}",1246760,424618,1012470,220.4
+s1.5_ecm1_top_fitness_vc200_sl10_15,a1_instrumented,1.5,1,niche,dictionary,1.0,,110879,s1.5_ecm1_top_fitness_vc200_sl10_15,1593428021,500,1,"{""1"": 212}","{""1"": ""in_situ""}",1246760,627165,1149420,399.4
+s1.5_ecm0_top_fitness_vc200_sl10_18,a1_instrumented,1.5,0,niche,dictionary,1.0,,110879,s1.5_ecm0_top_fitness_vc200_sl10_18,3127024638,500,0,{},{},1246760,0,0,51.9
+s0.5_ecm1_top_fitness_vc200_sl10_18,a1_instrumented,0.5,1,niche,dictionary,1.0,,110879,s0.5_ecm1_top_fitness_vc200_sl10_18,2803249724,500,1,"{""1"": 264}","{""1"": ""valley""}",1246760,302974,749110,124.1
+s1.0_ecm0_top_fitness_vc200_sl10_19,a1_instrumented,1.0,0,niche,dictionary,1.0,,110879,s1.0_ecm0_top_fitness_vc200_sl10_19,1534292923,500,0,{},{},1246760,0,0,50.2
+s0.5_ecm0_top_fitness_vc200_sl10_19,a1_instrumented,0.5,0,niche,dictionary,1.0,,110879,s0.5_ecm0_top_fitness_vc200_sl10_19,912516671,500,1,"{""2"": 160}","{""2"": ""valley""}",1246760,0,0,40.6
+s1.0_ecm1_top_fitness_vc200_sl10_18,a1_instrumented,1.0,1,niche,dictionary,1.0,,110879,s1.0_ecm1_top_fitness_vc200_sl10_18,947773996,500,0,{},{},1246760,426826,1031782,199.3
+s1.5_ecm1_top_fitness_vc200_sl10_16,a1_instrumented,1.5,1,niche,dictionary,1.0,,110879,s1.5_ecm1_top_fitness_vc200_sl10_16,412169739,500,1,"{""1"": 193}","{""1"": ""valley""}",1246760,651598,1131971,372.1
+s1.5_ecm0_top_fitness_vc200_sl10_19,a1_instrumented,1.5,0,niche,dictionary,1.0,,110879,s1.5_ecm0_top_fitness_vc200_sl10_19,143517813,500,0,{},{},1246760,0,0,46.6
+s0.5_ecm1_top_fitness_vc200_sl10_19,a1_instrumented,0.5,1,niche,dictionary,1.0,,110879,s0.5_ecm1_top_fitness_vc200_sl10_19,4096689825,500,1,"{""2"": 152}","{""2"": ""in_situ""}",1246760,259035,795333,106.3
+s1.5_ecm1_top_fitness_vc200_sl10_17,a1_instrumented,1.5,1,niche,dictionary,1.0,,110879,s1.5_ecm1_top_fitness_vc200_sl10_17,618869616,500,0,{},{},1246760,494094,1174964,324.5
+s1.0_ecm1_top_fitness_vc200_sl10_19,a1_instrumented,1.0,1,niche,dictionary,1.0,,110879,s1.0_ecm1_top_fitness_vc200_sl10_19,2123702648,500,2,"{""1"": 341, ""3"": 393}","{""1"": ""in_situ"", ""3"": ""in_situ""}",1246760,469439,990168,217.1
+s1.5_ecm1_top_fitness_vc200_sl10_19,a1_instrumented,1.5,1,niche,dictionary,1.0,,110879,s1.5_ecm1_top_fitness_vc200_sl10_19,3689841176,500,0,{},{},1246760,578821,1131732,231.7
+s1.5_ecm1_top_fitness_vc200_sl10_18,a1_instrumented,1.5,1,niche,dictionary,1.0,,110879,s1.5_ecm1_top_fitness_vc200_sl10_18,2063914527,500,1,"{""1"": 126}","{""1"": ""valley""}",1246760,715790,1125078,347.7

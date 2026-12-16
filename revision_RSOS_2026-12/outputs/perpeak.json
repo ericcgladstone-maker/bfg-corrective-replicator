@@ -1,0 +1,278 @@
+{
+ "headline_pooled": {
+  "ecm0": {
+   "runs": 320,
+   "per_peak": [
+    1,
+    30,
+    72,
+    12,
+    6
+   ],
+   "total": 121
+  },
+  "ecm1": {
+   "runs": 320,
+   "per_peak": [
+    17,
+    151,
+    70,
+    30,
+    21
+   ],
+   "total": 289
+  }
+ },
+ "headline_by_multiplier": {
+  "s0.25_ecm0": {
+   "runs": 80,
+   "per_peak": [
+    1,
+    4,
+    27,
+    2,
+    2
+   ],
+   "total": 36
+  },
+  "s0.25_ecm1": {
+   "runs": 80,
+   "per_peak": [
+    5,
+    22,
+    26,
+    5,
+    2
+   ],
+   "total": 60
+  },
+  "s0.5_ecm0": {
+   "runs": 80,
+   "per_peak": [
+    0,
+    9,
+    32,
+    7,
+    3
+   ],
+   "total": 51
+  },
+  "s0.5_ecm1": {
+   "runs": 80,
+   "per_peak": [
+    7,
+    38,
+    31,
+    7,
+    10
+   ],
+   "total": 93
+  },
+  "s1.0_ecm0": {
+   "runs": 80,
+   "per_peak": [
+    0,
+    15,
+    13,
+    3,
+    1
+   ],
+   "total": 32
+  },
+  "s1.0_ecm1": {
+   "runs": 80,
+   "per_peak": [
+    5,
+    45,
+    13,
+    17,
+    9
+   ],
+   "total": 89
+  },
+  "s1.5_ecm0": {
+   "runs": 80,
+   "per_peak": [
+    0,
+    2,
+    0,
+    0,
+    0
+   ],
+   "total": 2
+  },
+  "s1.5_ecm1": {
+   "runs": 80,
+   "per_peak": [
+    0,
+    46,
+    0,
+    1,
+    0
+   ],
+   "total": 47
+  }
+ },
+ "a2": {
+  "a2_proofread_s0.5_ecm1_f1.0": {
+   "runs": 20,
+   "per_peak": [
+    0,
+    2,
+    4,
+    1,
+    1
+   ],
+   "total": 8
+  },
+  "a2_proofread_s1.0_ecm1_f1.0": {
+   "runs": 20,
+   "per_peak": [
+    0,
+    6,
+    7,
+    0,
+    1
+   ],
+   "total": 14
+  }
+ },
+ "a3": {
+  "a3_global_s0.5_ecm0_f1.0": {
+   "runs": 20,
+   "per_peak": [
+    0,
+    0,
+    13,
+    0,
+    0
+   ],
+   "total": 13
+  },
+  "a3_global_s0.5_ecm1_f1.0": {
+   "runs": 20,
+   "per_peak": [
+    0,
+    0,
+    8,
+    0,
+    0
+   ],
+   "total": 8
+  },
+  "a3_global_s1.0_ecm0_f1.0": {
+   "runs": 20,
+   "per_peak": [
+    0,
+    0,
+    10,
+    0,
+    0
+   ],
+   "total": 10
+  },
+  "a3_global_s1.0_ecm1_f1.0": {
+   "runs": 20,
+   "per_peak": [
+    0,
+    0,
+    12,
+    0,
+    0
+   ],
+   "total": 12
+  }
+ },
+ "a4": {
+  "a4_dictcomp_s1.0_ecm1_f0.0": {
+   "runs": 20,
+   "per_peak": [
+    2,
+    12,
+    6,
+    2,
+    1
+   ],
+   "total": 23
+  },
+  "a4_dictcomp_s1.0_ecm1_f0.03": {
+   "runs": 20,
+   "per_peak": [
+    2,
+    13,
+    5,
+    2,
+    4
+   ],
+   "total": 26
+  },
+  "a4_dictcomp_s1.0_ecm1_f0.1": {
+   "runs": 20,
+   "per_peak": [
+    4,
+    15,
+    5,
+    2,
+    3
+   ],
+   "total": 29
+  },
+  "a4_dictcomp_s1.0_ecm1_f0.3": {
+   "runs": 20,
+   "per_peak": [
+    0,
+    16,
+    10,
+    2,
+    0
+   ],
+   "total": 28
+  }
+ },
+ "a6": {
+  "a6_usspell_s0.5_ecm0_f": {
+   "runs": 20,
+   "per_peak": [
+    0,
+    2,
+    12,
+    2,
+    0
+   ],
+   "total": 16
+  },
+  "a6_usspell_s0.5_ecm1_f": {
+   "runs": 20,
+   "per_peak": [
+    1,
+    5,
+    12,
+    1,
+    1
+   ],
+   "total": 20
+  },
+  "a6_usspell_s1.0_ecm0_f": {
+   "runs": 20,
+   "per_peak": [
+    0,
+    2,
+    10,
+    0,
+    0
+   ],
+   "total": 12
+  },
+  "a6_usspell_s1.0_ecm1_f": {
+   "runs": 20,
+   "per_peak": [
+    1,
+    11,
+    9,
+    2,
+    1
+   ],
+   "total": 24
+  }
+ }
+}

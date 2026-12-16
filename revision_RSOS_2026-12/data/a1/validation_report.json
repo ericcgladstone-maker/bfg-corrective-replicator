@@ -1,0 +1,10 @@
+{
+  "new_dir": "../data/a1",
+  "ref_dir": "data/stage2_run2_v2",
+  "rows_compared": 60000,
+  "row_mismatches": 0,
+  "summaries_compared": 120,
+  "summary_mismatches": 0,
+  "examples": [],
+  "verdict": "PASS"
+}

@@ -1,0 +1,25 @@
+{
+ "repro_n": 56,
+ "repro_mismatches": [],
+ "q1_n": 4,
+ "q1_all_equal": true,
+ "q1": [
+  [
+   "RVTEST|HA_RV1.0|s1.0|001",
+   true
+  ],
+  [
+   "RVTEST|HA_RV1.0|s1.0|000",
+   true
+  ],
+  [
+   "RVTEST|H0_RV1.0|s1.0|000",
+   true
+  ],
+  [
+   "RVTEST|H0_RV1.0|s1.0|001",
+   true
+  ]
+ ],
+ "pass": true
+}

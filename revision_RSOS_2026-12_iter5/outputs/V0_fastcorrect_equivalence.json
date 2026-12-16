@@ -1,0 +1,27 @@
+{
+ "W": {
+  "nonwords": 40000,
+  "mismatches": 0,
+  "examples": [],
+  "with_candidates": 21375,
+  "sec_original": 49.9,
+  "sec_fast": 8.9
+ },
+ "U": {
+  "nonwords": 40000,
+  "mismatches": 0,
+  "examples": [],
+  "with_candidates": 19778,
+  "sec_original": 50.1,
+  "sec_fast": 9.1
+ },
+ "T": {
+  "nonwords": 20000,
+  "mismatches": 0,
+  "examples": [],
+  "with_candidates": 492,
+  "sec_original": 0.1,
+  "sec_fast": 0.2
+ },
+ "verdict": "PASS"
+}

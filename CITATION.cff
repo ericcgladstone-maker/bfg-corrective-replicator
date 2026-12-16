@@ -1,14 +1,14 @@
 cff-version: 1.2.0
 message: "If you use this software or data, please cite it as below."
-title: "A corrective constraint increases multi-target attainment under finite adaptive search"
+title: "Dictionary correction accelerates multi-target attainment under finite adaptive search in a textual replicator model"
 abstract: >-
   Code, data, and reproducibility materials for a simulation study of error
-  correction in evolving replicator populations. A target-blind corrector
-  increases how many distinct targets a population reaches within a finite
-  search horizon; extended runs indicate that much of this advantage reflects
-  faster attainment rather than an established increase in long-run coverage.
-  The advantage depends on the corrector's dictionary preserving the words the
-  targets require: when those words are removed, correction becomes harmful.
+  correction in evolving replicator populations. A target-blind dictionary
+  corrector increased the number of distinct targets a population reached
+  within a finite search horizon. The advantage was mainly earlier attainment,
+  and whether correction changes eventual coverage was not determined. In the
+  reference target set no advantage was detected when the corrector could not
+  produce the target words.
 type: dataset
 authors:
   - family-names: Brashears
@@ -19,8 +19,8 @@ authors:
     orcid: "https://orcid.org/0000-0003-4393-050X"
   - family-names: Ferrer
     given-names: Jose
-version: "1.1.0"
-date-released: "2026-10-05"
+version: "2.0.0"
+date-released: "2026-12-15"
 license: CC0-1.0
 repository-code: "https://github.com/ericcgladstone-maker/bfg-corrective-replicator"
 keywords:

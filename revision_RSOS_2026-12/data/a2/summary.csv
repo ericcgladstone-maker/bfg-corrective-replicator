@@ -1,0 +1,41 @@
+run_id,arm,mutation_scalar,use_ecm,selection,corrector,dict_fraction,dict_draw,dict_words,seed_run_id,seed,generations_run,final_peaks_colonized,per_peak_convergence,colonization_source,offspring_total,offspring_changed_by_corrector,offspring_with_eligible_nonword,seconds
+proof_s0.5_ecm1_top_fitness_vc200_sl10_01,a2_proofread,0.5,1,niche,proofread,1.0,,110879,s0.5_ecm1_top_fitness_vc200_sl10_01,3999235960,500,0,{},{},1246760,148593,817439,72.8
+proof_s0.5_ecm1_top_fitness_vc200_sl10_00,a2_proofread,0.5,1,niche,proofread,1.0,,110879,s0.5_ecm1_top_fitness_vc200_sl10_00,2802372092,500,1,"{""2"": 147}","{""2"": ""valley""}",1246760,162726,878279,74.5
+proof_s1.0_ecm1_top_fitness_vc200_sl10_01,a2_proofread,1.0,1,niche,proofread,1.0,,110879,s1.0_ecm1_top_fitness_vc200_sl10_01,2054898212,500,1,"{""1"": 413}","{""1"": ""valley""}",1246760,313874,1190249,83.6
+proof_s1.0_ecm1_top_fitness_vc200_sl10_00,a2_proofread,1.0,1,niche,proofread,1.0,,110879,s1.0_ecm1_top_fitness_vc200_sl10_00,1539021094,500,0,{},{},1246760,242115,1064098,92.5
+proof_s0.5_ecm1_top_fitness_vc200_sl10_02,a2_proofread,0.5,1,niche,proofread,1.0,,110879,s0.5_ecm1_top_fitness_vc200_sl10_02,456617161,500,0,{},{},1246760,152462,878624,82.0
+proof_s1.0_ecm1_top_fitness_vc200_sl10_02,a2_proofread,1.0,1,niche,proofread,1.0,,110879,s1.0_ecm1_top_fitness_vc200_sl10_02,2630884489,500,1,"{""1"": 215}","{""1"": ""in_situ""}",1246760,346827,1022512,95.8
+proof_s0.5_ecm1_top_fitness_vc200_sl10_03,a2_proofread,0.5,1,niche,proofread,1.0,,110879,s0.5_ecm1_top_fitness_vc200_sl10_03,3795121732,500,1,"{""1"": 424}","{""1"": ""valley""}",1246760,135160,844551,80.1
+proof_s1.0_ecm1_top_fitness_vc200_sl10_03,a2_proofread,1.0,1,niche,proofread,1.0,,110879,s1.0_ecm1_top_fitness_vc200_sl10_03,3347769623,500,1,"{""2"": 263}","{""2"": ""valley""}",1246760,229152,1091773,99.9
+proof_s0.5_ecm1_top_fitness_vc200_sl10_04,a2_proofread,0.5,1,niche,proofread,1.0,,110879,s0.5_ecm1_top_fitness_vc200_sl10_04,4124115284,500,0,{},{},1246760,147851,861572,82.6
+proof_s1.0_ecm1_top_fitness_vc200_sl10_04,a2_proofread,1.0,1,niche,proofread,1.0,,110879,s1.0_ecm1_top_fitness_vc200_sl10_04,791103370,500,1,"{""1"": 496}","{""1"": ""in_situ""}",1246760,241898,1053212,101.1
+proof_s0.5_ecm1_top_fitness_vc200_sl10_05,a2_proofread,0.5,1,niche,proofread,1.0,,110879,s0.5_ecm1_top_fitness_vc200_sl10_05,2683555097,500,1,"{""2"": 162}","{""2"": ""in_situ""}",1246760,152978,837224,79.3
+proof_s1.0_ecm1_top_fitness_vc200_sl10_05,a2_proofread,1.0,1,niche,proofread,1.0,,110879,s1.0_ecm1_top_fitness_vc200_sl10_05,3803136540,500,1,"{""2"": 227}","{""2"": ""valley""}",1246760,246029,1073651,97.4
+proof_s0.5_ecm1_top_fitness_vc200_sl10_06,a2_proofread,0.5,1,niche,proofread,1.0,,110879,s0.5_ecm1_top_fitness_vc200_sl10_06,2436021044,500,0,{},{},1246760,133192,921970,75.9
+proof_s0.5_ecm1_top_fitness_vc200_sl10_07,a2_proofread,0.5,1,niche,proofread,1.0,,110879,s0.5_ecm1_top_fitness_vc200_sl10_07,2847260397,500,1,"{""3"": 440}","{""3"": ""in_situ""}",1246760,157219,829439,70.2
+proof_s1.0_ecm1_top_fitness_vc200_sl10_06,a2_proofread,1.0,1,niche,proofread,1.0,,110879,s1.0_ecm1_top_fitness_vc200_sl10_06,2067144928,500,0,{},{},1246760,217396,1042080,90.2
+proof_s1.0_ecm1_top_fitness_vc200_sl10_07,a2_proofread,1.0,1,niche,proofread,1.0,,110879,s1.0_ecm1_top_fitness_vc200_sl10_07,867427826,500,1,"{""2"": 183}","{""2"": ""valley""}",1246760,235510,1075775,88.9
+proof_s0.5_ecm1_top_fitness_vc200_sl10_08,a2_proofread,0.5,1,niche,proofread,1.0,,110879,s0.5_ecm1_top_fitness_vc200_sl10_08,2850642634,500,1,"{""2"": 135}","{""2"": ""valley""}",1246760,157783,854383,77.9
+proof_s1.0_ecm1_top_fitness_vc200_sl10_08,a2_proofread,1.0,1,niche,proofread,1.0,,110879,s1.0_ecm1_top_fitness_vc200_sl10_08,3705529109,500,0,{},{},1246760,194768,1038692,92.0
+proof_s0.5_ecm1_top_fitness_vc200_sl10_09,a2_proofread,0.5,1,niche,proofread,1.0,,110879,s0.5_ecm1_top_fitness_vc200_sl10_09,2398627918,500,0,{},{},1246760,148355,830341,74.5
+proof_s1.0_ecm1_top_fitness_vc200_sl10_09,a2_proofread,1.0,1,niche,proofread,1.0,,110879,s1.0_ecm1_top_fitness_vc200_sl10_09,1531513205,500,1,"{""1"": 388}","{""1"": ""valley""}",1246760,330229,1168240,88.1
+proof_s0.5_ecm1_top_fitness_vc200_sl10_10,a2_proofread,0.5,1,niche,proofread,1.0,,110879,s0.5_ecm1_top_fitness_vc200_sl10_10,3041847452,500,0,{},{},1246760,158203,802499,72.3
+proof_s0.5_ecm1_top_fitness_vc200_sl10_11,a2_proofread,0.5,1,niche,proofread,1.0,,110879,s0.5_ecm1_top_fitness_vc200_sl10_11,2907932097,500,0,{},{},1246760,150399,850979,74.9
+proof_s1.0_ecm1_top_fitness_vc200_sl10_10,a2_proofread,1.0,1,niche,proofread,1.0,,110879,s1.0_ecm1_top_fitness_vc200_sl10_10,4044639482,500,1,"{""1"": 425}","{""1"": ""in_situ""}",1246760,237191,1039556,88.7
+proof_s1.0_ecm1_top_fitness_vc200_sl10_11,a2_proofread,1.0,1,niche,proofread,1.0,,110879,s1.0_ecm1_top_fitness_vc200_sl10_11,2394270540,500,1,"{""2"": 211}","{""2"": ""valley""}",1246760,243749,1066843,91.5
+proof_s0.5_ecm1_top_fitness_vc200_sl10_12,a2_proofread,0.5,1,niche,proofread,1.0,,110879,s0.5_ecm1_top_fitness_vc200_sl10_12,3050641335,500,0,{},{},1246760,124000,834403,72.9
+proof_s1.0_ecm1_top_fitness_vc200_sl10_12,a2_proofread,1.0,1,niche,proofread,1.0,,110879,s1.0_ecm1_top_fitness_vc200_sl10_12,2443967394,500,1,"{""1"": 163}","{""1"": ""valley""}",1246760,352038,1025941,87.0
+proof_s0.5_ecm1_top_fitness_vc200_sl10_13,a2_proofread,0.5,1,niche,proofread,1.0,,110879,s0.5_ecm1_top_fitness_vc200_sl10_13,2660308068,500,0,{},{},1246760,159096,862239,73.6
+proof_s1.0_ecm1_top_fitness_vc200_sl10_13,a2_proofread,1.0,1,niche,proofread,1.0,,110879,s1.0_ecm1_top_fitness_vc200_sl10_13,2105060248,500,1,"{""4"": 420}","{""4"": ""in_situ""}",1246760,236723,1058491,90.7
+proof_s0.5_ecm1_top_fitness_vc200_sl10_14,a2_proofread,0.5,1,niche,proofread,1.0,,110879,s0.5_ecm1_top_fitness_vc200_sl10_14,4240007392,500,2,"{""2"": 318, ""4"": 472}","{""2"": ""valley"", ""4"": ""in_situ""}",1246760,136247,1019748,72.3
+proof_s1.0_ecm1_top_fitness_vc200_sl10_14,a2_proofread,1.0,1,niche,proofread,1.0,,110879,s1.0_ecm1_top_fitness_vc200_sl10_14,816267067,500,1,"{""2"": 265}","{""2"": ""valley""}",1246760,207651,1102530,87.7
+proof_s0.5_ecm1_top_fitness_vc200_sl10_15,a2_proofread,0.5,1,niche,proofread,1.0,,110879,s0.5_ecm1_top_fitness_vc200_sl10_15,292693018,500,0,{},{},1246760,175503,814498,70.7
+proof_s1.0_ecm1_top_fitness_vc200_sl10_15,a2_proofread,1.0,1,niche,proofread,1.0,,110879,s1.0_ecm1_top_fitness_vc200_sl10_15,1184671185,500,0,{},{},1246760,234814,1045501,86.8
+proof_s0.5_ecm1_top_fitness_vc200_sl10_16,a2_proofread,0.5,1,niche,proofread,1.0,,110879,s0.5_ecm1_top_fitness_vc200_sl10_16,3875048321,500,0,{},{},1246760,159804,817778,63.8
+proof_s1.0_ecm1_top_fitness_vc200_sl10_16,a2_proofread,1.0,1,niche,proofread,1.0,,110879,s1.0_ecm1_top_fitness_vc200_sl10_16,3847267777,500,1,"{""2"": 243}","{""2"": ""in_situ""}",1246760,259359,1089606,80.6
+proof_s0.5_ecm1_top_fitness_vc200_sl10_17,a2_proofread,0.5,1,niche,proofread,1.0,,110879,s0.5_ecm1_top_fitness_vc200_sl10_17,126328559,500,0,{},{},1246760,119430,805757,59.6
+proof_s1.0_ecm1_top_fitness_vc200_sl10_17,a2_proofread,1.0,1,niche,proofread,1.0,,110879,s1.0_ecm1_top_fitness_vc200_sl10_17,1590391860,500,0,{},{},1246760,230384,1060638,75.3
+proof_s0.5_ecm1_top_fitness_vc200_sl10_18,a2_proofread,0.5,1,niche,proofread,1.0,,110879,s0.5_ecm1_top_fitness_vc200_sl10_18,2803249724,500,1,"{""1"": 476}","{""1"": ""in_situ""}",1246760,164090,819455,54.6
+proof_s0.5_ecm1_top_fitness_vc200_sl10_19,a2_proofread,0.5,1,niche,proofread,1.0,,110879,s0.5_ecm1_top_fitness_vc200_sl10_19,4096689825,500,0,{},{},1246760,110766,829545,52.9
+proof_s1.0_ecm1_top_fitness_vc200_sl10_18,a2_proofread,1.0,1,niche,proofread,1.0,,110879,s1.0_ecm1_top_fitness_vc200_sl10_18,947773996,500,0,{},{},1246760,276590,1042703,68.2
+proof_s1.0_ecm1_top_fitness_vc200_sl10_19,a2_proofread,1.0,1,niche,proofread,1.0,,110879,s1.0_ecm1_top_fitness_vc200_sl10_19,2123702648,500,1,"{""2"": 208}","{""2"": ""in_situ""}",1246760,239204,1094244,68.2

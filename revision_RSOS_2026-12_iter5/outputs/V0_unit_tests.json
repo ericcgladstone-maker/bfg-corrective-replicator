@@ -1,0 +1,34 @@
+{
+ "veto_none_equals_reference": true,
+ "veto_novel": {
+  "pass": true,
+  "vetoes_exercised": 1228
+ },
+ "veto_restore": {
+  "pass": true,
+  "vetoes_exercised": 403
+ },
+ "veto_target_novel": {
+  "pass": true,
+  "vetoes_exercised": 430
+ },
+ "veto_nontarget_novel": {
+  "pass": true,
+  "vetoes_exercised": 822
+ },
+ "veto_reversion": {
+  "pass": true,
+  "vetoes_exercised": 7
+ },
+ "recognize_only": {
+  "removed_words_still_members": true,
+  "removed_words_absent_from_index": true,
+  "removed_words_never_produced": true,
+  "left_unchanged_when_present": true
+ },
+ "reject": {
+  "removed_from_membership": true,
+  "removed_from_index": true
+ },
+ "verdict": "PASS"
+}

@@ -1,6 +1,6 @@
 # BFG corrective-replicator simulation
 
-**Project:** A corrective constraint increases multi-target attainment under finite adaptive search
+**Project:** Dictionary correction accelerates multi-target attainment under finite adaptive search in a textual replicator model
 **Authors:** Matthew E. Brashears, Eric Gladstone, Jose Ferrer
 **Data:** https://doi.org/10.17605/OSF.IO/K2PH7
 
@@ -18,12 +18,16 @@ The work has two parts:
   are in `simulation/`; the replication notebooks are in `analysis/`.
 - **Multi-peak (new).** Replaces global selection with per-peak retention so a population can occupy
   several peaks at once, then asks whether correction increases how many distinct targets a population
-  reaches exactly within a finite search horizon. It does: correction more than doubles the mean number
-  of targets reached within 500 generations. Extended runs show that much of this advantage reflects
-  faster attainment rather than an established increase in long-run coverage, and the advantage is
-  smaller when the targets are more widely spaced. It depends on the corrector's dictionary preserving the
-  words the targets require; when those words are removed, correction becomes harmful. The multi-peak
-  model is `analysis/bfg_stage2.py` with the harnesses and analysis scripts alongside it.
+  reaches exactly within a finite search horizon. In the reference target set, correction increased the
+  mean number of targets reached within 500 generations from 0.38 to 0.90. In 3,000-generation runs the
+  difference peaked at about one target and declined to 0.17, so the advantage is mainly earlier
+  attainment, and whether correction changes eventual coverage was not determined. The advantage
+  appeared in six further target sets and under character-only fitness. In the reference set, no
+  advantage was detected when the corrector could not produce the target words. The multi-peak model is
+  `analysis/bfg_stage2.py` with the harnesses and analysis scripts alongside it.
+
+The experiments added for the Royal Society Open Science revision (December 2026) are described in
+[Revision experiments](#revision-experiments-december-2026) below.
 
 ---
 
@@ -167,14 +171,55 @@ developed. The table below lists where this implementation deviates from it.
 | 6 | Word correction | Apache Lucene FuzzyQuery | Custom trigram index | Equivalent algorithm, independently verified |
 | 7 | Language | Java | JavaScript and Python | Portability |
 | 8 | Mutation character pool | 54 characters (A–Z, a–z, `-`, `'`), so each letter is ~2× as likely as either punctuation mark | 28 characters (a–z, `-`, `'`), drawn uniformly | Text is lowercased for scoring and correction, so case is immaterial; only the relative rate of punctuation substitution/insertion differs, not fitness or correction outcomes |
-| 9 | Dictionary target words | Scrubbed target words added to the dictionary at load time | General 110,879-word list used as-is; no words added | All 633 target words are already in the general list (verified 0 missing), so the effective codebook is identical for the target set studied |
+| 9 | Dictionary target words | Scrubbed target words added to the dictionary at load time | Target words absent from the general list were added when the 110,879-word dictionary was built (see Dictionary) | Same effect as the Java load-time addition for the target words; a control without any target-derived entries is in the revision experiments |
 
 ## Dictionary
 
-110,879 words: a general English dictionary. All 633 distinct words in the 100 target sentences are
-already present in it, so no words were added (the original Java implementation added the target words at
-load time; for this target set the resulting codebook is identical). In the interactive builds it is stored as a gzip-compressed, base64-encoded string with a
+110,879 words. The dictionary was built from the unmodified general English word list distributed with
+the original Java implementation (`en-US.dic.orig`), restricted to alphabetic entries of at most 20
+characters and excluding single letters other than a, i, and o. Added to it were 49 target words absent
+from the list, 5 fragments of target words left by an earlier punctuation-splitting step, and 19 common
+contractions written without apostrophes. Of the 633 distinct words in the 100 target sentences, 584 are
+entries of the general list. An earlier version of this README stated that no words were added. That
+statement was incorrect. In the reference target set one added word occurs (honourable, in target 13),
+and the revision experiments include a control with that word respelled and every target-derived entry
+removed. In the interactive builds it is stored as a gzip-compressed, base64-encoded string with a
 trigram index built at load time.
+
+## Revision experiments (December 2026)
+
+The experiments added for the revision use the unchanged simulation core (`analysis/bfg_stage2.py`, MD5
+`da0c3832aca5a80524ad09c47f452ac3`), loaded through variant wrappers that add restricted correctors,
+alternative dictionaries, alternative fitness, and the random veto. Each run set has a `manifest.json`
+with the configuration, seeds, and MD5 hashes of the code that produced it.
+
+| Folder | Contents |
+|---|---|
+| `revision_RSOS_2026-12/` | Instrumented runs of the original configuration (correction events and lineages), with code and outputs |
+| `revision_RSOS_2026-12_iter5/code/` | All revision code: run harnesses (`run_iter2.py`, `run_iter4.py`, `run_iter5.py`), variant wrappers (`bfg_iter2.py`, `bfg_iter5.py`), block definitions, validation tests, analysis and figure scripts |
+| `revision_RSOS_2026-12_iter5/data/` | Per-run summaries, per-generation records, and manifests for every revision experiment (see table below) |
+| `revision_RSOS_2026-12_iter5/outputs/` | Analysis results (JSON) behind the reported estimates |
+| `revision_RSOS_2026-12_iter5/plans/` | Dated plans, prespecification records, and addenda for the later experiments |
+| `revision_RSOS_2026-12_iter5/figures/` | Figures produced by the revision scripts |
+
+| Data folder | Experiment | Analysis script |
+|---|---|---|
+| `V0*` | Validation that the revision harness reproduces the original runs exactly | `validate_iter2.py`, `test_fastcorrect.py` |
+| `P0` | Calibration pilot for single-target horizons (design decisions only, not used for estimates) | |
+| `A` | Restricted correctors in the reference set | `analyze_A.py`, `analyze_interaction_it3.py` |
+| `B` | Retention architecture (target-specific versus global selection) | `analyze_B.py` |
+| `C1`, `C2` | Single-target responsiveness and further target sets | `analyze_C.py` |
+| `D` | Character-only fitness | `analyze_DEF.py` |
+| `E` | Dictionary coverage | `analyze_DEF.py`, `e2_neighbors.py` |
+| `F` | 3,000-generation timing | `analyze_DEF.py`, `analyze_timing_it3.py` |
+| `H`, `HX`, `VAL4` | Restoration × introduction replication on six new target sets and the reference set | `analyze_H_it4.py`, `analyze_H_secondary_it4.py`, `analyze_HX_it4.py` |
+| `P4`, `G` | Retention pilot (design only) and correction × retention experiment in five-target sets | `analyze_G_it4.py` |
+| `REPRO`, `RVTEST`, `CAL`, `RV` | Random-veto control: reproduction check, equivalence test, rate calibration, and comparison | `test_rv_it5.py`, `calibrate_rv_it5.py`, `analyze_RV_it5.py` |
+
+The harness reads the general word list from the original Java distribution. To rerun experiments, place
+the repository archive of https://github.com/lardener/BFG as `archive/original_java/BFG-master.zip` in
+the repository root (the code reads `BFG-master/BFG/en-US.dic.orig` from it). Analyses of the deposited
+data do not need it.
 
 ## Citation and license
 

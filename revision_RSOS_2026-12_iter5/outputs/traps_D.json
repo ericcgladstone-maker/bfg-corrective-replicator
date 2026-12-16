@@ -1,0 +1,345 @@
+{
+ "runs": [
+  {
+   "block": "D",
+   "run_id": "D|single13char_none|s1.0|001",
+   "arm": "none",
+   "target": 13,
+   "best": "irst i would have you note this is an honourable man",
+   "fitness": 0.98113,
+   "mismatches": [
+    {
+     "wrong": "irst",
+     "right": "first",
+     "dist": 1,
+     "wrong_is_word": false
+    }
+   ],
+   "class": "one_word_nonword"
+  },
+  {
+   "block": "D",
+   "run_id": "D|single13char_none|s1.0|015",
+   "arm": "none",
+   "target": 13,
+   "best": "irst i would have you note this is an honourable man",
+   "fitness": 0.98113,
+   "mismatches": [
+    {
+     "wrong": "irst",
+     "right": "first",
+     "dist": 1,
+     "wrong_is_word": false
+    }
+   ],
+   "class": "one_word_nonword"
+  },
+  {
+   "block": "D",
+   "run_id": "D|single13char_none|s1.0|024",
+   "arm": "none",
+   "target": 13,
+   "best": "irst i would have you note this is an honourable man",
+   "fitness": 0.98113,
+   "mismatches": [
+    {
+     "wrong": "irst",
+     "right": "first",
+     "dist": 1,
+     "wrong_is_word": false
+    }
+   ],
+   "class": "one_word_nonword"
+  },
+  {
+   "block": "D",
+   "run_id": "D|single13char_none|s1.0|029",
+   "arm": "none",
+   "target": 13,
+   "best": "irst i would have you note this is an honourable man",
+   "fitness": 0.98113,
+   "mismatches": [
+    {
+     "wrong": "irst",
+     "right": "first",
+     "dist": 1,
+     "wrong_is_word": false
+    }
+   ],
+   "class": "one_word_nonword"
+  },
+  {
+   "block": "D",
+   "run_id": "D|single13char_none|s1.0|039",
+   "arm": "none",
+   "target": 13,
+   "best": "irst i would have you note this is an honourable man",
+   "fitness": 0.98113,
+   "mismatches": [
+    {
+     "wrong": "irst",
+     "right": "first",
+     "dist": 1,
+     "wrong_is_word": false
+    }
+   ],
+   "class": "one_word_nonword"
+  },
+  {
+   "block": "D",
+   "run_id": "D|single13char_none|s1.0|046",
+   "arm": "none",
+   "target": 13,
+   "best": "irst i would have you note this is an honourable man",
+   "fitness": 0.98113,
+   "mismatches": [
+    {
+     "wrong": "irst",
+     "right": "first",
+     "dist": 1,
+     "wrong_is_word": false
+    }
+   ],
+   "class": "one_word_nonword"
+  },
+  {
+   "block": "D",
+   "run_id": "D|single13char_none|s1.0|051",
+   "arm": "none",
+   "target": 13,
+   "best": "irst i would have you note this is an honourable man",
+   "fitness": 0.98113,
+   "mismatches": [
+    {
+     "wrong": "irst",
+     "right": "first",
+     "dist": 1,
+     "wrong_is_word": false
+    }
+   ],
+   "class": "one_word_nonword"
+  },
+  {
+   "block": "D",
+   "run_id": "D|single13char_none|s1.0|053",
+   "arm": "none",
+   "target": 13,
+   "best": "irst i would have you note this is an honourable man",
+   "fitness": 0.98113,
+   "mismatches": [
+    {
+     "wrong": "irst",
+     "right": "first",
+     "dist": 1,
+     "wrong_is_word": false
+    }
+   ],
+   "class": "one_word_nonword"
+  },
+  {
+   "block": "D",
+   "run_id": "D|single13char_none|s1.0|060",
+   "arm": "none",
+   "target": 13,
+   "best": "irst i would have you note this is an honourable man",
+   "fitness": 0.98113,
+   "mismatches": [
+    {
+     "wrong": "irst",
+     "right": "first",
+     "dist": 1,
+     "wrong_is_word": false
+    }
+   ],
+   "class": "one_word_nonword"
+  },
+  {
+   "block": "D",
+   "run_id": "D|single13char_none|s1.0|065",
+   "arm": "none",
+   "target": 13,
+   "best": "irst i would have you note this is an honourable man",
+   "fitness": 0.98113,
+   "mismatches": [
+    {
+     "wrong": "irst",
+     "right": "first",
+     "dist": 1,
+     "wrong_is_word": false
+    }
+   ],
+   "class": "one_word_nonword"
+  },
+  {
+   "block": "D",
+   "run_id": "D|single13char_none|s1.0|071",
+   "arm": "none",
+   "target": 13,
+   "best": "irst i would have you note this is an honourable man",
+   "fitness": 0.98113,
+   "mismatches": [
+    {
+     "wrong": "irst",
+     "right": "first",
+     "dist": 1,
+     "wrong_is_word": false
+    }
+   ],
+   "class": "one_word_nonword"
+  },
+  {
+   "block": "D",
+   "run_id": "D|single13char_none|s1.0|072",
+   "arm": "none",
+   "target": 13,
+   "best": "irst i would have you note this is an honourable man",
+   "fitness": 0.98113,
+   "mismatches": [
+    {
+     "wrong": "irst",
+     "right": "first",
+     "dist": 1,
+     "wrong_is_word": false
+    }
+   ],
+   "class": "one_word_nonword"
+  },
+  {
+   "block": "D",
+   "run_id": "D|single13char_none|s1.0|075",
+   "arm": "none",
+   "target": 13,
+   "best": "irst i would have you note this is an honourable man",
+   "fitness": 0.98113,
+   "mismatches": [
+    {
+     "wrong": "irst",
+     "right": "first",
+     "dist": 1,
+     "wrong_is_word": false
+    }
+   ],
+   "class": "one_word_nonword"
+  },
+  {
+   "block": "D",
+   "run_id": "D|single13char_none|s1.0|077",
+   "arm": "none",
+   "target": 13,
+   "best": "irst i would have you note this is an honourable man",
+   "fitness": 0.98113,
+   "mismatches": [
+    {
+     "wrong": "irst",
+     "right": "first",
+     "dist": 1,
+     "wrong_is_word": false
+    }
+   ],
+   "class": "one_word_nonword"
+  },
+  {
+   "block": "D",
+   "run_id": "D|single16char_D|s1.0|049",
+   "arm": "D",
+   "target": 16,
+   "best": "en you are gentle you shall have one too and not till then",
+   "fitness": 0.96667,
+   "mismatches": [
+    {
+     "wrong": "en",
+     "right": "when",
+     "dist": 2,
+     "wrong_is_word": true,
+     "step_fates": {
+      "word": 1.0
+     }
+    }
+   ],
+   "class": "one_word_valid"
+  },
+  {
+   "block": "D",
+   "run_id": "D|single16char_none|s1.0|006",
+   "arm": "none",
+   "target": 16,
+   "best": "hen you are gentle you shall have one too and not till then",
+   "fitness": 0.98333,
+   "mismatches": [
+    {
+     "wrong": "hen",
+     "right": "when",
+     "dist": 1,
+     "wrong_is_word": true
+    }
+   ],
+   "class": "one_word_valid"
+  },
+  {
+   "block": "D",
+   "run_id": "D|single16char_none|s1.0|057",
+   "arm": "none",
+   "target": 16,
+   "best": "hen you are gentle you shall have one too and not till then",
+   "fitness": 0.98333,
+   "mismatches": [
+    {
+     "wrong": "hen",
+     "right": "when",
+     "dist": 1,
+     "wrong_is_word": true
+    }
+   ],
+   "class": "one_word_valid"
+  },
+  {
+   "block": "D",
+   "run_id": "D|single16char_none|s1.0|070",
+   "arm": "none",
+   "target": 16,
+   "best": "hen you are gentle you shall have one too and not till then",
+   "fitness": 0.98333,
+   "mismatches": [
+    {
+     "wrong": "hen",
+     "right": "when",
+     "dist": 1,
+     "wrong_is_word": true
+    }
+   ],
+   "class": "one_word_valid"
+  },
+  {
+   "block": "D",
+   "run_id": "D|single16char_none|s1.0|078",
+   "arm": "none",
+   "target": 16,
+   "best": "hen you are gentle you shall have one too and not till then",
+   "fitness": 0.98333,
+   "mismatches": [
+    {
+     "wrong": "hen",
+     "right": "when",
+     "dist": 1,
+     "wrong_is_word": true
+    }
+   ],
+   "class": "one_word_valid"
+  }
+ ],
+ "summary": {
+  "D|none": {
+   "one_word_nonword": 14.0,
+   "wrong_word_dist_1": 18.0,
+   "wrong_is_nonword": 14.0,
+   "one_word_valid": 4.0,
+   "wrong_is_word": 4.0
+  },
+  "D|D": {
+   "one_word_valid": 1.0,
+   "wrong_word_dist_2": 1.0,
+   "wrong_is_word": 1.0,
+   "stepfate_word": 1.0
+  }
+ }
+}

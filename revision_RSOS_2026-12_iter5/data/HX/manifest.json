@@ -1,0 +1,22 @@
+{
+ "block": "HX",
+ "n_jobs": 960,
+ "code_md5": {
+  "bfg_stage2.py": "da0c3832aca5a80524ad09c47f452ac3",
+  "bfg_iter2.py": "681e55c105620dd9e4a3cc45db6825f6",
+  "run_iter2.py": "6c982a06b23586869b7d0447a33cb979",
+  "blocks.py": "370b56034ae600defd2ce693258684c7",
+  "blocks_it4.py": "9ab9f92126cf4552527b705c206763b9",
+  "fastcorrect.py": "d8c3012f89b357284cfcf2078b6e589c",
+  "fast_corrector": true
+ },
+ "started": "2026-12-13 00:12:17 EST",
+ "similarity_threshold": 0.8,
+ "fixed": {
+  "slots_per_peak": 10,
+  "valley_capacity": 200,
+  "valley_reaper": "top_fitness",
+  "children_per_parent": 10,
+  "exit_fitness": 0.99999
+ }
+}

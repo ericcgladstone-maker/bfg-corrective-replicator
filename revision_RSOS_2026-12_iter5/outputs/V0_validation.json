@@ -1,0 +1,11 @@
+{
+ "ref_rows": 8000,
+ "ref_mismatch": 0,
+ "glob_rows": 8000,
+ "glob_mismatch": 0,
+ "examples": [],
+ "run_length_mismatch": [],
+ "single_rows": 687,
+ "single_mismatch": 0,
+ "verdict": "PASS"
+}

@@ -1,0 +1,4419 @@
+{
+ "runs": [
+  {
+   "block": "B",
+   "run_id": "B|single13_none|s1.0|000",
+   "arm": "none",
+   "target": 13,
+   "best": "first i would have you note this is man honourable  an",
+   "fitness": 0.98148,
+   "class": "misaligned"
+  },
+  {
+   "block": "B",
+   "run_id": "B|single16_D|s1.0|000",
+   "arm": "D",
+   "target": 16,
+   "best": "when you are gentle too shall have one too and not till then",
+   "fitness": 0.98333,
+   "mismatches": [
+    {
+     "wrong": "too",
+     "right": "you",
+     "dist": 2,
+     "wrong_is_word": true,
+     "step_fates": {
+      "nonword_kept": 1.0
+     }
+    }
+   ],
+   "class": "one_word_valid"
+  },
+  {
+   "block": "B",
+   "run_id": "B|single36_D|s1.0|000",
+   "arm": "D",
+   "target": 36,
+   "best": "if you knew how much they do to import if  would make haste",
+   "fitness": 0.97458,
+   "class": "misaligned"
+  },
+  {
+   "block": "B",
+   "run_id": "B|single16_none|s1.0|001",
+   "arm": "none",
+   "target": 16,
+   "best": "when  are gentle you shall have one too and not till then",
+   "fitness": 0.975,
+   "mismatches": [
+    {
+     "wrong": "",
+     "right": "you",
+     "dist": 3,
+     "wrong_is_word": false
+    }
+   ],
+   "class": "one_word_nonword"
+  },
+  {
+   "block": "B",
+   "run_id": "B|single36_none|s1.0|001",
+   "arm": "none",
+   "target": 36,
+   "best": "if  knew how much they do to import you would make haste",
+   "fitness": 0.97458,
+   "mismatches": [
+    {
+     "wrong": "",
+     "right": "you",
+     "dist": 3,
+     "wrong_is_word": false
+    }
+   ],
+   "class": "one_word_nonword"
+  },
+  {
+   "block": "B",
+   "run_id": "B|single36_D|s1.0|001",
+   "arm": "D",
+   "target": 36,
+   "best": "if do knew how much they    to import you would make haste",
+   "fitness": 0.9661,
+   "class": "misaligned"
+  },
+  {
+   "block": "B",
+   "run_id": "B|single84_none|s1.0|001",
+   "arm": "none",
+   "target": 84,
+   "best": "nay your need not to stop you  nose sir i spake but by a metaphor",
+   "fitness": 0.98462,
+   "class": "misaligned"
+  },
+  {
+   "block": "B",
+   "run_id": "B|single84_D|s1.0|001",
+   "arm": "D",
+   "target": 84,
+   "best": "ay you need not to stop your nose sir i spake but by a metaphor",
+   "fitness": 0.95885,
+   "mismatches": [
+    {
+     "wrong": "ay",
+     "right": "nay",
+     "dist": 1,
+     "wrong_is_word": true,
+     "step_fates": {
+      "word": 1.0
+     }
+    }
+   ],
+   "class": "one_word_valid"
+  },
+  {
+   "block": "B",
+   "run_id": "B|single16_none|s1.0|002",
+   "arm": "none",
+   "target": 16,
+   "best": "when  are gentle you shall have one too and not till then",
+   "fitness": 0.975,
+   "mismatches": [
+    {
+     "wrong": "",
+     "right": "you",
+     "dist": 3,
+     "wrong_is_word": false
+    }
+   ],
+   "class": "one_word_nonword"
+  },
+  {
+   "block": "B",
+   "run_id": "B|single16_D|s1.0|002",
+   "arm": "D",
+   "target": 16,
+   "best": "when  are gentle you shall have one too and not till then",
+   "fitness": 0.975,
+   "mismatches": [
+    {
+     "wrong": "",
+     "right": "you",
+     "dist": 3,
+     "wrong_is_word": false
+    }
+   ],
+   "class": "one_word_nonword"
+  },
+  {
+   "block": "B",
+   "run_id": "B|single36_none|s1.0|002",
+   "arm": "none",
+   "target": 36,
+   "best": "if you knew how much they do  import to would make haste",
+   "fitness": 0.9661,
+   "mismatches": [
+    {
+     "wrong": "",
+     "right": "to",
+     "dist": 2,
+     "wrong_is_word": false
+    },
+    {
+     "wrong": "to",
+     "right": "you",
+     "dist": 2,
+     "wrong_is_word": true
+    }
+   ],
+   "class": "several_words"
+  },
+  {
+   "block": "B",
+   "run_id": "B|single36_D|s1.0|002",
+   "arm": "D",
+   "target": 36,
+   "best": "if you knew how much they do to import do would make haste",
+   "fitness": 0.98305,
+   "mismatches": [
+    {
+     "wrong": "do",
+     "right": "you",
+     "dist": 2,
+     "wrong_is_word": true,
+     "step_fates": {
+      "nonword_kept": 0.5,
+      "word": 0.5
+     }
+    }
+   ],
+   "class": "one_word_valid"
+  },
+  {
+   "block": "B",
+   "run_id": "B|single13_D|s1.0|002",
+   "arm": "D",
+   "target": 13,
+   "best": "is  i would have you note this first an honourable man",
+   "fitness": 0.94444,
+   "class": "misaligned"
+  },
+  {
+   "block": "B",
+   "run_id": "B|single84_none|s1.0|002",
+   "arm": "none",
+   "target": 84,
+   "best": "ay you need not to stop your nose sir i spake but by a metaphor",
+   "fitness": 0.95885,
+   "mismatches": [
+    {
+     "wrong": "ay",
+     "right": "nay",
+     "dist": 1,
+     "wrong_is_word": true
+    }
+   ],
+   "class": "one_word_valid"
+  },
+  {
+   "block": "B",
+   "run_id": "B|single84_D|s1.0|002",
+   "arm": "D",
+   "target": 84,
+   "best": " by you need not to stop your nose but i spake nay sir a metaphor",
+   "fitness": 0.91538,
+   "class": "misaligned"
+  },
+  {
+   "block": "B",
+   "run_id": "B|single16_none|s1.0|003",
+   "arm": "none",
+   "target": 16,
+   "best": "when  are gentle you shall have one too and not till then",
+   "fitness": 0.975,
+   "mismatches": [
+    {
+     "wrong": "",
+     "right": "you",
+     "dist": 3,
+     "wrong_is_word": false
+    }
+   ],
+   "class": "one_word_nonword"
+  },
+  {
+   "block": "B",
+   "run_id": "B|single36_none|s1.0|003",
+   "arm": "none",
+   "target": 36,
+   "best": "if do  knew how much they do to import you would make haste",
+   "fitness": 0.98305,
+   "class": "misaligned"
+  },
+  {
+   "block": "B",
+   "run_id": "B|single13_none|s1.0|004",
+   "arm": "none",
+   "target": 13,
+   "best": "irst i would have you note this is an honourable man",
+   "fitness": 0.94511,
+   "mismatches": [
+    {
+     "wrong": "irst",
+     "right": "first",
+     "dist": 1,
+     "wrong_is_word": false
+    }
+   ],
+   "class": "one_word_nonword"
+  },
+  {
+   "block": "B",
+   "run_id": "B|single36_D|s1.0|004",
+   "arm": "D",
+   "target": 36,
+   "best": "if you knew how much they do to import do would make haste",
+   "fitness": 0.98305,
+   "mismatches": [
+    {
+     "wrong": "do",
+     "right": "you",
+     "dist": 2,
+     "wrong_is_word": true,
+     "step_fates": {
+      "nonword_kept": 0.5,
+      "word": 0.5
+     }
+    }
+   ],
+   "class": "one_word_valid"
+  },
+  {
+   "block": "B",
+   "run_id": "B|single16_D|s1.0|004",
+   "arm": "D",
+   "target": 16,
+   "best": "when  are gentle you shall have one too and not till then",
+   "fitness": 0.975,
+   "mismatches": [
+    {
+     "wrong": "",
+     "right": "you",
+     "dist": 3,
+     "wrong_is_word": false
+    }
+   ],
+   "class": "one_word_nonword"
+  },
+  {
+   "block": "B",
+   "run_id": "B|single36_D|s1.0|005",
+   "arm": "D",
+   "target": 36,
+   "best": "if to knew how much they do to import you would make haste",
+   "fitness": 0.98305,
+   "mismatches": [
+    {
+     "wrong": "to",
+     "right": "you",
+     "dist": 2,
+     "wrong_is_word": true,
+     "step_fates": {
+      "nonword_kept": 0.5,
+      "word": 0.5
+     }
+    }
+   ],
+   "class": "one_word_valid"
+  },
+  {
+   "block": "B",
+   "run_id": "B|single13_none|s1.0|006",
+   "arm": "none",
+   "target": 13,
+   "best": "first i would have you note this is man honourable  an",
+   "fitness": 0.98148,
+   "class": "misaligned"
+  },
+  {
+   "block": "B",
+   "run_id": "B|single36_none|s1.0|006",
+   "arm": "none",
+   "target": 36,
+   "best": "if u knew how much they do to import u you make haste",
+   "fitness": 0.89901,
+   "mismatches": [
+    {
+     "wrong": "u",
+     "right": "you",
+     "dist": 2,
+     "wrong_is_word": false
+    },
+    {
+     "wrong": "u",
+     "right": "you",
+     "dist": 2,
+     "wrong_is_word": false
+    },
+    {
+     "wrong": "you",
+     "right": "would",
+     "dist": 3,
+     "wrong_is_word": true
+    }
+   ],
+   "class": "several_words"
+  },
+  {
+   "block": "B",
+   "run_id": "B|single13_none|s1.0|007",
+   "arm": "none",
+   "target": 13,
+   "best": "irst i would have you note this is an honourable man",
+   "fitness": 0.94511,
+   "mismatches": [
+    {
+     "wrong": "irst",
+     "right": "first",
+     "dist": 1,
+     "wrong_is_word": false
+    }
+   ],
+   "class": "one_word_nonword"
+  },
+  {
+   "block": "B",
+   "run_id": "B|single16_none|s1.0|007",
+   "arm": "none",
+   "target": 16,
+   "best": "when too are gentle you shall have one  and not till then",
+   "fitness": 0.95833,
+   "mismatches": [
+    {
+     "wrong": "too",
+     "right": "you",
+     "dist": 2,
+     "wrong_is_word": true
+    },
+    {
+     "wrong": "",
+     "right": "too",
+     "dist": 3,
+     "wrong_is_word": false
+    }
+   ],
+   "class": "several_words"
+  },
+  {
+   "block": "B",
+   "run_id": "B|single36_none|s1.0|007",
+   "arm": "none",
+   "target": 36,
+   "best": "if you knew how to much they do    import you would make haste",
+   "fitness": 0.95968,
+   "class": "misaligned"
+  },
+  {
+   "block": "B",
+   "run_id": "B|single36_D|s1.0|007",
+   "arm": "D",
+   "target": 36,
+   "best": "if  knew how much they do to import you would make haste",
+   "fitness": 0.97458,
+   "mismatches": [
+    {
+     "wrong": "",
+     "right": "you",
+     "dist": 3,
+     "wrong_is_word": false
+    }
+   ],
+   "class": "one_word_nonword"
+  },
+  {
+   "block": "B",
+   "run_id": "B|single0_D|s1.0|007",
+   "arm": "D",
+   "target": 0,
+   "best": "might you by know she would done she has do e as not me a letter",
+   "fitness": 0.85952,
+   "mismatches": [
+    {
+     "wrong": "by",
+     "right": "not",
+     "dist": 3,
+     "wrong_is_word": true,
+     "step_fates": {
+      "nonword_kept": 0.571,
+      "word": 0.429
+     }
+    },
+    {
+     "wrong": "done",
+     "right": "do",
+     "dist": 2,
+     "wrong_is_word": true,
+     "step_fates": {
+      "word": 1.0
+     }
+    },
+    {
+     "wrong": "she",
+     "right": "as",
+     "dist": 3,
+     "wrong_is_word": true,
+     "step_fates": {
+      "word": 0.5,
+      "nonword_kept": 0.375,
+      "other_word": 0.125
+     }
+    },
+    {
+     "wrong": "has",
+     "right": "she",
+     "dist": 3,
+     "wrong_is_word": true,
+     "step_fates": {
+      "other_word": 0.143,
+      "nonword_kept": 0.286,
+      "word": 0.571
+     }
+    },
+    {
+     "wrong": "do",
+     "right": "has",
+     "dist": 3,
+     "wrong_is_word": true,
+     "step_fates": {
+      "word": 0.429,
+      "nonword_kept": 0.571
+     }
+    },
+    {
+     "wrong": "e",
+     "right": "done",
+     "dist": 3,
+     "wrong_is_word": false
+    },
+    {
+     "wrong": "as",
+     "right": "by",
+     "dist": 2,
+     "wrong_is_word": true,
+     "step_fates": {
+      "word": 1.0
+     }
+    },
+    {
+     "wrong": "not",
+     "right": "sending",
+     "dist": 6,
+     "wrong_is_word": true,
+     "step_fates": {
+      "nonword_kept": 0.786,
+      "word": 0.214
+     }
+    }
+   ],
+   "class": "several_words"
+  },
+  {
+   "block": "B",
+   "run_id": "B|single16_none|s1.0|008",
+   "arm": "none",
+   "target": 16,
+   "best": "when too are gentle you shall have one too and not till then",
+   "fitness": 0.98333,
+   "mismatches": [
+    {
+     "wrong": "too",
+     "right": "you",
+     "dist": 2,
+     "wrong_is_word": true
+    }
+   ],
+   "class": "one_word_valid"
+  },
+  {
+   "block": "B",
+   "run_id": "B|single16_D|s1.0|008",
+   "arm": "D",
+   "target": 16,
+   "best": "when too are gentle you shall have one and and not till then",
+   "fitness": 0.95833,
+   "mismatches": [
+    {
+     "wrong": "too",
+     "right": "you",
+     "dist": 2,
+     "wrong_is_word": true,
+     "step_fates": {
+      "nonword_kept": 1.0
+     }
+    },
+    {
+     "wrong": "and",
+     "right": "too",
+     "dist": 3,
+     "wrong_is_word": true,
+     "step_fates": {
+      "nonword_kept": 1.0
+     }
+    }
+   ],
+   "class": "several_words"
+  },
+  {
+   "block": "B",
+   "run_id": "B|single13_D|s1.0|008",
+   "arm": "D",
+   "target": 13,
+   "best": "first i would have you note this is man honourable  an",
+   "fitness": 0.98148,
+   "class": "misaligned"
+  },
+  {
+   "block": "B",
+   "run_id": "B|single36_D|s1.0|008",
+   "arm": "D",
+   "target": 36,
+   "best": "if you knew how much they do to import to would make haste",
+   "fitness": 0.98305,
+   "mismatches": [
+    {
+     "wrong": "to",
+     "right": "you",
+     "dist": 2,
+     "wrong_is_word": true,
+     "step_fates": {
+      "nonword_kept": 0.5,
+      "word": 0.5
+     }
+    }
+   ],
+   "class": "one_word_valid"
+  },
+  {
+   "block": "B",
+   "run_id": "B|single0_D|s1.0|008",
+   "arm": "D",
+   "target": 0,
+   "best": "might you not know she would do has she  as done by sending me a letter",
+   "fitness": 0.98592,
+   "class": "misaligned"
+  },
+  {
+   "block": "B",
+   "run_id": "B|single16_D|s1.0|009",
+   "arm": "D",
+   "target": 16,
+   "best": "hen you are gentle you then have one too and not till when",
+   "fitness": 0.90833,
+   "mismatches": [
+    {
+     "wrong": "hen",
+     "right": "when",
+     "dist": 1,
+     "wrong_is_word": true,
+     "step_fates": {
+      "word": 1.0
+     }
+    },
+    {
+     "wrong": "then",
+     "right": "shall",
+     "dist": 4,
+     "wrong_is_word": true,
+     "step_fates": {
+      "other_word": 0.452,
+      "nonword_kept": 0.143,
+      "back_to_wrong": 0.262,
+      "word": 0.143
+     }
+    },
+    {
+     "wrong": "when",
+     "right": "then",
+     "dist": 1,
+     "wrong_is_word": true,
+     "step_fates": {
+      "word": 1.0
+     }
+    }
+   ],
+   "class": "several_words"
+  },
+  {
+   "block": "B",
+   "run_id": "B|single0_D|s1.0|009",
+   "arm": "D",
+   "target": 0,
+   "best": "might you  know she would done she has do by not ing me a as ter",
+   "fitness": 0.82619,
+   "class": "misaligned"
+  },
+  {
+   "block": "B",
+   "run_id": "B|single36_D|s1.0|009",
+   "arm": "D",
+   "target": 36,
+   "best": "if do knew how much they   to import you would make haste",
+   "fitness": 0.9661,
+   "class": "misaligned"
+  },
+  {
+   "block": "B",
+   "run_id": "B|single36_none|s1.0|009",
+   "arm": "none",
+   "target": 36,
+   "best": "   you knew if  much they do how import to  would make haste",
+   "fitness": 0.925,
+   "class": "misaligned"
+  },
+  {
+   "block": "B",
+   "run_id": "B|single36_D|s1.0|010",
+   "arm": "D",
+   "target": 36,
+   "best": "if you knew how much they do to import do would make haste",
+   "fitness": 0.98305,
+   "mismatches": [
+    {
+     "wrong": "do",
+     "right": "you",
+     "dist": 2,
+     "wrong_is_word": true,
+     "step_fates": {
+      "nonword_kept": 0.5,
+      "word": 0.5
+     }
+    }
+   ],
+   "class": "one_word_valid"
+  },
+  {
+   "block": "B",
+   "run_id": "B|single13_D|s1.0|010",
+   "arm": "D",
+   "target": 13,
+   "best": "first i would have you note this is man honourable  an",
+   "fitness": 0.98148,
+   "class": "misaligned"
+  },
+  {
+   "block": "B",
+   "run_id": "B|single0_D|s1.0|010",
+   "arm": "D",
+   "target": 0,
+   "best": "might you not know  would do as she has done by sending me a letter",
+   "fitness": 0.97857,
+   "mismatches": [
+    {
+     "wrong": "",
+     "right": "she",
+     "dist": 3,
+     "wrong_is_word": false
+    }
+   ],
+   "class": "one_word_nonword"
+  },
+  {
+   "block": "B",
+   "run_id": "B|single16_D|s1.0|011",
+   "arm": "D",
+   "target": 16,
+   "best": "when  are gentle you shall have one too and not till then",
+   "fitness": 0.975,
+   "mismatches": [
+    {
+     "wrong": "",
+     "right": "you",
+     "dist": 3,
+     "wrong_is_word": false
+    }
+   ],
+   "class": "one_word_nonword"
+  },
+  {
+   "block": "B",
+   "run_id": "B|single36_D|s1.0|011",
+   "arm": "D",
+   "target": 36,
+   "best": "if  knew how much they do to import you would make haste",
+   "fitness": 0.97458,
+   "mismatches": [
+    {
+     "wrong": "",
+     "right": "you",
+     "dist": 3,
+     "wrong_is_word": false
+    }
+   ],
+   "class": "one_word_nonword"
+  },
+  {
+   "block": "B",
+   "run_id": "B|single84_none|s1.0|011",
+   "arm": "none",
+   "target": 84,
+   "best": "nay you need not to stop your nose but i spake sir by a metaphor",
+   "fitness": 0.95312,
+   "mismatches": [
+    {
+     "wrong": "but",
+     "right": "sir",
+     "dist": 3,
+     "wrong_is_word": true
+    },
+    {
+     "wrong": "sir",
+     "right": "but",
+     "dist": 3,
+     "wrong_is_word": true
+    }
+   ],
+   "class": "several_words"
+  },
+  {
+   "block": "B",
+   "run_id": "B|single84_D|s1.0|011",
+   "arm": "D",
+   "target": 84,
+   "best": "you need not to stop your nose sir i spake but by a metaphor",
+   "fitness": 0.93542,
+   "class": "misaligned"
+  },
+  {
+   "block": "B",
+   "run_id": "B|single36_none|s1.0|012",
+   "arm": "none",
+   "target": 36,
+   "best": "if to knew how much they do  import you would make haste",
+   "fitness": 0.9661,
+   "mismatches": [
+    {
+     "wrong": "to",
+     "right": "you",
+     "dist": 2,
+     "wrong_is_word": true
+    },
+    {
+     "wrong": "",
+     "right": "to",
+     "dist": 2,
+     "wrong_is_word": false
+    }
+   ],
+   "class": "several_words"
+  },
+  {
+   "block": "B",
+   "run_id": "B|single16_D|s1.0|012",
+   "arm": "D",
+   "target": 16,
+   "best": "hen you are gentle you when have one too and not till then",
+   "fitness": 0.91667,
+   "mismatches": [
+    {
+     "wrong": "hen",
+     "right": "when",
+     "dist": 1,
+     "wrong_is_word": true,
+     "step_fates": {
+      "word": 1.0
+     }
+    },
+    {
+     "wrong": "when",
+     "right": "shall",
+     "dist": 4,
+     "wrong_is_word": true,
+     "step_fates": {
+      "nonword_kept": 0.143,
+      "other_word": 0.721,
+      "back_to_wrong": 0.136
+     }
+    }
+   ],
+   "class": "several_words"
+  },
+  {
+   "block": "B",
+   "run_id": "B|single36_D|s1.0|012",
+   "arm": "D",
+   "target": 36,
+   "best": "if you knew how much they do  import to would make haste",
+   "fitness": 0.9661,
+   "mismatches": [
+    {
+     "wrong": "",
+     "right": "to",
+     "dist": 2,
+     "wrong_is_word": false
+    },
+    {
+     "wrong": "to",
+     "right": "you",
+     "dist": 2,
+     "wrong_is_word": true,
+     "step_fates": {
+      "nonword_kept": 0.5,
+      "word": 0.5
+     }
+    }
+   ],
+   "class": "several_words"
+  },
+  {
+   "block": "B",
+   "run_id": "B|single84_none|s1.0|012",
+   "arm": "none",
+   "target": 84,
+   "best": "nay you need not to stop your nose but i spake  by a sir phor",
+   "fitness": 0.88854,
+   "class": "misaligned"
+  },
+  {
+   "block": "B",
+   "run_id": "B|single16_D|s1.0|013",
+   "arm": "D",
+   "target": 16,
+   "best": "when  are gentle you shall have one too and not till then",
+   "fitness": 0.975,
+   "mismatches": [
+    {
+     "wrong": "",
+     "right": "you",
+     "dist": 3,
+     "wrong_is_word": false
+    }
+   ],
+   "class": "one_word_nonword"
+  },
+  {
+   "block": "B",
+   "run_id": "B|single36_none|s1.0|014",
+   "arm": "none",
+   "target": 36,
+   "best": "if you knew how much they do to import do would make haste",
+   "fitness": 0.98305,
+   "mismatches": [
+    {
+     "wrong": "do",
+     "right": "you",
+     "dist": 2,
+     "wrong_is_word": true
+    }
+   ],
+   "class": "one_word_valid"
+  },
+  {
+   "block": "B",
+   "run_id": "B|single0_D|s1.0|013",
+   "arm": "D",
+   "target": 0,
+   "best": "might you not know she would do as she has done ay sending me a letter",
+   "fitness": 0.95952,
+   "mismatches": [
+    {
+     "wrong": "ay",
+     "right": "by",
+     "dist": 1,
+     "wrong_is_word": true,
+     "step_fates": {
+      "word": 1.0
+     }
+    }
+   ],
+   "class": "one_word_valid"
+  },
+  {
+   "block": "B",
+   "run_id": "B|single0_D|s1.0|014",
+   "arm": "D",
+   "target": 0,
+   "best": "might you by  know she would done she as do has not g me a letter",
+   "fitness": 0.85238,
+   "class": "misaligned"
+  },
+  {
+   "block": "B",
+   "run_id": "B|single13_none|s1.0|015",
+   "arm": "none",
+   "target": 13,
+   "best": "first i would have you note this is man honourable  an",
+   "fitness": 0.98148,
+   "class": "misaligned"
+  },
+  {
+   "block": "B",
+   "run_id": "B|single84_none|s1.0|015",
+   "arm": "none",
+   "target": 84,
+   "best": "nay you need not to stop your nose but i spake but by a sir metaphor",
+   "fitness": 0.94853,
+   "class": "misaligned"
+  },
+  {
+   "block": "B",
+   "run_id": "B|single13_none|s1.0|016",
+   "arm": "none",
+   "target": 13,
+   "best": "irst i would have you note this is an honourable man",
+   "fitness": 0.94511,
+   "mismatches": [
+    {
+     "wrong": "irst",
+     "right": "first",
+     "dist": 1,
+     "wrong_is_word": false
+    }
+   ],
+   "class": "one_word_nonword"
+  },
+  {
+   "block": "B",
+   "run_id": "B|single0_D|s1.0|015",
+   "arm": "D",
+   "target": 0,
+   "best": "might you not know  me would do as she has done by sending me a letter",
+   "fitness": 0.98571,
+   "class": "misaligned"
+  },
+  {
+   "block": "B",
+   "run_id": "B|single36_D|s1.0|016",
+   "arm": "D",
+   "target": 36,
+   "best": "if  knew how much they do to import you would make haste",
+   "fitness": 0.97458,
+   "mismatches": [
+    {
+     "wrong": "",
+     "right": "you",
+     "dist": 3,
+     "wrong_is_word": false
+    }
+   ],
+   "class": "one_word_nonword"
+  },
+  {
+   "block": "B",
+   "run_id": "B|single0_D|s1.0|016",
+   "arm": "D",
+   "target": 0,
+   "best": "might you not know she would do as  has done by sending me a letter",
+   "fitness": 0.97857,
+   "mismatches": [
+    {
+     "wrong": "",
+     "right": "she",
+     "dist": 3,
+     "wrong_is_word": false
+    }
+   ],
+   "class": "one_word_nonword"
+  },
+  {
+   "block": "B",
+   "run_id": "B|single16_D|s1.0|017",
+   "arm": "D",
+   "target": 16,
+   "best": "hen you are gentle you when have one too and not till then",
+   "fitness": 0.91667,
+   "mismatches": [
+    {
+     "wrong": "hen",
+     "right": "when",
+     "dist": 1,
+     "wrong_is_word": true,
+     "step_fates": {
+      "word": 1.0
+     }
+    },
+    {
+     "wrong": "when",
+     "right": "shall",
+     "dist": 4,
+     "wrong_is_word": true,
+     "step_fates": {
+      "nonword_kept": 0.143,
+      "other_word": 0.721,
+      "back_to_wrong": 0.136
+     }
+    }
+   ],
+   "class": "several_words"
+  },
+  {
+   "block": "B",
+   "run_id": "B|single36_D|s1.0|017",
+   "arm": "D",
+   "target": 36,
+   "best": "you knew how if h they do to import you would make haste",
+   "fitness": 0.90749,
+   "mismatches": [
+    {
+     "wrong": "you",
+     "right": "if",
+     "dist": 3,
+     "wrong_is_word": true,
+     "step_fates": {
+      "nonword_kept": 0.714,
+      "word": 0.286
+     }
+    },
+    {
+     "wrong": "knew",
+     "right": "you",
+     "dist": 4,
+     "wrong_is_word": true,
+     "step_fates": {
+      "word": 0.2,
+      "nonword_kept": 0.8
+     }
+    },
+    {
+     "wrong": "how",
+     "right": "knew",
+     "dist": 3,
+     "wrong_is_word": true,
+     "step_fates": {
+      "nonword_kept": 0.714,
+      "word": 0.286
+     }
+    },
+    {
+     "wrong": "if",
+     "right": "how",
+     "dist": 3,
+     "wrong_is_word": true,
+     "step_fates": {
+      "nonword_kept": 0.571,
+      "word": 0.429
+     }
+    },
+    {
+     "wrong": "h",
+     "right": "much",
+     "dist": 3,
+     "wrong_is_word": false
+    }
+   ],
+   "class": "several_words"
+  },
+  {
+   "block": "B",
+   "run_id": "B|single84_none|s1.0|017",
+   "arm": "none",
+   "target": 84,
+   "best": "nay you need not to stop your nose but i spake but by a sir metaphor",
+   "fitness": 0.94853,
+   "class": "misaligned"
+  },
+  {
+   "block": "B",
+   "run_id": "B|single13_D|s1.0|017",
+   "arm": "D",
+   "target": 13,
+   "best": "is  i would have you note this first an honourable man",
+   "fitness": 0.94444,
+   "class": "misaligned"
+  },
+  {
+   "block": "B",
+   "run_id": "B|single0_D|s1.0|017",
+   "arm": "D",
+   "target": 0,
+   "best": "might you not know she would do as she has done  sending me a let by",
+   "fitness": 0.93095,
+   "class": "misaligned"
+  },
+  {
+   "block": "B",
+   "run_id": "B|single36_none|s1.0|018",
+   "arm": "none",
+   "target": 36,
+   "best": "if  knew how much they do to import you would make haste",
+   "fitness": 0.97458,
+   "mismatches": [
+    {
+     "wrong": "",
+     "right": "you",
+     "dist": 3,
+     "wrong_is_word": false
+    }
+   ],
+   "class": "one_word_nonword"
+  },
+  {
+   "block": "B",
+   "run_id": "B|single84_D|s1.0|018",
+   "arm": "D",
+   "target": 84,
+   "best": "nay you need not to stop your nose i i spake but by a sir phor",
+   "fitness": 0.91979,
+   "class": "misaligned"
+  },
+  {
+   "block": "B",
+   "run_id": "B|single13_none|s1.0|019",
+   "arm": "none",
+   "target": 13,
+   "best": "irst i would have you note this is an honourable man",
+   "fitness": 0.94511,
+   "mismatches": [
+    {
+     "wrong": "irst",
+     "right": "first",
+     "dist": 1,
+     "wrong_is_word": false
+    }
+   ],
+   "class": "one_word_nonword"
+  },
+  {
+   "block": "B",
+   "run_id": "B|single16_none|s1.0|019",
+   "arm": "none",
+   "target": 16,
+   "best": "when  are gentle you shall have one too and not till then",
+   "fitness": 0.975,
+   "mismatches": [
+    {
+     "wrong": "",
+     "right": "you",
+     "dist": 3,
+     "wrong_is_word": false
+    }
+   ],
+   "class": "one_word_nonword"
+  },
+  {
+   "block": "B",
+   "run_id": "B|single0_none|s1.0|019",
+   "arm": "none",
+   "target": 0,
+   "best": "you not know she would do as she has done by sending me a letter",
+   "fitness": 0.92381,
+   "class": "misaligned"
+  },
+  {
+   "block": "B",
+   "run_id": "B|single36_none|s1.0|019",
+   "arm": "none",
+   "target": 36,
+   "best": "if   knew how much they do to import you would make haste",
+   "fitness": 0.97458,
+   "class": "misaligned"
+  },
+  {
+   "block": "B",
+   "run_id": "B|single16_D|s1.0|019",
+   "arm": "D",
+   "target": 16,
+   "best": "when o  are gentle you shall have o too and not till then",
+   "fitness": 0.925,
+   "class": "misaligned"
+  },
+  {
+   "block": "B",
+   "run_id": "B|single84_D|s1.0|019",
+   "arm": "D",
+   "target": 84,
+   "best": "you need not to stop your nose sir i spake but by a metaphor",
+   "fitness": 0.93542,
+   "class": "misaligned"
+  },
+  {
+   "block": "B",
+   "run_id": "B|single84_none|s1.0|019",
+   "arm": "none",
+   "target": 84,
+   "best": "nay your need not to stop you  nose sir i spake but by a metaphor",
+   "fitness": 0.98462,
+   "class": "misaligned"
+  },
+  {
+   "block": "B",
+   "run_id": "B|single36_D|s1.0|019",
+   "arm": "D",
+   "target": 36,
+   "best": "if you knew how much they do to import do would make haste",
+   "fitness": 0.98305,
+   "mismatches": [
+    {
+     "wrong": "do",
+     "right": "you",
+     "dist": 2,
+     "wrong_is_word": true,
+     "step_fates": {
+      "nonword_kept": 0.5,
+      "word": 0.5
+     }
+    }
+   ],
+   "class": "one_word_valid"
+  },
+  {
+   "block": "B",
+   "run_id": "B|single0_D|s1.0|019",
+   "arm": "D",
+   "target": 0,
+   "best": "might by you not know she would done as she has do   as sending me a letter",
+   "fitness": 0.94,
+   "class": "misaligned"
+  },
+  {
+   "block": "B",
+   "run_id": "B|single36_D|s1.0|020",
+   "arm": "D",
+   "target": 36,
+   "best": "if   knew how much they do to import you would make haste",
+   "fitness": 0.97458,
+   "class": "misaligned"
+  },
+  {
+   "block": "B",
+   "run_id": "B|single36_none|s1.0|020",
+   "arm": "none",
+   "target": 36,
+   "best": "if you knew how much they do to import to  would make haste",
+   "fitness": 0.98305,
+   "class": "misaligned"
+  },
+  {
+   "block": "B",
+   "run_id": "B|single0_none|s1.0|020",
+   "arm": "none",
+   "target": 0,
+   "best": "might you  by know she would do has she  as do   by se not ding me a letter",
+   "fitness": 0.86,
+   "class": "misaligned"
+  },
+  {
+   "block": "B",
+   "run_id": "B|single16_D|s1.0|020",
+   "arm": "D",
+   "target": 16,
+   "best": "when are too gentle you shall have and one not till then",
+   "fitness": 0.89167,
+   "class": "misaligned"
+  },
+  {
+   "block": "B",
+   "run_id": "B|single13_D|s1.0|020",
+   "arm": "D",
+   "target": 13,
+   "best": "is  i would have you note this first an honourable man",
+   "fitness": 0.94444,
+   "class": "misaligned"
+  },
+  {
+   "block": "B",
+   "run_id": "B|single0_D|s1.0|021",
+   "arm": "D",
+   "target": 0,
+   "best": "might do  not know she would you as she  a  done by sending me has letter",
+   "fitness": 0.94521,
+   "class": "misaligned"
+  },
+  {
+   "block": "B",
+   "run_id": "B|single0_none|s1.0|023",
+   "arm": "none",
+   "target": 0,
+   "best": "might you by  know she would do as she has done g   not g me a letter",
+   "fitness": 0.89524,
+   "class": "misaligned"
+  },
+  {
+   "block": "B",
+   "run_id": "B|single36_none|s1.0|023",
+   "arm": "none",
+   "target": 36,
+   "best": "if do knew how much they   to import you would make haste",
+   "fitness": 0.9661,
+   "class": "misaligned"
+  },
+  {
+   "block": "B",
+   "run_id": "B|single16_none|s1.0|023",
+   "arm": "none",
+   "target": 16,
+   "best": "when you are gentle too shall have one and and not till then",
+   "fitness": 0.95833,
+   "mismatches": [
+    {
+     "wrong": "too",
+     "right": "you",
+     "dist": 2,
+     "wrong_is_word": true
+    },
+    {
+     "wrong": "and",
+     "right": "too",
+     "dist": 3,
+     "wrong_is_word": true
+    }
+   ],
+   "class": "several_words"
+  },
+  {
+   "block": "B",
+   "run_id": "B|single84_D|s1.0|022",
+   "arm": "D",
+   "target": 84,
+   "best": "nay you need not to stop your nose by  i spake but sir a metaphor",
+   "fitness": 0.95385,
+   "class": "misaligned"
+  },
+  {
+   "block": "B",
+   "run_id": "B|single84_none|s1.0|023",
+   "arm": "none",
+   "target": 84,
+   "best": "you need not to stop your nose sir i spake but by a metaphor",
+   "fitness": 0.93542,
+   "class": "misaligned"
+  },
+  {
+   "block": "B",
+   "run_id": "B|single36_D|s1.0|023",
+   "arm": "D",
+   "target": 36,
+   "best": "if you knew how much they do to import do would make haste",
+   "fitness": 0.98305,
+   "mismatches": [
+    {
+     "wrong": "do",
+     "right": "you",
+     "dist": 2,
+     "wrong_is_word": true,
+     "step_fates": {
+      "nonword_kept": 0.5,
+      "word": 0.5
+     }
+    }
+   ],
+   "class": "one_word_valid"
+  },
+  {
+   "block": "B",
+   "run_id": "B|single0_none|s1.0|024",
+   "arm": "none",
+   "target": 0,
+   "best": "ight you not know she would do as she has done by sending me a letter",
+   "fitness": 0.95952,
+   "mismatches": [
+    {
+     "wrong": "ight",
+     "right": "might",
+     "dist": 1,
+     "wrong_is_word": false
+    }
+   ],
+   "class": "one_word_nonword"
+  },
+  {
+   "block": "B",
+   "run_id": "B|single36_D|s1.0|024",
+   "arm": "D",
+   "target": 36,
+   "best": "if you knew how much they do to import to would make haste",
+   "fitness": 0.98305,
+   "mismatches": [
+    {
+     "wrong": "to",
+     "right": "you",
+     "dist": 2,
+     "wrong_is_word": true,
+     "step_fates": {
+      "nonword_kept": 0.5,
+      "word": 0.5
+     }
+    }
+   ],
+   "class": "one_word_valid"
+  },
+  {
+   "block": "B",
+   "run_id": "B|single84_D|s1.0|024",
+   "arm": "D",
+   "target": 84,
+   "best": "nay you need not to stop your nose by  i spake but sir a metaphor",
+   "fitness": 0.95385,
+   "class": "misaligned"
+  },
+  {
+   "block": "B",
+   "run_id": "B|single16_D|s1.0|025",
+   "arm": "D",
+   "target": 16,
+   "best": "when  are gentle you shall have one too and not till then",
+   "fitness": 0.975,
+   "mismatches": [
+    {
+     "wrong": "",
+     "right": "you",
+     "dist": 3,
+     "wrong_is_word": false
+    }
+   ],
+   "class": "one_word_nonword"
+  },
+  {
+   "block": "B",
+   "run_id": "B|single36_D|s1.0|025",
+   "arm": "D",
+   "target": 36,
+   "best": "if you knew how much they do to import  if would make haste",
+   "fitness": 0.97458,
+   "class": "misaligned"
+  },
+  {
+   "block": "B",
+   "run_id": "B|single13_none|s1.0|026",
+   "arm": "none",
+   "target": 13,
+   "best": "irst i would have you note this is an honourable man",
+   "fitness": 0.94511,
+   "mismatches": [
+    {
+     "wrong": "irst",
+     "right": "first",
+     "dist": 1,
+     "wrong_is_word": false
+    }
+   ],
+   "class": "one_word_nonword"
+  },
+  {
+   "block": "B",
+   "run_id": "B|single36_D|s1.0|026",
+   "arm": "D",
+   "target": 36,
+   "best": "if do knew how much they  to import you would make haste",
+   "fitness": 0.9661,
+   "mismatches": [
+    {
+     "wrong": "do",
+     "right": "you",
+     "dist": 2,
+     "wrong_is_word": true,
+     "step_fates": {
+      "nonword_kept": 0.5,
+      "word": 0.5
+     }
+    },
+    {
+     "wrong": "",
+     "right": "do",
+     "dist": 2,
+     "wrong_is_word": false
+    }
+   ],
+   "class": "several_words"
+  },
+  {
+   "block": "B",
+   "run_id": "B|single16_D|s1.0|026",
+   "arm": "D",
+   "target": 16,
+   "best": "when o  are gentle o shall have one too and not till then",
+   "fitness": 0.925,
+   "class": "misaligned"
+  },
+  {
+   "block": "B",
+   "run_id": "B|single0_D|s1.0|026",
+   "arm": "D",
+   "target": 0,
+   "best": "might you not know she would do as she has do by se done me a letter",
+   "fitness": 0.93095,
+   "class": "misaligned"
+  },
+  {
+   "block": "B",
+   "run_id": "B|single16_none|s1.0|027",
+   "arm": "none",
+   "target": 16,
+   "best": "when  are gentle you shall have one too and not till then",
+   "fitness": 0.975,
+   "mismatches": [
+    {
+     "wrong": "",
+     "right": "you",
+     "dist": 3,
+     "wrong_is_word": false
+    }
+   ],
+   "class": "one_word_nonword"
+  },
+  {
+   "block": "B",
+   "run_id": "B|single84_none|s1.0|027",
+   "arm": "none",
+   "target": 84,
+   "best": "nay your need not to stop you  nose sir i spake but by a metaphor",
+   "fitness": 0.98462,
+   "class": "misaligned"
+  },
+  {
+   "block": "B",
+   "run_id": "B|single0_none|s1.0|027",
+   "arm": "none",
+   "target": 0,
+   "best": "might you not know she would do has she  a  done by sending me as letter",
+   "fitness": 0.97222,
+   "class": "misaligned"
+  },
+  {
+   "block": "B",
+   "run_id": "B|single0_none|s1.0|028",
+   "arm": "none",
+   "target": 0,
+   "best": "ight you not know she would do as she has done by sending me a letter",
+   "fitness": 0.95952,
+   "mismatches": [
+    {
+     "wrong": "ight",
+     "right": "might",
+     "dist": 1,
+     "wrong_is_word": false
+    }
+   ],
+   "class": "one_word_nonword"
+  },
+  {
+   "block": "B",
+   "run_id": "B|single16_none|s1.0|028",
+   "arm": "none",
+   "target": 16,
+   "best": "when you are gentle too shall have one and and not till then",
+   "fitness": 0.95833,
+   "mismatches": [
+    {
+     "wrong": "too",
+     "right": "you",
+     "dist": 2,
+     "wrong_is_word": true
+    },
+    {
+     "wrong": "and",
+     "right": "too",
+     "dist": 3,
+     "wrong_is_word": true
+    }
+   ],
+   "class": "several_words"
+  },
+  {
+   "block": "B",
+   "run_id": "B|single36_D|s1.0|028",
+   "arm": "D",
+   "target": 36,
+   "best": "if you knew how much they do to import  would make haste",
+   "fitness": 0.97458,
+   "mismatches": [
+    {
+     "wrong": "",
+     "right": "you",
+     "dist": 3,
+     "wrong_is_word": false
+    }
+   ],
+   "class": "one_word_nonword"
+  },
+  {
+   "block": "B",
+   "run_id": "B|single0_D|s1.0|028",
+   "arm": "D",
+   "target": 0,
+   "best": "might by you not know she would do as she has done as sending me a letter",
+   "fitness": 0.96575,
+   "class": "misaligned"
+  },
+  {
+   "block": "B",
+   "run_id": "B|single13_none|s1.0|029",
+   "arm": "none",
+   "target": 13,
+   "best": "irst i would have you note this is an honourable man",
+   "fitness": 0.94511,
+   "mismatches": [
+    {
+     "wrong": "irst",
+     "right": "first",
+     "dist": 1,
+     "wrong_is_word": false
+    }
+   ],
+   "class": "one_word_nonword"
+  },
+  {
+   "block": "B",
+   "run_id": "B|single36_D|s1.0|029",
+   "arm": "D",
+   "target": 36,
+   "best": "they   knew how much would do to import  if you do make haste",
+   "fitness": 0.86885,
+   "class": "misaligned"
+  },
+  {
+   "block": "B",
+   "run_id": "B|single36_none|s1.0|030",
+   "arm": "none",
+   "target": 36,
+   "best": "you knew how m if they do to import you would make haste",
+   "fitness": 0.90749,
+   "mismatches": [
+    {
+     "wrong": "you",
+     "right": "if",
+     "dist": 3,
+     "wrong_is_word": true
+    },
+    {
+     "wrong": "knew",
+     "right": "you",
+     "dist": 4,
+     "wrong_is_word": true
+    },
+    {
+     "wrong": "how",
+     "right": "knew",
+     "dist": 3,
+     "wrong_is_word": true
+    },
+    {
+     "wrong": "m",
+     "right": "how",
+     "dist": 3,
+     "wrong_is_word": false
+    },
+    {
+     "wrong": "if",
+     "right": "much",
+     "dist": 4,
+     "wrong_is_word": true
+    }
+   ],
+   "class": "several_words"
+  },
+  {
+   "block": "B",
+   "run_id": "B|single36_none|s1.0|031",
+   "arm": "none",
+   "target": 36,
+   "best": "if you knew how much they do to import  would make haste",
+   "fitness": 0.97458,
+   "mismatches": [
+    {
+     "wrong": "",
+     "right": "you",
+     "dist": 3,
+     "wrong_is_word": false
+    }
+   ],
+   "class": "one_word_nonword"
+  },
+  {
+   "block": "B",
+   "run_id": "B|single16_none|s1.0|031",
+   "arm": "none",
+   "target": 16,
+   "best": "hen you are gentle you when have one too and not till then",
+   "fitness": 0.91667,
+   "mismatches": [
+    {
+     "wrong": "hen",
+     "right": "when",
+     "dist": 1,
+     "wrong_is_word": true
+    },
+    {
+     "wrong": "when",
+     "right": "shall",
+     "dist": 4,
+     "wrong_is_word": true
+    }
+   ],
+   "class": "several_words"
+  },
+  {
+   "block": "B",
+   "run_id": "B|single0_none|s1.0|031",
+   "arm": "none",
+   "target": 0,
+   "best": "might you  know she would do as she has done by not ing me a letter",
+   "fitness": 0.91667,
+   "class": "misaligned"
+  },
+  {
+   "block": "B",
+   "run_id": "B|single16_D|s1.0|031",
+   "arm": "D",
+   "target": 16,
+   "best": "when   are gentle you shall have one too and not till then",
+   "fitness": 0.975,
+   "class": "misaligned"
+  },
+  {
+   "block": "B",
+   "run_id": "B|single84_D|s1.0|031",
+   "arm": "D",
+   "target": 84,
+   "best": "nay you need not to stop your nose sir i spake by  but a metaphor",
+   "fitness": 0.96923,
+   "class": "misaligned"
+  },
+  {
+   "block": "B",
+   "run_id": "B|single16_none|s1.0|032",
+   "arm": "none",
+   "target": 16,
+   "best": "hen you are gentle you when have one too and not till then",
+   "fitness": 0.91667,
+   "mismatches": [
+    {
+     "wrong": "hen",
+     "right": "when",
+     "dist": 1,
+     "wrong_is_word": true
+    },
+    {
+     "wrong": "when",
+     "right": "shall",
+     "dist": 4,
+     "wrong_is_word": true
+    }
+   ],
+   "class": "several_words"
+  },
+  {
+   "block": "B",
+   "run_id": "B|single36_D|s1.0|032",
+   "arm": "D",
+   "target": 36,
+   "best": "if  knew how much they do to import you would make haste",
+   "fitness": 0.97458,
+   "mismatches": [
+    {
+     "wrong": "",
+     "right": "you",
+     "dist": 3,
+     "wrong_is_word": false
+    }
+   ],
+   "class": "one_word_nonword"
+  },
+  {
+   "block": "B",
+   "run_id": "B|single0_none|s1.0|032",
+   "arm": "none",
+   "target": 0,
+   "best": "might you not know she would do has she  as done by sending me a letter",
+   "fitness": 0.98592,
+   "class": "misaligned"
+  },
+  {
+   "block": "B",
+   "run_id": "B|single36_D|s1.0|033",
+   "arm": "D",
+   "target": 36,
+   "best": "if you knew how much they do to import  would make haste",
+   "fitness": 0.97458,
+   "mismatches": [
+    {
+     "wrong": "",
+     "right": "you",
+     "dist": 3,
+     "wrong_is_word": false
+    }
+   ],
+   "class": "one_word_nonword"
+  },
+  {
+   "block": "B",
+   "run_id": "B|single36_none|s1.0|033",
+   "arm": "none",
+   "target": 36,
+   "best": "if y   knew you much they do to import y would make haste",
+   "fitness": 0.90749,
+   "class": "misaligned"
+  },
+  {
+   "block": "B",
+   "run_id": "B|single13_D|s1.0|033",
+   "arm": "D",
+   "target": 13,
+   "best": "first i an would have you note this is    honourable man",
+   "fitness": 0.95536,
+   "class": "misaligned"
+  },
+  {
+   "block": "B",
+   "run_id": "B|single36_D|s1.0|034",
+   "arm": "D",
+   "target": 36,
+   "best": "if  knew how much they do to import you would make haste",
+   "fitness": 0.97458,
+   "mismatches": [
+    {
+     "wrong": "",
+     "right": "you",
+     "dist": 3,
+     "wrong_is_word": false
+    }
+   ],
+   "class": "one_word_nonword"
+  },
+  {
+   "block": "B",
+   "run_id": "B|single0_none|s1.0|035",
+   "arm": "none",
+   "target": 0,
+   "best": "might you has know she would do as she has done by sendi not me a letter",
+   "fitness": 0.925,
+   "class": "misaligned"
+  },
+  {
+   "block": "B",
+   "run_id": "B|single36_D|s1.0|035",
+   "arm": "D",
+   "target": 36,
+   "best": "if  knew how much they do to import you would make haste",
+   "fitness": 0.97458,
+   "mismatches": [
+    {
+     "wrong": "",
+     "right": "you",
+     "dist": 3,
+     "wrong_is_word": false
+    }
+   ],
+   "class": "one_word_nonword"
+  },
+  {
+   "block": "B",
+   "run_id": "B|single84_none|s1.0|035",
+   "arm": "none",
+   "target": 84,
+   "best": "nay you need nose to stop your not  sir i spake but by a metaphor",
+   "fitness": 0.96923,
+   "class": "misaligned"
+  },
+  {
+   "block": "B",
+   "run_id": "B|single16_D|s1.0|035",
+   "arm": "D",
+   "target": 16,
+   "best": "en you are gentle you when have one too and not till then",
+   "fitness": 0.90833,
+   "mismatches": [
+    {
+     "wrong": "en",
+     "right": "when",
+     "dist": 2,
+     "wrong_is_word": true,
+     "step_fates": {
+      "word": 1.0
+     }
+    },
+    {
+     "wrong": "when",
+     "right": "shall",
+     "dist": 4,
+     "wrong_is_word": true,
+     "step_fates": {
+      "nonword_kept": 0.143,
+      "other_word": 0.721,
+      "back_to_wrong": 0.136
+     }
+    }
+   ],
+   "class": "several_words"
+  },
+  {
+   "block": "B",
+   "run_id": "B|single84_D|s1.0|035",
+   "arm": "D",
+   "target": 84,
+   "best": "nay you need not to stop your nose but i spake sir by a metaphor",
+   "fitness": 0.95312,
+   "mismatches": [
+    {
+     "wrong": "but",
+     "right": "sir",
+     "dist": 3,
+     "wrong_is_word": true,
+     "step_fates": {
+      "word": 0.667,
+      "nonword_kept": 0.333
+     }
+    },
+    {
+     "wrong": "sir",
+     "right": "but",
+     "dist": 3,
+     "wrong_is_word": true,
+     "step_fates": {
+      "word": 0.333,
+      "nonword_kept": 0.667
+     }
+    }
+   ],
+   "class": "several_words"
+  },
+  {
+   "block": "B",
+   "run_id": "B|single13_none|s1.0|036",
+   "arm": "none",
+   "target": 13,
+   "best": "irst i would have you note this is an honourable man",
+   "fitness": 0.94511,
+   "mismatches": [
+    {
+     "wrong": "irst",
+     "right": "first",
+     "dist": 1,
+     "wrong_is_word": false
+    }
+   ],
+   "class": "one_word_nonword"
+  },
+  {
+   "block": "B",
+   "run_id": "B|single0_none|s1.0|036",
+   "arm": "none",
+   "target": 0,
+   "best": "might you  by know she would do as she has done not sending me a letter",
+   "fitness": 0.95775,
+   "class": "misaligned"
+  },
+  {
+   "block": "B",
+   "run_id": "B|single16_none|s1.0|036",
+   "arm": "none",
+   "target": 16,
+   "best": "hen you are gentle you then  have one too and not till when",
+   "fitness": 0.90833,
+   "class": "misaligned"
+  },
+  {
+   "block": "B",
+   "run_id": "B|single36_D|s1.0|036",
+   "arm": "D",
+   "target": 36,
+   "best": "if you knew how much do they    to import you would make haste",
+   "fitness": 0.95968,
+   "class": "misaligned"
+  },
+  {
+   "block": "B",
+   "run_id": "B|single36_none|s1.0|036",
+   "arm": "none",
+   "target": 36,
+   "best": "if you knew how much they do  import to would make haste",
+   "fitness": 0.9661,
+   "mismatches": [
+    {
+     "wrong": "",
+     "right": "to",
+     "dist": 2,
+     "wrong_is_word": false
+    },
+    {
+     "wrong": "to",
+     "right": "you",
+     "dist": 2,
+     "wrong_is_word": true
+    }
+   ],
+   "class": "several_words"
+  },
+  {
+   "block": "B",
+   "run_id": "B|single16_none|s1.0|037",
+   "arm": "none",
+   "target": 16,
+   "best": "one      are gentle you shall have then too and not till when",
+   "fitness": 0.91803,
+   "class": "misaligned"
+  },
+  {
+   "block": "B",
+   "run_id": "B|single36_none|s1.0|038",
+   "arm": "none",
+   "target": 36,
+   "best": "if  knew how much they do to import you would make haste",
+   "fitness": 0.97458,
+   "mismatches": [
+    {
+     "wrong": "",
+     "right": "you",
+     "dist": 3,
+     "wrong_is_word": false
+    }
+   ],
+   "class": "one_word_nonword"
+  },
+  {
+   "block": "B",
+   "run_id": "B|single0_D|s1.0|037",
+   "arm": "D",
+   "target": 0,
+   "best": "might you not know she would done as she has do   by sending me a letter",
+   "fitness": 0.97222,
+   "class": "misaligned"
+  },
+  {
+   "block": "B",
+   "run_id": "B|single84_D|s1.0|038",
+   "arm": "D",
+   "target": 84,
+   "best": "nay you need not to stop your nose but i spake sir by a metaphor",
+   "fitness": 0.95312,
+   "mismatches": [
+    {
+     "wrong": "but",
+     "right": "sir",
+     "dist": 3,
+     "wrong_is_word": true,
+     "step_fates": {
+      "word": 0.667,
+      "nonword_kept": 0.333
+     }
+    },
+    {
+     "wrong": "sir",
+     "right": "but",
+     "dist": 3,
+     "wrong_is_word": true,
+     "step_fates": {
+      "word": 0.333,
+      "nonword_kept": 0.667
+     }
+    }
+   ],
+   "class": "several_words"
+  },
+  {
+   "block": "B",
+   "run_id": "B|single36_none|s1.0|039",
+   "arm": "none",
+   "target": 36,
+   "best": "if  knew how much they do to import you would make haste",
+   "fitness": 0.97458,
+   "mismatches": [
+    {
+     "wrong": "",
+     "right": "you",
+     "dist": 3,
+     "wrong_is_word": false
+    }
+   ],
+   "class": "one_word_nonword"
+  },
+  {
+   "block": "B",
+   "run_id": "B|single16_D|s1.0|039",
+   "arm": "D",
+   "target": 16,
+   "best": "hen you are gentle too when  have and one not till then",
+   "fitness": 0.84167,
+   "mismatches": [
+    {
+     "wrong": "hen",
+     "right": "when",
+     "dist": 1,
+     "wrong_is_word": true,
+     "step_fates": {
+      "word": 1.0
+     }
+    },
+    {
+     "wrong": "too",
+     "right": "you",
+     "dist": 2,
+     "wrong_is_word": true,
+     "step_fates": {
+      "nonword_kept": 1.0
+     }
+    },
+    {
+     "wrong": "when",
+     "right": "shall",
+     "dist": 4,
+     "wrong_is_word": true,
+     "step_fates": {
+      "nonword_kept": 0.143,
+      "other_word": 0.721,
+      "back_to_wrong": 0.136
+     }
+    },
+    {
+     "wrong": "",
+     "right": "have",
+     "dist": 4,
+     "wrong_is_word": false
+    },
+    {
+     "wrong": "have",
+     "right": "one",
+     "dist": 3,
+     "wrong_is_word": true,
+     "step_fates": {
+      "nonword_kept": 0.571,
+      "word": 0.286,
+      "other_word": 0.143
+     }
+    },
+    {
+     "wrong": "and",
+     "right": "too",
+     "dist": 3,
+     "wrong_is_word": true,
+     "step_fates": {
+      "nonword_kept": 1.0
+     }
+    },
+    {
+     "wrong": "one",
+     "right": "and",
+     "dist": 2,
+     "wrong_is_word": true,
+     "step_fates": {
+      "nonword_kept": 1.0
+     }
+    }
+   ],
+   "class": "several_words"
+  },
+  {
+   "block": "B",
+   "run_id": "B|single0_D|s1.0|039",
+   "arm": "D",
+   "target": 0,
+   "best": "might you  by know she would do as she has done not sending me a letter",
+   "fitness": 0.95775,
+   "class": "misaligned"
+  },
+  {
+   "block": "B",
+   "run_id": "B|single36_none|s1.0|040",
+   "arm": "none",
+   "target": 36,
+   "best": "if  knew how much they do to import you would make haste",
+   "fitness": 0.97458,
+   "mismatches": [
+    {
+     "wrong": "",
+     "right": "you",
+     "dist": 3,
+     "wrong_is_word": false
+    }
+   ],
+   "class": "one_word_nonword"
+  },
+  {
+   "block": "B",
+   "run_id": "B|single36_D|s1.0|040",
+   "arm": "D",
+   "target": 36,
+   "best": "if you knew how much they do to import to would make haste",
+   "fitness": 0.98305,
+   "mismatches": [
+    {
+     "wrong": "to",
+     "right": "you",
+     "dist": 2,
+     "wrong_is_word": true,
+     "step_fates": {
+      "nonword_kept": 0.5,
+      "word": 0.5
+     }
+    }
+   ],
+   "class": "one_word_valid"
+  },
+  {
+   "block": "B",
+   "run_id": "B|single0_none|s1.0|041",
+   "arm": "none",
+   "target": 0,
+   "best": "might you not know  has would do as she has done by sending me a letter",
+   "fitness": 0.97887,
+   "class": "misaligned"
+  },
+  {
+   "block": "B",
+   "run_id": "B|single36_D|s1.0|041",
+   "arm": "D",
+   "target": 36,
+   "best": "if you knew how much they  to import do would make haste",
+   "fitness": 0.9661,
+   "mismatches": [
+    {
+     "wrong": "",
+     "right": "do",
+     "dist": 2,
+     "wrong_is_word": false
+    },
+    {
+     "wrong": "do",
+     "right": "you",
+     "dist": 2,
+     "wrong_is_word": true,
+     "step_fates": {
+      "nonword_kept": 0.5,
+      "word": 0.5
+     }
+    }
+   ],
+   "class": "several_words"
+  },
+  {
+   "block": "B",
+   "run_id": "B|single36_none|s1.0|041",
+   "arm": "none",
+   "target": 36,
+   "best": "if  knew how much they do to import you would make haste",
+   "fitness": 0.97458,
+   "mismatches": [
+    {
+     "wrong": "",
+     "right": "you",
+     "dist": 3,
+     "wrong_is_word": false
+    }
+   ],
+   "class": "one_word_nonword"
+  },
+  {
+   "block": "B",
+   "run_id": "B|single16_D|s1.0|041",
+   "arm": "D",
+   "target": 16,
+   "best": "when too are gentle you shall have one  and not till then",
+   "fitness": 0.95833,
+   "mismatches": [
+    {
+     "wrong": "too",
+     "right": "you",
+     "dist": 2,
+     "wrong_is_word": true,
+     "step_fates": {
+      "nonword_kept": 1.0
+     }
+    },
+    {
+     "wrong": "",
+     "right": "too",
+     "dist": 3,
+     "wrong_is_word": false
+    }
+   ],
+   "class": "several_words"
+  },
+  {
+   "block": "B",
+   "run_id": "B|single84_D|s1.0|041",
+   "arm": "D",
+   "target": 84,
+   "best": "ay you nay not to stop your nose sir i spake but by a metaphor",
+   "fitness": 0.93542,
+   "mismatches": [
+    {
+     "wrong": "ay",
+     "right": "nay",
+     "dist": 1,
+     "wrong_is_word": true,
+     "step_fates": {
+      "word": 1.0
+     }
+    },
+    {
+     "wrong": "nay",
+     "right": "need",
+     "dist": 3,
+     "wrong_is_word": true,
+     "step_fates": {
+      "nonword_kept": 0.667,
+      "word": 0.167,
+      "other_word": 0.167
+     }
+    }
+   ],
+   "class": "several_words"
+  },
+  {
+   "block": "B",
+   "run_id": "B|single36_D|s1.0|042",
+   "arm": "D",
+   "target": 36,
+   "best": "if do knew how much they  to import you would make haste",
+   "fitness": 0.9661,
+   "mismatches": [
+    {
+     "wrong": "do",
+     "right": "you",
+     "dist": 2,
+     "wrong_is_word": true,
+     "step_fates": {
+      "nonword_kept": 0.5,
+      "word": 0.5
+     }
+    },
+    {
+     "wrong": "",
+     "right": "do",
+     "dist": 2,
+     "wrong_is_word": false
+    }
+   ],
+   "class": "several_words"
+  },
+  {
+   "block": "B",
+   "run_id": "B|single0_none|s1.0|042",
+   "arm": "none",
+   "target": 0,
+   "best": "might you not know she a would    has  letter done do sending me as  by   ",
+   "fitness": 0.86486,
+   "class": "misaligned"
+  },
+  {
+   "block": "B",
+   "run_id": "B|single16_D|s1.0|042",
+   "arm": "D",
+   "target": 16,
+   "best": "when  are gentle you shall have one too and not till then",
+   "fitness": 0.975,
+   "mismatches": [
+    {
+     "wrong": "",
+     "right": "you",
+     "dist": 3,
+     "wrong_is_word": false
+    }
+   ],
+   "class": "one_word_nonword"
+  },
+  {
+   "block": "B",
+   "run_id": "B|single0_D|s1.0|042",
+   "arm": "D",
+   "target": 0,
+   "best": "might you not know she would do as she  a  done by sending me has letter",
+   "fitness": 0.97222,
+   "class": "misaligned"
+  },
+  {
+   "block": "B",
+   "run_id": "B|single36_none|s1.0|043",
+   "arm": "none",
+   "target": 36,
+   "best": "if to knew how much they do to import you would make haste",
+   "fitness": 0.98305,
+   "mismatches": [
+    {
+     "wrong": "to",
+     "right": "you",
+     "dist": 2,
+     "wrong_is_word": true
+    }
+   ],
+   "class": "one_word_valid"
+  },
+  {
+   "block": "B",
+   "run_id": "B|single36_D|s1.0|043",
+   "arm": "D",
+   "target": 36,
+   "best": "if you knew how much they  to import do would make haste",
+   "fitness": 0.9661,
+   "mismatches": [
+    {
+     "wrong": "",
+     "right": "do",
+     "dist": 2,
+     "wrong_is_word": false
+    },
+    {
+     "wrong": "do",
+     "right": "you",
+     "dist": 2,
+     "wrong_is_word": true,
+     "step_fates": {
+      "nonword_kept": 0.5,
+      "word": 0.5
+     }
+    }
+   ],
+   "class": "several_words"
+  },
+  {
+   "block": "B",
+   "run_id": "B|single0_D|s1.0|043",
+   "arm": "D",
+   "target": 0,
+   "best": "might you not know she would done as she has do   by sending me a letter",
+   "fitness": 0.97222,
+   "class": "misaligned"
+  },
+  {
+   "block": "B",
+   "run_id": "B|single13_none|s1.0|044",
+   "arm": "none",
+   "target": 13,
+   "best": "irst i would have you note this is an honourable man",
+   "fitness": 0.94511,
+   "mismatches": [
+    {
+     "wrong": "irst",
+     "right": "first",
+     "dist": 1,
+     "wrong_is_word": false
+    }
+   ],
+   "class": "one_word_nonword"
+  },
+  {
+   "block": "B",
+   "run_id": "B|single84_D|s1.0|043",
+   "arm": "D",
+   "target": 84,
+   "best": "nay you need not to stop your nose but i spake sir by a metaphor",
+   "fitness": 0.95312,
+   "mismatches": [
+    {
+     "wrong": "but",
+     "right": "sir",
+     "dist": 3,
+     "wrong_is_word": true,
+     "step_fates": {
+      "word": 0.667,
+      "nonword_kept": 0.333
+     }
+    },
+    {
+     "wrong": "sir",
+     "right": "but",
+     "dist": 3,
+     "wrong_is_word": true,
+     "step_fates": {
+      "word": 0.333,
+      "nonword_kept": 0.667
+     }
+    }
+   ],
+   "class": "several_words"
+  },
+  {
+   "block": "B",
+   "run_id": "B|single0_none|s1.0|044",
+   "arm": "none",
+   "target": 0,
+   "best": "might you not know she would do has she  as done by sending me a letter",
+   "fitness": 0.98592,
+   "class": "misaligned"
+  },
+  {
+   "block": "B",
+   "run_id": "B|single36_none|s1.0|044",
+   "arm": "none",
+   "target": 36,
+   "best": "if you knew how much they do to import to would make haste",
+   "fitness": 0.98305,
+   "mismatches": [
+    {
+     "wrong": "to",
+     "right": "you",
+     "dist": 2,
+     "wrong_is_word": true
+    }
+   ],
+   "class": "one_word_valid"
+  },
+  {
+   "block": "B",
+   "run_id": "B|single13_none|s1.0|045",
+   "arm": "none",
+   "target": 13,
+   "best": "irst i would have you note this is an honourable man",
+   "fitness": 0.94511,
+   "mismatches": [
+    {
+     "wrong": "irst",
+     "right": "first",
+     "dist": 1,
+     "wrong_is_word": false
+    }
+   ],
+   "class": "one_word_nonword"
+  },
+  {
+   "block": "B",
+   "run_id": "B|single16_none|s1.0|045",
+   "arm": "none",
+   "target": 16,
+   "best": "hen  are too tle you when have one and and not till then",
+   "fitness": 0.79167,
+   "class": "misaligned"
+  },
+  {
+   "block": "B",
+   "run_id": "B|single36_D|s1.0|045",
+   "arm": "D",
+   "target": 36,
+   "best": "if to  knew how much they do  import you would make haste",
+   "fitness": 0.9661,
+   "class": "misaligned"
+  },
+  {
+   "block": "B",
+   "run_id": "B|single16_D|s1.0|045",
+   "arm": "D",
+   "target": 16,
+   "best": "when  are gentle you shall have one too and not till then",
+   "fitness": 0.975,
+   "mismatches": [
+    {
+     "wrong": "",
+     "right": "you",
+     "dist": 3,
+     "wrong_is_word": false
+    }
+   ],
+   "class": "one_word_nonword"
+  },
+  {
+   "block": "B",
+   "run_id": "B|single0_none|s1.0|045",
+   "arm": "none",
+   "target": 0,
+   "best": "might you not know  has would do as she has done by sending me a letter",
+   "fitness": 0.97887,
+   "class": "misaligned"
+  },
+  {
+   "block": "B",
+   "run_id": "B|single36_none|s1.0|045",
+   "arm": "none",
+   "target": 36,
+   "best": "if you knew how much they do to import to  would make haste",
+   "fitness": 0.98305,
+   "class": "misaligned"
+  },
+  {
+   "block": "B",
+   "run_id": "B|single84_none|s1.0|045",
+   "arm": "none",
+   "target": 84,
+   "best": "nay your need not to stop you  nose sir i spake but by a metaphor",
+   "fitness": 0.98462,
+   "class": "misaligned"
+  },
+  {
+   "block": "B",
+   "run_id": "B|single13_D|s1.0|045",
+   "arm": "D",
+   "target": 13,
+   "best": "first i would have you note this is man honourable  an",
+   "fitness": 0.98148,
+   "class": "misaligned"
+  },
+  {
+   "block": "B",
+   "run_id": "B|single0_D|s1.0|045",
+   "arm": "D",
+   "target": 0,
+   "best": "might you not know  would do as she has done by sending me a letter",
+   "fitness": 0.97857,
+   "mismatches": [
+    {
+     "wrong": "",
+     "right": "she",
+     "dist": 3,
+     "wrong_is_word": false
+    }
+   ],
+   "class": "one_word_nonword"
+  },
+  {
+   "block": "B",
+   "run_id": "B|single36_none|s1.0|046",
+   "arm": "none",
+   "target": 36,
+   "best": "you knew how m if they do to import you would make haste",
+   "fitness": 0.90749,
+   "mismatches": [
+    {
+     "wrong": "you",
+     "right": "if",
+     "dist": 3,
+     "wrong_is_word": true
+    },
+    {
+     "wrong": "knew",
+     "right": "you",
+     "dist": 4,
+     "wrong_is_word": true
+    },
+    {
+     "wrong": "how",
+     "right": "knew",
+     "dist": 3,
+     "wrong_is_word": true
+    },
+    {
+     "wrong": "m",
+     "right": "how",
+     "dist": 3,
+     "wrong_is_word": false
+    },
+    {
+     "wrong": "if",
+     "right": "much",
+     "dist": 4,
+     "wrong_is_word": true
+    }
+   ],
+   "class": "several_words"
+  },
+  {
+   "block": "B",
+   "run_id": "B|single0_none|s1.0|046",
+   "arm": "none",
+   "target": 0,
+   "best": "might you not know she would do as she  a  done by sending me has letter",
+   "fitness": 0.97222,
+   "class": "misaligned"
+  },
+  {
+   "block": "B",
+   "run_id": "B|single36_D|s1.0|046",
+   "arm": "D",
+   "target": 36,
+   "best": "if     knew how much they do to import you would make haste",
+   "fitness": 0.97458,
+   "class": "misaligned"
+  },
+  {
+   "block": "B",
+   "run_id": "B|single16_D|s1.0|046",
+   "arm": "D",
+   "target": 16,
+   "best": "when you are gentle too shall have one too and not till then",
+   "fitness": 0.98333,
+   "mismatches": [
+    {
+     "wrong": "too",
+     "right": "you",
+     "dist": 2,
+     "wrong_is_word": true,
+     "step_fates": {
+      "nonword_kept": 1.0
+     }
+    }
+   ],
+   "class": "one_word_valid"
+  },
+  {
+   "block": "B",
+   "run_id": "B|single16_D|s1.0|047",
+   "arm": "D",
+   "target": 16,
+   "best": "when  are gentle you shall have one too and not till then",
+   "fitness": 0.975,
+   "mismatches": [
+    {
+     "wrong": "",
+     "right": "you",
+     "dist": 3,
+     "wrong_is_word": false
+    }
+   ],
+   "class": "one_word_nonword"
+  },
+  {
+   "block": "B",
+   "run_id": "B|single84_D|s1.0|047",
+   "arm": "D",
+   "target": 84,
+   "best": "ay you need not to stop your nose sir i spake but by a metaphor",
+   "fitness": 0.95885,
+   "mismatches": [
+    {
+     "wrong": "ay",
+     "right": "nay",
+     "dist": 1,
+     "wrong_is_word": true,
+     "step_fates": {
+      "word": 1.0
+     }
+    }
+   ],
+   "class": "one_word_valid"
+  },
+  {
+   "block": "B",
+   "run_id": "B|single0_none|s1.0|048",
+   "arm": "none",
+   "target": 0,
+   "best": "might you not know she would do has she  a  done by sending me as letter",
+   "fitness": 0.97222,
+   "class": "misaligned"
+  },
+  {
+   "block": "B",
+   "run_id": "B|single36_none|s1.0|048",
+   "arm": "none",
+   "target": 36,
+   "best": "if do knew how much they  to import you would make haste",
+   "fitness": 0.9661,
+   "mismatches": [
+    {
+     "wrong": "do",
+     "right": "you",
+     "dist": 2,
+     "wrong_is_word": true
+    },
+    {
+     "wrong": "",
+     "right": "do",
+     "dist": 2,
+     "wrong_is_word": false
+    }
+   ],
+   "class": "several_words"
+  },
+  {
+   "block": "B",
+   "run_id": "B|single36_D|s1.0|048",
+   "arm": "D",
+   "target": 36,
+   "best": "if y knew how much to y do   import you would make haste",
+   "fitness": 0.90749,
+   "class": "misaligned"
+  },
+  {
+   "block": "B",
+   "run_id": "B|single16_none|s1.0|048",
+   "arm": "none",
+   "target": 16,
+   "best": "when you are gen too you shall have one     and not till then",
+   "fitness": 0.90915,
+   "class": "misaligned"
+  },
+  {
+   "block": "B",
+   "run_id": "B|single13_D|s1.0|048",
+   "arm": "D",
+   "target": 13,
+   "best": "is  i would have you note this first an honourable man",
+   "fitness": 0.94444,
+   "class": "misaligned"
+  },
+  {
+   "block": "B",
+   "run_id": "B|single36_none|s1.0|049",
+   "arm": "none",
+   "target": 36,
+   "best": "if do knew how much they do to import you would make haste",
+   "fitness": 0.98305,
+   "mismatches": [
+    {
+     "wrong": "do",
+     "right": "you",
+     "dist": 2,
+     "wrong_is_word": true
+    }
+   ],
+   "class": "one_word_valid"
+  },
+  {
+   "block": "B",
+   "run_id": "B|single84_none|s1.0|049",
+   "arm": "none",
+   "target": 84,
+   "best": "y your need not to stop you nose sir i   a but by a y nay or",
+   "fitness": 0.83177,
+   "class": "misaligned"
+  },
+  {
+   "block": "B",
+   "run_id": "B|single36_D|s1.0|049",
+   "arm": "D",
+   "target": 36,
+   "best": "if do knew how much they do to import you would make haste",
+   "fitness": 0.98305,
+   "mismatches": [
+    {
+     "wrong": "do",
+     "right": "you",
+     "dist": 2,
+     "wrong_is_word": true,
+     "step_fates": {
+      "nonword_kept": 0.5,
+      "word": 0.5
+     }
+    }
+   ],
+   "class": "one_word_valid"
+  },
+  {
+   "block": "B",
+   "run_id": "B|single16_none|s1.0|050",
+   "arm": "none",
+   "target": 16,
+   "best": "hen you are gentle you when have one too and not till then",
+   "fitness": 0.91667,
+   "mismatches": [
+    {
+     "wrong": "hen",
+     "right": "when",
+     "dist": 1,
+     "wrong_is_word": true
+    },
+    {
+     "wrong": "when",
+     "right": "shall",
+     "dist": 4,
+     "wrong_is_word": true
+    }
+   ],
+   "class": "several_words"
+  },
+  {
+   "block": "B",
+   "run_id": "B|single13_none|s1.0|051",
+   "arm": "none",
+   "target": 13,
+   "best": "first i would have you note this is man honourable  an",
+   "fitness": 0.98148,
+   "class": "misaligned"
+  },
+  {
+   "block": "B",
+   "run_id": "B|single16_D|s1.0|051",
+   "arm": "D",
+   "target": 16,
+   "best": "when  o  are gentle you shall have one o and not till then",
+   "fitness": 0.925,
+   "class": "misaligned"
+  },
+  {
+   "block": "B",
+   "run_id": "B|single36_D|s1.0|051",
+   "arm": "D",
+   "target": 36,
+   "best": "if you knew how much they do to import to  would make haste",
+   "fitness": 0.98305,
+   "class": "misaligned"
+  },
+  {
+   "block": "B",
+   "run_id": "B|single36_none|s1.0|052",
+   "arm": "none",
+   "target": 36,
+   "best": "if  knew how much they do to import you would make haste",
+   "fitness": 0.97458,
+   "mismatches": [
+    {
+     "wrong": "",
+     "right": "you",
+     "dist": 3,
+     "wrong_is_word": false
+    }
+   ],
+   "class": "one_word_nonword"
+  },
+  {
+   "block": "B",
+   "run_id": "B|single16_D|s1.0|052",
+   "arm": "D",
+   "target": 16,
+   "best": "when   are gentle you shall have one too and not till then",
+   "fitness": 0.975,
+   "class": "misaligned"
+  },
+  {
+   "block": "B",
+   "run_id": "B|single84_none|s1.0|053",
+   "arm": "none",
+   "target": 84,
+   "best": "nay your need not to stop you  nose sir i spake but by a metaphor",
+   "fitness": 0.98462,
+   "class": "misaligned"
+  },
+  {
+   "block": "B",
+   "run_id": "B|single16_D|s1.0|053",
+   "arm": "D",
+   "target": 16,
+   "best": "when too are gentle you shall have one too and not till then",
+   "fitness": 0.98333,
+   "mismatches": [
+    {
+     "wrong": "too",
+     "right": "you",
+     "dist": 2,
+     "wrong_is_word": true,
+     "step_fates": {
+      "nonword_kept": 1.0
+     }
+    }
+   ],
+   "class": "one_word_valid"
+  },
+  {
+   "block": "B",
+   "run_id": "B|single13_none|s1.0|054",
+   "arm": "none",
+   "target": 13,
+   "best": "irst i would have you note this is an honourable man",
+   "fitness": 0.94511,
+   "mismatches": [
+    {
+     "wrong": "irst",
+     "right": "first",
+     "dist": 1,
+     "wrong_is_word": false
+    }
+   ],
+   "class": "one_word_nonword"
+  },
+  {
+   "block": "B",
+   "run_id": "B|single36_none|s1.0|054",
+   "arm": "none",
+   "target": 36,
+   "best": "if how knew  much they do to import you would make haste",
+   "fitness": 0.95763,
+   "mismatches": [
+    {
+     "wrong": "how",
+     "right": "you",
+     "dist": 2,
+     "wrong_is_word": true
+    },
+    {
+     "wrong": "",
+     "right": "how",
+     "dist": 3,
+     "wrong_is_word": false
+    }
+   ],
+   "class": "several_words"
+  },
+  {
+   "block": "B",
+   "run_id": "B|single36_D|s1.0|054",
+   "arm": "D",
+   "target": 36,
+   "best": "if do  knew how much they  to import you would make haste",
+   "fitness": 0.9661,
+   "class": "misaligned"
+  },
+  {
+   "block": "B",
+   "run_id": "B|single0_none|s1.0|055",
+   "arm": "none",
+   "target": 0,
+   "best": "might you not know she would do a  she has done by sending me as letter",
+   "fitness": 0.98592,
+   "class": "misaligned"
+  },
+  {
+   "block": "B",
+   "run_id": "B|single36_none|s1.0|055",
+   "arm": "none",
+   "target": 36,
+   "best": "if to knew how much they do  import you would make haste",
+   "fitness": 0.9661,
+   "mismatches": [
+    {
+     "wrong": "to",
+     "right": "you",
+     "dist": 2,
+     "wrong_is_word": true
+    },
+    {
+     "wrong": "",
+     "right": "to",
+     "dist": 2,
+     "wrong_is_word": false
+    }
+   ],
+   "class": "several_words"
+  },
+  {
+   "block": "B",
+   "run_id": "B|single0_D|s1.0|055",
+   "arm": "D",
+   "target": 0,
+   "best": "might you not know she would do has she  as done by sending me a letter",
+   "fitness": 0.98592,
+   "class": "misaligned"
+  },
+  {
+   "block": "B",
+   "run_id": "B|single16_none|s1.0|056",
+   "arm": "none",
+   "target": 16,
+   "best": "when you are gentle you shall have and too one not till then",
+   "fitness": 0.96667,
+   "mismatches": [
+    {
+     "wrong": "and",
+     "right": "one",
+     "dist": 2,
+     "wrong_is_word": true
+    },
+    {
+     "wrong": "one",
+     "right": "and",
+     "dist": 2,
+     "wrong_is_word": true
+    }
+   ],
+   "class": "several_words"
+  },
+  {
+   "block": "B",
+   "run_id": "B|single36_D|s1.0|056",
+   "arm": "D",
+   "target": 36,
+   "best": "if  knew how much they do to import you would make haste",
+   "fitness": 0.97458,
+   "mismatches": [
+    {
+     "wrong": "",
+     "right": "you",
+     "dist": 3,
+     "wrong_is_word": false
+    }
+   ],
+   "class": "one_word_nonword"
+  },
+  {
+   "block": "B",
+   "run_id": "B|single16_D|s1.0|056",
+   "arm": "D",
+   "target": 16,
+   "best": "when  are gentle you shall have one too and not till then",
+   "fitness": 0.975,
+   "mismatches": [
+    {
+     "wrong": "",
+     "right": "you",
+     "dist": 3,
+     "wrong_is_word": false
+    }
+   ],
+   "class": "one_word_nonword"
+  },
+  {
+   "block": "B",
+   "run_id": "B|single36_none|s1.0|056",
+   "arm": "none",
+   "target": 36,
+   "best": "if do knew how much they do to import you would make haste",
+   "fitness": 0.98305,
+   "mismatches": [
+    {
+     "wrong": "do",
+     "right": "you",
+     "dist": 2,
+     "wrong_is_word": true
+    }
+   ],
+   "class": "one_word_valid"
+  },
+  {
+   "block": "B",
+   "run_id": "B|single84_D|s1.0|056",
+   "arm": "D",
+   "target": 84,
+   "best": "ay you need not to stop your nose sir i spake but by a metaphor",
+   "fitness": 0.95885,
+   "mismatches": [
+    {
+     "wrong": "ay",
+     "right": "nay",
+     "dist": 1,
+     "wrong_is_word": true,
+     "step_fates": {
+      "word": 1.0
+     }
+    }
+   ],
+   "class": "one_word_valid"
+  },
+  {
+   "block": "B",
+   "run_id": "B|single0_D|s1.0|056",
+   "arm": "D",
+   "target": 0,
+   "best": "might you not know she would do has she  a  done by sending me as letter",
+   "fitness": 0.97222,
+   "class": "misaligned"
+  },
+  {
+   "block": "B",
+   "run_id": "B|single16_D|s1.0|057",
+   "arm": "D",
+   "target": 16,
+   "best": "when  are gentle you shall have one too and not till then",
+   "fitness": 0.975,
+   "mismatches": [
+    {
+     "wrong": "",
+     "right": "you",
+     "dist": 3,
+     "wrong_is_word": false
+    }
+   ],
+   "class": "one_word_nonword"
+  },
+  {
+   "block": "B",
+   "run_id": "B|single0_D|s1.0|057",
+   "arm": "D",
+   "target": 0,
+   "best": "might you not know   would do as she has done by sending me a letter",
+   "fitness": 0.97857,
+   "class": "misaligned"
+  },
+  {
+   "block": "B",
+   "run_id": "B|single13_none|s1.0|058",
+   "arm": "none",
+   "target": 13,
+   "best": "irst i would have you note this is an honourable man",
+   "fitness": 0.94511,
+   "mismatches": [
+    {
+     "wrong": "irst",
+     "right": "first",
+     "dist": 1,
+     "wrong_is_word": false
+    }
+   ],
+   "class": "one_word_nonword"
+  },
+  {
+   "block": "B",
+   "run_id": "B|single16_none|s1.0|058",
+   "arm": "none",
+   "target": 16,
+   "best": "when  are gentle you shall have one too and not till then",
+   "fitness": 0.975,
+   "mismatches": [
+    {
+     "wrong": "",
+     "right": "you",
+     "dist": 3,
+     "wrong_is_word": false
+    }
+   ],
+   "class": "one_word_nonword"
+  },
+  {
+   "block": "B",
+   "run_id": "B|single0_none|s1.0|058",
+   "arm": "none",
+   "target": 0,
+   "best": "might you not know  has would do as she has done by sending me a letter",
+   "fitness": 0.97887,
+   "class": "misaligned"
+  },
+  {
+   "block": "B",
+   "run_id": "B|single36_none|s1.0|058",
+   "arm": "none",
+   "target": 36,
+   "best": "if  knew how much they do to import you would make haste",
+   "fitness": 0.97458,
+   "mismatches": [
+    {
+     "wrong": "",
+     "right": "you",
+     "dist": 3,
+     "wrong_is_word": false
+    }
+   ],
+   "class": "one_word_nonword"
+  },
+  {
+   "block": "B",
+   "run_id": "B|single13_D|s1.0|058",
+   "arm": "D",
+   "target": 13,
+   "best": "is  i would have you note this first an honourable man",
+   "fitness": 0.94444,
+   "class": "misaligned"
+  },
+  {
+   "block": "B",
+   "run_id": "B|single13_none|s1.0|059",
+   "arm": "none",
+   "target": 13,
+   "best": "irst i would have you note this is an honourable man",
+   "fitness": 0.94511,
+   "mismatches": [
+    {
+     "wrong": "irst",
+     "right": "first",
+     "dist": 1,
+     "wrong_is_word": false
+    }
+   ],
+   "class": "one_word_nonword"
+  },
+  {
+   "block": "B",
+   "run_id": "B|single16_D|s1.0|059",
+   "arm": "D",
+   "target": 16,
+   "best": "when   are gentle you shall have one too and not till then",
+   "fitness": 0.975,
+   "class": "misaligned"
+  },
+  {
+   "block": "B",
+   "run_id": "B|single0_none|s1.0|059",
+   "arm": "none",
+   "target": 0,
+   "best": "might you not know h would do as she h done by sending me a letter",
+   "fitness": 0.9381,
+   "mismatches": [
+    {
+     "wrong": "h",
+     "right": "she",
+     "dist": 2,
+     "wrong_is_word": false
+    },
+    {
+     "wrong": "h",
+     "right": "has",
+     "dist": 2,
+     "wrong_is_word": false
+    }
+   ],
+   "class": "several_words"
+  },
+  {
+   "block": "B",
+   "run_id": "B|single13_D|s1.0|059",
+   "arm": "D",
+   "target": 13,
+   "best": "is  i would have you note this first an honourable man",
+   "fitness": 0.94444,
+   "class": "misaligned"
+  },
+  {
+   "block": "B",
+   "run_id": "B|single0_D|s1.0|059",
+   "arm": "D",
+   "target": 0,
+   "best": "might you not know  would do as she has done by sending me a letter",
+   "fitness": 0.97857,
+   "mismatches": [
+    {
+     "wrong": "",
+     "right": "she",
+     "dist": 3,
+     "wrong_is_word": false
+    }
+   ],
+   "class": "one_word_nonword"
+  },
+  {
+   "block": "B",
+   "run_id": "B|single0_none|s1.0|060",
+   "arm": "none",
+   "target": 0,
+   "best": "might you by  know she would do as she has done not sending me a letter",
+   "fitness": 0.95775,
+   "class": "misaligned"
+  },
+  {
+   "block": "B",
+   "run_id": "B|single36_none|s1.0|060",
+   "arm": "none",
+   "target": 36,
+   "best": "if you knew how much they do to import to would make haste",
+   "fitness": 0.98305,
+   "mismatches": [
+    {
+     "wrong": "to",
+     "right": "you",
+     "dist": 2,
+     "wrong_is_word": true
+    }
+   ],
+   "class": "one_word_valid"
+  },
+  {
+   "block": "B",
+   "run_id": "B|single13_D|s1.0|060",
+   "arm": "D",
+   "target": 13,
+   "best": "is  i would have you note this first an honourable man",
+   "fitness": 0.94444,
+   "class": "misaligned"
+  },
+  {
+   "block": "B",
+   "run_id": "B|single0_D|s1.0|060",
+   "arm": "D",
+   "target": 0,
+   "best": "might you not know she would do has she  as done by sending me a letter",
+   "fitness": 0.98592,
+   "class": "misaligned"
+  },
+  {
+   "block": "B",
+   "run_id": "B|single36_D|s1.0|061",
+   "arm": "D",
+   "target": 36,
+   "best": "if you knew do  much they do how import to  would make haste",
+   "fitness": 0.95,
+   "class": "misaligned"
+  },
+  {
+   "block": "B",
+   "run_id": "B|single0_none|s1.0|062",
+   "arm": "none",
+   "target": 0,
+   "best": "might you not know she would do has she  as done by sending me a letter",
+   "fitness": 0.98592,
+   "class": "misaligned"
+  },
+  {
+   "block": "B",
+   "run_id": "B|single16_none|s1.0|062",
+   "arm": "none",
+   "target": 16,
+   "best": "hen you are gentle you then have one too and not till when",
+   "fitness": 0.90833,
+   "mismatches": [
+    {
+     "wrong": "hen",
+     "right": "when",
+     "dist": 1,
+     "wrong_is_word": true
+    },
+    {
+     "wrong": "then",
+     "right": "shall",
+     "dist": 4,
+     "wrong_is_word": true
+    },
+    {
+     "wrong": "when",
+     "right": "then",
+     "dist": 1,
+     "wrong_is_word": true
+    }
+   ],
+   "class": "several_words"
+  },
+  {
+   "block": "B",
+   "run_id": "B|single16_D|s1.0|062",
+   "arm": "D",
+   "target": 16,
+   "best": "when  are gentle you shall have one too and not till then",
+   "fitness": 0.975,
+   "mismatches": [
+    {
+     "wrong": "",
+     "right": "you",
+     "dist": 3,
+     "wrong_is_word": false
+    }
+   ],
+   "class": "one_word_nonword"
+  },
+  {
+   "block": "B",
+   "run_id": "B|single36_D|s1.0|062",
+   "arm": "D",
+   "target": 36,
+   "best": "if  knew how much they do to import you would make haste",
+   "fitness": 0.97458,
+   "mismatches": [
+    {
+     "wrong": "",
+     "right": "you",
+     "dist": 3,
+     "wrong_is_word": false
+    }
+   ],
+   "class": "one_word_nonword"
+  },
+  {
+   "block": "B",
+   "run_id": "B|single0_none|s1.0|063",
+   "arm": "none",
+   "target": 0,
+   "best": "ght you not know she would do as she has done by sending me a letter",
+   "fitness": 0.95238,
+   "mismatches": [
+    {
+     "wrong": "ght",
+     "right": "might",
+     "dist": 2,
+     "wrong_is_word": false
+    }
+   ],
+   "class": "one_word_nonword"
+  },
+  {
+   "block": "B",
+   "run_id": "B|single0_D|s1.0|063",
+   "arm": "D",
+   "target": 0,
+   "best": "might you not know she would do has she  as done by sending me a letter",
+   "fitness": 0.98592,
+   "class": "misaligned"
+  },
+  {
+   "block": "B",
+   "run_id": "B|single36_none|s1.0|064",
+   "arm": "none",
+   "target": 36,
+   "best": "if do knew how much they do to import you would make haste",
+   "fitness": 0.98305,
+   "mismatches": [
+    {
+     "wrong": "do",
+     "right": "you",
+     "dist": 2,
+     "wrong_is_word": true
+    }
+   ],
+   "class": "one_word_valid"
+  },
+  {
+   "block": "B",
+   "run_id": "B|single16_D|s1.0|064",
+   "arm": "D",
+   "target": 16,
+   "best": "when  are gentle you shall have one too and not till then",
+   "fitness": 0.975,
+   "mismatches": [
+    {
+     "wrong": "",
+     "right": "you",
+     "dist": 3,
+     "wrong_is_word": false
+    }
+   ],
+   "class": "one_word_nonword"
+  },
+  {
+   "block": "B",
+   "run_id": "B|single84_none|s1.0|064",
+   "arm": "none",
+   "target": 84,
+   "best": "nay you need not to stop your nose but i spake sir by a metaphor",
+   "fitness": 0.95312,
+   "mismatches": [
+    {
+     "wrong": "but",
+     "right": "sir",
+     "dist": 3,
+     "wrong_is_word": true
+    },
+    {
+     "wrong": "sir",
+     "right": "but",
+     "dist": 3,
+     "wrong_is_word": true
+    }
+   ],
+   "class": "several_words"
+  },
+  {
+   "block": "B",
+   "run_id": "B|single36_D|s1.0|064",
+   "arm": "D",
+   "target": 36,
+   "best": "if  knew how much they do to import you would make haste",
+   "fitness": 0.97458,
+   "mismatches": [
+    {
+     "wrong": "",
+     "right": "you",
+     "dist": 3,
+     "wrong_is_word": false
+    }
+   ],
+   "class": "one_word_nonword"
+  },
+  {
+   "block": "B",
+   "run_id": "B|single36_none|s1.0|065",
+   "arm": "none",
+   "target": 36,
+   "best": "if do knew how much they  to import you would make haste",
+   "fitness": 0.9661,
+   "mismatches": [
+    {
+     "wrong": "do",
+     "right": "you",
+     "dist": 2,
+     "wrong_is_word": true
+    },
+    {
+     "wrong": "",
+     "right": "do",
+     "dist": 2,
+     "wrong_is_word": false
+    }
+   ],
+   "class": "several_words"
+  },
+  {
+   "block": "B",
+   "run_id": "B|single36_none|s1.0|066",
+   "arm": "none",
+   "target": 36,
+   "best": "if do knew how much they   import you would make ha to",
+   "fitness": 0.89054,
+   "class": "misaligned"
+  },
+  {
+   "block": "B",
+   "run_id": "B|single16_D|s1.0|066",
+   "arm": "D",
+   "target": 16,
+   "best": "when  are gentle you shall have one too and not till then",
+   "fitness": 0.975,
+   "mismatches": [
+    {
+     "wrong": "",
+     "right": "you",
+     "dist": 3,
+     "wrong_is_word": false
+    }
+   ],
+   "class": "one_word_nonword"
+  },
+  {
+   "block": "B",
+   "run_id": "B|single36_D|s1.0|066",
+   "arm": "D",
+   "target": 36,
+   "best": "if  knew how much they do to import you would make haste",
+   "fitness": 0.97458,
+   "mismatches": [
+    {
+     "wrong": "",
+     "right": "you",
+     "dist": 3,
+     "wrong_is_word": false
+    }
+   ],
+   "class": "one_word_nonword"
+  },
+  {
+   "block": "B",
+   "run_id": "B|single84_D|s1.0|066",
+   "arm": "D",
+   "target": 84,
+   "best": "ay you need not to stop your nose sir i spake but by a metaphor",
+   "fitness": 0.95885,
+   "mismatches": [
+    {
+     "wrong": "ay",
+     "right": "nay",
+     "dist": 1,
+     "wrong_is_word": true,
+     "step_fates": {
+      "word": 1.0
+     }
+    }
+   ],
+   "class": "one_word_valid"
+  },
+  {
+   "block": "B",
+   "run_id": "B|single16_none|s1.0|067",
+   "arm": "none",
+   "target": 16,
+   "best": "hen you are gentle you when have one too and not till then",
+   "fitness": 0.91667,
+   "mismatches": [
+    {
+     "wrong": "hen",
+     "right": "when",
+     "dist": 1,
+     "wrong_is_word": true
+    },
+    {
+     "wrong": "when",
+     "right": "shall",
+     "dist": 4,
+     "wrong_is_word": true
+    }
+   ],
+   "class": "several_words"
+  },
+  {
+   "block": "B",
+   "run_id": "B|single36_none|s1.0|067",
+   "arm": "none",
+   "target": 36,
+   "best": "if you knew how much they do to import do  would make haste",
+   "fitness": 0.98305,
+   "class": "misaligned"
+  },
+  {
+   "block": "B",
+   "run_id": "B|single84_D|s1.0|067",
+   "arm": "D",
+   "target": 84,
+   "best": "nay you need not to stop your nose but i spake sir by a metaphor",
+   "fitness": 0.95312,
+   "mismatches": [
+    {
+     "wrong": "but",
+     "right": "sir",
+     "dist": 3,
+     "wrong_is_word": true,
+     "step_fates": {
+      "word": 0.667,
+      "nonword_kept": 0.333
+     }
+    },
+    {
+     "wrong": "sir",
+     "right": "but",
+     "dist": 3,
+     "wrong_is_word": true,
+     "step_fates": {
+      "word": 0.333,
+      "nonword_kept": 0.667
+     }
+    }
+   ],
+   "class": "several_words"
+  },
+  {
+   "block": "B",
+   "run_id": "B|single0_none|s1.0|068",
+   "arm": "none",
+   "target": 0,
+   "best": "might you not know she would do has she  as done by sending me a letter",
+   "fitness": 0.98592,
+   "class": "misaligned"
+  },
+  {
+   "block": "B",
+   "run_id": "B|single36_D|s1.0|068",
+   "arm": "D",
+   "target": 36,
+   "best": "if o knew how much they do to import you  o make haste",
+   "fitness": 0.90749,
+   "class": "misaligned"
+  },
+  {
+   "block": "B",
+   "run_id": "B|single36_none|s1.0|068",
+   "arm": "none",
+   "target": 36,
+   "best": "if you knew how much they do to import  would make haste",
+   "fitness": 0.97458,
+   "mismatches": [
+    {
+     "wrong": "",
+     "right": "you",
+     "dist": 3,
+     "wrong_is_word": false
+    }
+   ],
+   "class": "one_word_nonword"
+  },
+  {
+   "block": "B",
+   "run_id": "B|single84_none|s1.0|068",
+   "arm": "none",
+   "target": 84,
+   "best": "nay you need not to stop your nose but i spake by  sir a metaphor",
+   "fitness": 0.93846,
+   "class": "misaligned"
+  },
+  {
+   "block": "B",
+   "run_id": "B|single0_D|s1.0|068",
+   "arm": "D",
+   "target": 0,
+   "best": "might you not know she would do has she  as done by sending me a letter",
+   "fitness": 0.98592,
+   "class": "misaligned"
+  },
+  {
+   "block": "B",
+   "run_id": "B|single0_none|s1.0|069",
+   "arm": "none",
+   "target": 0,
+   "best": "might you not know she would do has she  as done by sending me a letter",
+   "fitness": 0.98592,
+   "class": "misaligned"
+  },
+  {
+   "block": "B",
+   "run_id": "B|single36_none|s1.0|069",
+   "arm": "none",
+   "target": 36,
+   "best": "if  knew how much they do to import you would make haste",
+   "fitness": 0.97458,
+   "mismatches": [
+    {
+     "wrong": "",
+     "right": "you",
+     "dist": 3,
+     "wrong_is_word": false
+    }
+   ],
+   "class": "one_word_nonword"
+  },
+  {
+   "block": "B",
+   "run_id": "B|single16_none|s1.0|069",
+   "arm": "none",
+   "target": 16,
+   "best": "when you too gentle you shall have one and are not till then",
+   "fitness": 0.93333,
+   "mismatches": [
+    {
+     "wrong": "too",
+     "right": "are",
+     "dist": 3,
+     "wrong_is_word": true
+    },
+    {
+     "wrong": "and",
+     "right": "too",
+     "dist": 3,
+     "wrong_is_word": true
+    },
+    {
+     "wrong": "are",
+     "right": "and",
+     "dist": 2,
+     "wrong_is_word": true
+    }
+   ],
+   "class": "several_words"
+  },
+  {
+   "block": "B",
+   "run_id": "B|single84_none|s1.0|069",
+   "arm": "none",
+   "target": 84,
+   "best": "you need not to stop your nose sir i spake but by a metaphor",
+   "fitness": 0.93542,
+   "class": "misaligned"
+  },
+  {
+   "block": "B",
+   "run_id": "B|single36_D|s1.0|069",
+   "arm": "D",
+   "target": 36,
+   "best": "if do knew how much they do to import you would make haste",
+   "fitness": 0.98305,
+   "mismatches": [
+    {
+     "wrong": "do",
+     "right": "you",
+     "dist": 2,
+     "wrong_is_word": true,
+     "step_fates": {
+      "nonword_kept": 0.5,
+      "word": 0.5
+     }
+    }
+   ],
+   "class": "one_word_valid"
+  },
+  {
+   "block": "B",
+   "run_id": "B|single84_D|s1.0|069",
+   "arm": "D",
+   "target": 84,
+   "best": "ay you need not to stop your nose sir i spake but by a metaphor",
+   "fitness": 0.95885,
+   "mismatches": [
+    {
+     "wrong": "ay",
+     "right": "nay",
+     "dist": 1,
+     "wrong_is_word": true,
+     "step_fates": {
+      "word": 1.0
+     }
+    }
+   ],
+   "class": "one_word_valid"
+  },
+  {
+   "block": "B",
+   "run_id": "B|single0_none|s1.0|070",
+   "arm": "none",
+   "target": 0,
+   "best": "ight  by  know she would do as she has done   s not g me a letter",
+   "fitness": 0.80714,
+   "class": "misaligned"
+  },
+  {
+   "block": "B",
+   "run_id": "B|single36_none|s1.0|070",
+   "arm": "none",
+   "target": 36,
+   "best": "if do knew how much they do to import you would make haste",
+   "fitness": 0.98305,
+   "mismatches": [
+    {
+     "wrong": "do",
+     "right": "you",
+     "dist": 2,
+     "wrong_is_word": true
+    }
+   ],
+   "class": "one_word_valid"
+  },
+  {
+   "block": "B",
+   "run_id": "B|single36_D|s1.0|070",
+   "arm": "D",
+   "target": 36,
+   "best": "if you knew how much they do to import to would make haste",
+   "fitness": 0.98305,
+   "mismatches": [
+    {
+     "wrong": "to",
+     "right": "you",
+     "dist": 2,
+     "wrong_is_word": true,
+     "step_fates": {
+      "nonword_kept": 0.5,
+      "word": 0.5
+     }
+    }
+   ],
+   "class": "one_word_valid"
+  },
+  {
+   "block": "B",
+   "run_id": "B|single13_none|s1.0|071",
+   "arm": "none",
+   "target": 13,
+   "best": "first i would have you note this is man honourable  an",
+   "fitness": 0.98148,
+   "class": "misaligned"
+  },
+  {
+   "block": "B",
+   "run_id": "B|single84_D|s1.0|070",
+   "arm": "D",
+   "target": 84,
+   "best": "nay your need not to stop you  nose sir i spake but by a metaphor",
+   "fitness": 0.98462,
+   "class": "misaligned"
+  },
+  {
+   "block": "B",
+   "run_id": "B|single0_none|s1.0|071",
+   "arm": "none",
+   "target": 0,
+   "best": "might   not know she you d do as she has done by sending me a letter",
+   "fitness": 0.93095,
+   "class": "misaligned"
+  },
+  {
+   "block": "B",
+   "run_id": "B|single36_D|s1.0|071",
+   "arm": "D",
+   "target": 36,
+   "best": "if do knew how much they  to import you would make haste",
+   "fitness": 0.9661,
+   "mismatches": [
+    {
+     "wrong": "do",
+     "right": "you",
+     "dist": 2,
+     "wrong_is_word": true,
+     "step_fates": {
+      "nonword_kept": 0.5,
+      "word": 0.5
+     }
+    },
+    {
+     "wrong": "",
+     "right": "do",
+     "dist": 2,
+     "wrong_is_word": false
+    }
+   ],
+   "class": "several_words"
+  },
+  {
+   "block": "B",
+   "run_id": "B|single84_D|s1.0|071",
+   "arm": "D",
+   "target": 84,
+   "best": "ay you need not to stop your nose sir i spake but by a metaphor",
+   "fitness": 0.95885,
+   "mismatches": [
+    {
+     "wrong": "ay",
+     "right": "nay",
+     "dist": 1,
+     "wrong_is_word": true,
+     "step_fates": {
+      "word": 1.0
+     }
+    }
+   ],
+   "class": "one_word_valid"
+  },
+  {
+   "block": "B",
+   "run_id": "B|single13_none|s1.0|072",
+   "arm": "none",
+   "target": 13,
+   "best": "first i would have you note this is man honourable  an",
+   "fitness": 0.98148,
+   "class": "misaligned"
+  },
+  {
+   "block": "B",
+   "run_id": "B|single36_D|s1.0|072",
+   "arm": "D",
+   "target": 36,
+   "best": "if you knew how much they  to import do would make haste",
+   "fitness": 0.9661,
+   "mismatches": [
+    {
+     "wrong": "",
+     "right": "do",
+     "dist": 2,
+     "wrong_is_word": false
+    },
+    {
+     "wrong": "do",
+     "right": "you",
+     "dist": 2,
+     "wrong_is_word": true,
+     "step_fates": {
+      "nonword_kept": 0.5,
+      "word": 0.5
+     }
+    }
+   ],
+   "class": "several_words"
+  },
+  {
+   "block": "B",
+   "run_id": "B|single0_none|s1.0|072",
+   "arm": "none",
+   "target": 0,
+   "best": "might you not know  would do as she has done by sendig me a letter",
+   "fitness": 0.9381,
+   "mismatches": [
+    {
+     "wrong": "",
+     "right": "she",
+     "dist": 3,
+     "wrong_is_word": false
+    },
+    {
+     "wrong": "sendig",
+     "right": "sending",
+     "dist": 1,
+     "wrong_is_word": false
+    }
+   ],
+   "class": "several_words"
+  },
+  {
+   "block": "B",
+   "run_id": "B|single13_D|s1.0|072",
+   "arm": "D",
+   "target": 13,
+   "best": "first i would have you note this is man honourable  an",
+   "fitness": 0.98148,
+   "class": "misaligned"
+  },
+  {
+   "block": "B",
+   "run_id": "B|single0_none|s1.0|073",
+   "arm": "none",
+   "target": 0,
+   "best": "might you not know   would do as she has done by sending me a letter",
+   "fitness": 0.97857,
+   "class": "misaligned"
+  },
+  {
+   "block": "B",
+   "run_id": "B|single16_none|s1.0|073",
+   "arm": "none",
+   "target": 16,
+   "best": "when you are gentle too shall have one too and not till then",
+   "fitness": 0.98333,
+   "mismatches": [
+    {
+     "wrong": "too",
+     "right": "you",
+     "dist": 2,
+     "wrong_is_word": true
+    }
+   ],
+   "class": "one_word_valid"
+  },
+  {
+   "block": "B",
+   "run_id": "B|single36_none|s1.0|073",
+   "arm": "none",
+   "target": 36,
+   "best": "if you knew do much they  to import how would make haste",
+   "fitness": 0.94915,
+   "mismatches": [
+    {
+     "wrong": "do",
+     "right": "how",
+     "dist": 2,
+     "wrong_is_word": true
+    },
+    {
+     "wrong": "",
+     "right": "do",
+     "dist": 2,
+     "wrong_is_word": false
+    },
+    {
+     "wrong": "how",
+     "right": "you",
+     "dist": 2,
+     "wrong_is_word": true
+    }
+   ],
+   "class": "several_words"
+  },
+  {
+   "block": "B",
+   "run_id": "B|single0_none|s1.0|074",
+   "arm": "none",
+   "target": 0,
+   "best": "mght you not know she would do as she has done by sending me a letter",
+   "fitness": 0.95952,
+   "mismatches": [
+    {
+     "wrong": "mght",
+     "right": "might",
+     "dist": 1,
+     "wrong_is_word": false
+    }
+   ],
+   "class": "one_word_nonword"
+  },
+  {
+   "block": "B",
+   "run_id": "B|single84_none|s1.0|074",
+   "arm": "none",
+   "target": 84,
+   "best": "nay you need not to stop your nose but i spake sir by a metaphor",
+   "fitness": 0.95312,
+   "mismatches": [
+    {
+     "wrong": "but",
+     "right": "sir",
+     "dist": 3,
+     "wrong_is_word": true
+    },
+    {
+     "wrong": "sir",
+     "right": "but",
+     "dist": 3,
+     "wrong_is_word": true
+    }
+   ],
+   "class": "several_words"
+  },
+  {
+   "block": "B",
+   "run_id": "B|single36_D|s1.0|074",
+   "arm": "D",
+   "target": 36,
+   "best": "if how knew  much they do to import you would make haste",
+   "fitness": 0.95763,
+   "mismatches": [
+    {
+     "wrong": "how",
+     "right": "you",
+     "dist": 2,
+     "wrong_is_word": true,
+     "step_fates": {
+      "word": 0.5,
+      "nonword_kept": 0.5
+     }
+    },
+    {
+     "wrong": "",
+     "right": "how",
+     "dist": 3,
+     "wrong_is_word": false
+    }
+   ],
+   "class": "several_words"
+  },
+  {
+   "block": "B",
+   "run_id": "B|single13_none|s1.0|075",
+   "arm": "none",
+   "target": 13,
+   "best": "irst i would have you note this is an honourable man",
+   "fitness": 0.94511,
+   "mismatches": [
+    {
+     "wrong": "irst",
+     "right": "first",
+     "dist": 1,
+     "wrong_is_word": false
+    }
+   ],
+   "class": "one_word_nonword"
+  },
+  {
+   "block": "B",
+   "run_id": "B|single36_none|s1.0|075",
+   "arm": "none",
+   "target": 36,
+   "best": " you knew how much they do to import if would make haste",
+   "fitness": 0.95763,
+   "mismatches": [
+    {
+     "wrong": "",
+     "right": "if",
+     "dist": 2,
+     "wrong_is_word": false
+    },
+    {
+     "wrong": "if",
+     "right": "you",
+     "dist": 3,
+     "wrong_is_word": true
+    }
+   ],
+   "class": "several_words"
+  },
+  {
+   "block": "B",
+   "run_id": "B|single0_D|s1.0|075",
+   "arm": "D",
+   "target": 0,
+   "best": "might you not know she would done as she has do   by sending me a letter",
+   "fitness": 0.97222,
+   "class": "misaligned"
+  },
+  {
+   "block": "B",
+   "run_id": "B|single36_D|s1.0|076",
+   "arm": "D",
+   "target": 36,
+   "best": "if you to knew how much they do    import you would make haste",
+   "fitness": 0.95968,
+   "class": "misaligned"
+  },
+  {
+   "block": "B",
+   "run_id": "B|single16_D|s1.0|076",
+   "arm": "D",
+   "target": 16,
+   "best": "when you are gentle too shall have one too and not till then",
+   "fitness": 0.98333,
+   "mismatches": [
+    {
+     "wrong": "too",
+     "right": "you",
+     "dist": 2,
+     "wrong_is_word": true,
+     "step_fates": {
+      "nonword_kept": 1.0
+     }
+    }
+   ],
+   "class": "one_word_valid"
+  },
+  {
+   "block": "B",
+   "run_id": "B|single13_none|s1.0|077",
+   "arm": "none",
+   "target": 13,
+   "best": "irst i would have you note this is an honourable man",
+   "fitness": 0.94511,
+   "mismatches": [
+    {
+     "wrong": "irst",
+     "right": "first",
+     "dist": 1,
+     "wrong_is_word": false
+    }
+   ],
+   "class": "one_word_nonword"
+  },
+  {
+   "block": "B",
+   "run_id": "B|single0_none|s1.0|077",
+   "arm": "none",
+   "target": 0,
+   "best": "might you not know she would do has she  as done by sending me a letter",
+   "fitness": 0.98592,
+   "class": "misaligned"
+  },
+  {
+   "block": "B",
+   "run_id": "B|single36_none|s1.0|077",
+   "arm": "none",
+   "target": 36,
+   "best": "if  knew how much they do to import you would make haste",
+   "fitness": 0.97458,
+   "mismatches": [
+    {
+     "wrong": "",
+     "right": "you",
+     "dist": 3,
+     "wrong_is_word": false
+    }
+   ],
+   "class": "one_word_nonword"
+  },
+  {
+   "block": "B",
+   "run_id": "B|single36_D|s1.0|077",
+   "arm": "D",
+   "target": 36,
+   "best": "if you knew how much they do to import  would make haste",
+   "fitness": 0.97458,
+   "mismatches": [
+    {
+     "wrong": "",
+     "right": "you",
+     "dist": 3,
+     "wrong_is_word": false
+    }
+   ],
+   "class": "one_word_nonword"
+  },
+  {
+   "block": "B",
+   "run_id": "B|single16_none|s1.0|078",
+   "arm": "none",
+   "target": 16,
+   "best": "when   are gentle you shall have one too and not till then",
+   "fitness": 0.975,
+   "class": "misaligned"
+  },
+  {
+   "block": "B",
+   "run_id": "B|single13_none|s1.0|079",
+   "arm": "none",
+   "target": 13,
+   "best": "irst i would have you note this is an honourable man",
+   "fitness": 0.94511,
+   "mismatches": [
+    {
+     "wrong": "irst",
+     "right": "first",
+     "dist": 1,
+     "wrong_is_word": false
+    }
+   ],
+   "class": "one_word_nonword"
+  },
+  {
+   "block": "B",
+   "run_id": "B|single36_none|s1.0|079",
+   "arm": "none",
+   "target": 36,
+   "best": "if you knew how much they do  import to would make haste",
+   "fitness": 0.9661,
+   "mismatches": [
+    {
+     "wrong": "",
+     "right": "to",
+     "dist": 2,
+     "wrong_is_word": false
+    },
+    {
+     "wrong": "to",
+     "right": "you",
+     "dist": 2,
+     "wrong_is_word": true
+    }
+   ],
+   "class": "several_words"
+  },
+  {
+   "block": "B",
+   "run_id": "B|single84_D|s1.0|079",
+   "arm": "D",
+   "target": 84,
+   "best": "nay your need not to stop you nose sir i a but by a me spake",
+   "fitness": 0.88073,
+   "class": "misaligned"
+  },
+  {
+   "block": "B",
+   "run_id": "B|single0_D|s1.0|079",
+   "arm": "D",
+   "target": 0,
+   "best": "might you not know she would do as  has done by sending me a letter",
+   "fitness": 0.97857,
+   "mismatches": [
+    {
+     "wrong": "",
+     "right": "she",
+     "dist": 3,
+     "wrong_is_word": false
+    }
+   ],
+   "class": "one_word_nonword"
+  }
+ ],
+ "summary": {
+  "B|none": {
+   "misaligned": 58.0,
+   "one_word_nonword": 37.0,
+   "wrong_word_dist_3": 48.0,
+   "wrong_is_nonword": 56.0,
+   "several_words": 28.0,
+   "wrong_word_dist_2": 40.0,
+   "wrong_is_word": 58.0,
+   "one_word_valid": 11.0,
+   "wrong_word_dist_1": 26.0
+  },
+  "B|D": {
+   "one_word_valid": 23.0,
+   "wrong_word_dist_2": 38.0,
+   "wrong_is_word": 70.0,
+   "stepfate_nonword_kept": 31.341000000000005,
+   "misaligned": 63.0,
+   "wrong_word_dist_1": 13.0,
+   "stepfate_word": 33.940000000000005,
+   "one_word_nonword": 31.0,
+   "wrong_word_dist_3": 62.0,
+   "wrong_is_nonword": 43.0,
+   "several_words": 22.0,
+   "stepfate_other_word": 3.9139999999999997,
+   "stepfate_back_to_wrong": 0.806
+  }
+ }
+}

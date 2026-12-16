@@ -1,0 +1,81 @@
+run_id,arm,mutation_scalar,use_ecm,selection,corrector,dict_fraction,dict_draw,dict_words,seed_run_id,seed,generations_run,final_peaks_colonized,per_peak_convergence,colonization_source,offspring_total,offspring_changed_by_corrector,offspring_with_eligible_nonword,seconds
+usspell_s0.5_ecm0_top_fitness_vc200_sl10_01,a6_usspell,0.5,0,niche,dictionary,,,110825,s0.5_ecm0_top_fitness_vc200_sl10_01,519564556,500,1,"{""3"": 481}","{""3"": ""valley""}",1246760,,,30.5
+usspell_s0.5_ecm0_top_fitness_vc200_sl10_00,a6_usspell,0.5,0,niche,dictionary,,,110825,s0.5_ecm0_top_fitness_vc200_sl10_00,1654239700,500,0,{},{},1246760,,,31.3
+usspell_s1.0_ecm0_top_fitness_vc200_sl10_02,a6_usspell,1.0,0,niche,dictionary,,,110825,s1.0_ecm0_top_fitness_vc200_sl10_02,31739773,500,1,"{""2"": 305}","{""2"": ""valley""}",1246760,,,37.6
+usspell_s1.0_ecm0_top_fitness_vc200_sl10_01,a6_usspell,1.0,0,niche,dictionary,,,110825,s1.0_ecm0_top_fitness_vc200_sl10_01,1452574005,500,1,"{""2"": 383}","{""2"": ""valley""}",1246760,,,38.1
+usspell_s1.0_ecm0_top_fitness_vc200_sl10_00,a6_usspell,1.0,0,niche,dictionary,,,110825,s1.0_ecm0_top_fitness_vc200_sl10_00,2798237039,500,1,"{""2"": 222}","{""2"": ""valley""}",1246760,,,38.3
+usspell_s0.5_ecm0_top_fitness_vc200_sl10_02,a6_usspell,0.5,0,niche,dictionary,,,110825,s0.5_ecm0_top_fitness_vc200_sl10_02,3363640312,500,0,{},{},1246760,,,31.1
+usspell_s0.5_ecm0_top_fitness_vc200_sl10_03,a6_usspell,0.5,0,niche,dictionary,,,110825,s0.5_ecm0_top_fitness_vc200_sl10_03,3746591540,500,0,{},{},1246760,,,31.1
+usspell_s1.0_ecm0_top_fitness_vc200_sl10_03,a6_usspell,1.0,0,niche,dictionary,,,110825,s1.0_ecm0_top_fitness_vc200_sl10_03,1859246334,500,0,{},{},1246760,,,37.1
+usspell_s0.5_ecm1_top_fitness_vc200_sl10_01,a6_usspell,0.5,1,niche,dictionary,,,110825,s0.5_ecm1_top_fitness_vc200_sl10_01,3999235960,500,1,"{""2"": 155}","{""2"": ""valley""}",1246760,,,87.6
+usspell_s0.5_ecm1_top_fitness_vc200_sl10_00,a6_usspell,0.5,1,niche,dictionary,,,110825,s0.5_ecm1_top_fitness_vc200_sl10_00,2802372092,500,1,"{""1"": 358}","{""1"": ""in_situ""}",1246760,,,91.6
+usspell_s0.5_ecm1_top_fitness_vc200_sl10_02,a6_usspell,0.5,1,niche,dictionary,,,110825,s0.5_ecm1_top_fitness_vc200_sl10_02,456617161,500,1,"{""1"": 345}","{""1"": ""in_situ""}",1246760,,,97.4
+usspell_s1.0_ecm0_top_fitness_vc200_sl10_04,a6_usspell,1.0,0,niche,dictionary,,,110825,s1.0_ecm0_top_fitness_vc200_sl10_04,1185278457,500,0,{},{},1246760,,,34.6
+usspell_s0.5_ecm0_top_fitness_vc200_sl10_04,a6_usspell,0.5,0,niche,dictionary,,,110825,s0.5_ecm0_top_fitness_vc200_sl10_04,597154218,500,1,"{""2"": 190}","{""2"": ""valley""}",1246760,,,32.3
+usspell_s1.0_ecm0_top_fitness_vc200_sl10_05,a6_usspell,1.0,0,niche,dictionary,,,110825,s1.0_ecm0_top_fitness_vc200_sl10_05,2568755484,500,1,"{""2"": 236}","{""2"": ""valley""}",1246760,,,40.7
+usspell_s0.5_ecm1_top_fitness_vc200_sl10_03,a6_usspell,0.5,1,niche,dictionary,,,110825,s0.5_ecm1_top_fitness_vc200_sl10_03,3795121732,500,1,"{""0"": 294}","{""0"": ""valley""}",1246760,,,105.5
+usspell_s0.5_ecm0_top_fitness_vc200_sl10_05,a6_usspell,0.5,0,niche,dictionary,,,110825,s0.5_ecm0_top_fitness_vc200_sl10_05,2840003069,500,1,"{""2"": 201}","{""2"": ""valley""}",1246760,,,35.8
+usspell_s1.0_ecm1_top_fitness_vc200_sl10_02,a6_usspell,1.0,1,niche,dictionary,,,110825,s1.0_ecm1_top_fitness_vc200_sl10_02,2630884489,500,1,"{""2"": 306}","{""2"": ""valley""}",1246760,,,161.7
+usspell_s0.5_ecm1_top_fitness_vc200_sl10_04,a6_usspell,0.5,1,niche,dictionary,,,110825,s0.5_ecm1_top_fitness_vc200_sl10_04,4124115284,500,1,"{""2"": 132}","{""2"": ""valley""}",1246760,,,99.9
+usspell_s1.0_ecm1_top_fitness_vc200_sl10_00,a6_usspell,1.0,1,niche,dictionary,,,110825,s1.0_ecm1_top_fitness_vc200_sl10_00,1539021094,500,1,"{""2"": 169}","{""2"": ""valley""}",1246760,,,181.0
+usspell_s1.0_ecm0_top_fitness_vc200_sl10_06,a6_usspell,1.0,0,niche,dictionary,,,110825,s1.0_ecm0_top_fitness_vc200_sl10_06,393423154,500,1,"{""2"": 326}","{""2"": ""in_situ""}",1246760,,,39.5
+usspell_s1.0_ecm1_top_fitness_vc200_sl10_01,a6_usspell,1.0,1,niche,dictionary,,,110825,s1.0_ecm1_top_fitness_vc200_sl10_01,2054898212,500,2,"{""2"": 185, ""1"": 475}","{""2"": ""valley"", ""1"": ""in_situ""}",1246760,,,193.4
+usspell_s0.5_ecm0_top_fitness_vc200_sl10_06,a6_usspell,0.5,0,niche,dictionary,,,110825,s0.5_ecm0_top_fitness_vc200_sl10_06,3437059578,500,0,{},{},1246760,,,32.0
+usspell_s0.5_ecm1_top_fitness_vc200_sl10_05,a6_usspell,0.5,1,niche,dictionary,,,110825,s0.5_ecm1_top_fitness_vc200_sl10_05,2683555097,500,1,"{""2"": 137}","{""2"": ""valley""}",1246760,,,105.2
+usspell_s1.0_ecm1_top_fitness_vc200_sl10_03,a6_usspell,1.0,1,niche,dictionary,,,110825,s1.0_ecm1_top_fitness_vc200_sl10_03,3347769623,500,0,{},{},1246760,,,183.5
+usspell_s1.0_ecm0_top_fitness_vc200_sl10_07,a6_usspell,1.0,0,niche,dictionary,,,110825,s1.0_ecm0_top_fitness_vc200_sl10_07,2192311881,500,0,{},{},1246760,,,38.0
+usspell_s1.0_ecm1_top_fitness_vc200_sl10_04,a6_usspell,1.0,1,niche,dictionary,,,110825,s1.0_ecm1_top_fitness_vc200_sl10_04,791103370,500,1,"{""2"": 213}","{""2"": ""valley""}",1246760,,,161.6
+usspell_s0.5_ecm0_top_fitness_vc200_sl10_07,a6_usspell,0.5,0,niche,dictionary,,,110825,s0.5_ecm0_top_fitness_vc200_sl10_07,1455119870,500,1,"{""2"": 209}","{""2"": ""valley""}",1246760,,,35.0
+usspell_s1.0_ecm0_top_fitness_vc200_sl10_08,a6_usspell,1.0,0,niche,dictionary,,,110825,s1.0_ecm0_top_fitness_vc200_sl10_08,346485725,500,1,"{""2"": 241}","{""2"": ""valley""}",1246760,,,41.0
+usspell_s0.5_ecm0_top_fitness_vc200_sl10_08,a6_usspell,0.5,0,niche,dictionary,,,110825,s0.5_ecm0_top_fitness_vc200_sl10_08,2619657086,500,0,{},{},1246760,,,32.5
+usspell_s0.5_ecm1_top_fitness_vc200_sl10_06,a6_usspell,0.5,1,niche,dictionary,,,110825,s0.5_ecm1_top_fitness_vc200_sl10_06,2436021044,500,2,"{""2"": 190, ""1"": 450}","{""2"": ""in_situ"", ""1"": ""in_situ""}",1246760,,,103.4
+usspell_s1.0_ecm0_top_fitness_vc200_sl10_09,a6_usspell,1.0,0,niche,dictionary,,,110825,s1.0_ecm0_top_fitness_vc200_sl10_09,1103451904,500,0,{},{},1246760,,,38.8
+usspell_s1.0_ecm1_top_fitness_vc200_sl10_05,a6_usspell,1.0,1,niche,dictionary,,,110825,s1.0_ecm1_top_fitness_vc200_sl10_05,3803136540,500,0,{},{},1246760,,,181.1
+usspell_s0.5_ecm0_top_fitness_vc200_sl10_09,a6_usspell,0.5,0,niche,dictionary,,,110825,s0.5_ecm0_top_fitness_vc200_sl10_09,2746049199,500,1,"{""2"": 216}","{""2"": ""valley""}",1246760,,,33.6
+usspell_s0.5_ecm1_top_fitness_vc200_sl10_07,a6_usspell,0.5,1,niche,dictionary,,,110825,s0.5_ecm1_top_fitness_vc200_sl10_07,2847260397,500,0,{},{},1246760,,,102.5
+usspell_s1.0_ecm0_top_fitness_vc200_sl10_10,a6_usspell,1.0,0,niche,dictionary,,,110825,s1.0_ecm0_top_fitness_vc200_sl10_10,827647212,500,0,{},{},1246760,,,35.5
+usspell_s0.5_ecm1_top_fitness_vc200_sl10_08,a6_usspell,0.5,1,niche,dictionary,,,110825,s0.5_ecm1_top_fitness_vc200_sl10_08,2850642634,500,2,"{""1"": 160, ""3"": 399}","{""1"": ""valley"", ""3"": ""in_situ""}",1246760,,,94.3
+usspell_s0.5_ecm0_top_fitness_vc200_sl10_10,a6_usspell,0.5,0,niche,dictionary,,,110825,s0.5_ecm0_top_fitness_vc200_sl10_10,15864701,500,1,"{""1"": 380}","{""1"": ""valley""}",1246760,,,31.2
+usspell_s1.0_ecm0_top_fitness_vc200_sl10_11,a6_usspell,1.0,0,niche,dictionary,,,110825,s1.0_ecm0_top_fitness_vc200_sl10_11,3838297667,500,0,{},{},1246760,,,36.6
+usspell_s1.0_ecm1_top_fitness_vc200_sl10_06,a6_usspell,1.0,1,niche,dictionary,,,110825,s1.0_ecm1_top_fitness_vc200_sl10_06,2067144928,500,2,"{""1"": 107, ""3"": 435}","{""1"": ""in_situ"", ""3"": ""in_situ""}",1246760,,,204.7
+usspell_s0.5_ecm0_top_fitness_vc200_sl10_11,a6_usspell,0.5,0,niche,dictionary,,,110825,s0.5_ecm0_top_fitness_vc200_sl10_11,1202037139,500,1,"{""2"": 148}","{""2"": ""valley""}",1246760,,,32.2
+usspell_s0.5_ecm1_top_fitness_vc200_sl10_09,a6_usspell,0.5,1,niche,dictionary,,,110825,s0.5_ecm1_top_fitness_vc200_sl10_09,2398627918,500,0,{},{},1246760,,,99.1
+usspell_s0.5_ecm1_top_fitness_vc200_sl10_10,a6_usspell,0.5,1,niche,dictionary,,,110825,s0.5_ecm1_top_fitness_vc200_sl10_10,3041847452,500,1,"{""2"": 140}","{""2"": ""in_situ""}",1246760,,,86.1
+usspell_s1.0_ecm1_top_fitness_vc200_sl10_08,a6_usspell,1.0,1,niche,dictionary,,,110825,s1.0_ecm1_top_fitness_vc200_sl10_08,3705529109,500,2,"{""2"": 204, ""4"": 462}","{""2"": ""valley"", ""4"": ""in_situ""}",1246760,,,168.9
+usspell_s1.0_ecm1_top_fitness_vc200_sl10_07,a6_usspell,1.0,1,niche,dictionary,,,110825,s1.0_ecm1_top_fitness_vc200_sl10_07,867427826,500,2,"{""1"": 215, ""3"": 373}","{""1"": ""in_situ"", ""3"": ""in_situ""}",1246760,,,195.1
+usspell_s1.0_ecm0_top_fitness_vc200_sl10_12,a6_usspell,1.0,0,niche,dictionary,,,110825,s1.0_ecm0_top_fitness_vc200_sl10_12,3362797139,500,0,{},{},1246760,,,38.1
+usspell_s0.5_ecm0_top_fitness_vc200_sl10_12,a6_usspell,0.5,0,niche,dictionary,,,110825,s0.5_ecm0_top_fitness_vc200_sl10_12,2501022229,500,1,"{""2"": 157}","{""2"": ""valley""}",1246760,,,33.1
+usspell_s0.5_ecm1_top_fitness_vc200_sl10_11,a6_usspell,0.5,1,niche,dictionary,,,110825,s0.5_ecm1_top_fitness_vc200_sl10_11,2907932097,500,0,{},{},1246760,,,85.0
+usspell_s1.0_ecm0_top_fitness_vc200_sl10_13,a6_usspell,1.0,0,niche,dictionary,,,110825,s1.0_ecm0_top_fitness_vc200_sl10_13,612155240,500,1,"{""1"": 182}","{""1"": ""valley""}",1246760,,,35.1
+usspell_s0.5_ecm0_top_fitness_vc200_sl10_13,a6_usspell,0.5,0,niche,dictionary,,,110825,s0.5_ecm0_top_fitness_vc200_sl10_13,2523584842,500,1,"{""2"": 210}","{""2"": ""valley""}",1246760,,,32.6
+usspell_s1.0_ecm1_top_fitness_vc200_sl10_09,a6_usspell,1.0,1,niche,dictionary,,,110825,s1.0_ecm1_top_fitness_vc200_sl10_09,1531513205,500,2,"{""0"": 436, ""1"": 481}","{""0"": ""in_situ"", ""1"": ""in_situ""}",1246760,,,192.7
+usspell_s1.0_ecm1_top_fitness_vc200_sl10_10,a6_usspell,1.0,1,niche,dictionary,,,110825,s1.0_ecm1_top_fitness_vc200_sl10_10,4044639482,500,2,"{""2"": 188, ""1"": 453}","{""2"": ""in_situ"", ""1"": ""in_situ""}",1246760,,,168.4
+usspell_s1.0_ecm0_top_fitness_vc200_sl10_14,a6_usspell,1.0,0,niche,dictionary,,,110825,s1.0_ecm0_top_fitness_vc200_sl10_14,199369372,500,0,{},{},1246760,,,37.2
+usspell_s0.5_ecm1_top_fitness_vc200_sl10_12,a6_usspell,0.5,1,niche,dictionary,,,110825,s0.5_ecm1_top_fitness_vc200_sl10_12,3050641335,500,1,"{""2"": 154}","{""2"": ""valley""}",1246760,,,83.2
+usspell_s0.5_ecm0_top_fitness_vc200_sl10_14,a6_usspell,0.5,0,niche,dictionary,,,110825,s0.5_ecm0_top_fitness_vc200_sl10_14,1718518017,500,0,{},{},1246760,,,28.2
+usspell_s0.5_ecm0_top_fitness_vc200_sl10_15,a6_usspell,0.5,0,niche,dictionary,,,110825,s0.5_ecm0_top_fitness_vc200_sl10_15,1288131866,500,1,"{""2"": 202}","{""2"": ""valley""}",1246760,,,32.2
+usspell_s1.0_ecm0_top_fitness_vc200_sl10_15,a6_usspell,1.0,0,niche,dictionary,,,110825,s1.0_ecm0_top_fitness_vc200_sl10_15,1524424374,500,2,"{""2"": 193, ""1"": 426}","{""2"": ""valley"", ""1"": ""in_situ""}",1246760,,,38.3
+usspell_s0.5_ecm1_top_fitness_vc200_sl10_13,a6_usspell,0.5,1,niche,dictionary,,,110825,s0.5_ecm1_top_fitness_vc200_sl10_13,2660308068,500,1,"{""1"": 498}","{""1"": ""in_situ""}",1246760,,,103.6
+usspell_s1.0_ecm1_top_fitness_vc200_sl10_11,a6_usspell,1.0,1,niche,dictionary,,,110825,s1.0_ecm1_top_fitness_vc200_sl10_11,2394270540,500,1,"{""1"": 112}","{""1"": ""valley""}",1246760,,,188.8
+usspell_s0.5_ecm1_top_fitness_vc200_sl10_14,a6_usspell,0.5,1,niche,dictionary,,,110825,s0.5_ecm1_top_fitness_vc200_sl10_14,4240007392,500,2,"{""2"": 203, ""4"": 371}","{""2"": ""valley"", ""4"": ""in_situ""}",1246760,,,85.9
+usspell_s1.0_ecm0_top_fitness_vc200_sl10_16,a6_usspell,1.0,0,niche,dictionary,,,110825,s1.0_ecm0_top_fitness_vc200_sl10_16,2352530293,500,1,"{""2"": 233}","{""2"": ""valley""}",1246760,,,38.1
+usspell_s0.5_ecm0_top_fitness_vc200_sl10_16,a6_usspell,0.5,0,niche,dictionary,,,110825,s0.5_ecm0_top_fitness_vc200_sl10_16,3219222497,500,1,"{""2"": 246}","{""2"": ""valley""}",1246760,,,32.2
+usspell_s1.0_ecm0_top_fitness_vc200_sl10_17,a6_usspell,1.0,0,niche,dictionary,,,110825,s1.0_ecm0_top_fitness_vc200_sl10_17,1252102648,500,0,{},{},1246760,,,33.6
+usspell_s1.0_ecm1_top_fitness_vc200_sl10_13,a6_usspell,1.0,1,niche,dictionary,,,110825,s1.0_ecm1_top_fitness_vc200_sl10_13,2105060248,500,1,"{""2"": 471}","{""2"": ""valley""}",1246760,,,162.8
+usspell_s1.0_ecm1_top_fitness_vc200_sl10_12,a6_usspell,1.0,1,niche,dictionary,,,110825,s1.0_ecm1_top_fitness_vc200_sl10_12,2443967394,500,1,"{""1"": 231}","{""1"": ""in_situ""}",1246760,,,187.1
+usspell_s0.5_ecm0_top_fitness_vc200_sl10_17,a6_usspell,0.5,0,niche,dictionary,,,110825,s0.5_ecm0_top_fitness_vc200_sl10_17,1337573619,500,1,"{""2"": 209}","{""2"": ""valley""}",1246760,,,32.6
+usspell_s0.5_ecm1_top_fitness_vc200_sl10_15,a6_usspell,0.5,1,niche,dictionary,,,110825,s0.5_ecm1_top_fitness_vc200_sl10_15,292693018,500,1,"{""2"": 410}","{""2"": ""in_situ""}",1246760,,,117.8
+usspell_s0.5_ecm1_top_fitness_vc200_sl10_16,a6_usspell,0.5,1,niche,dictionary,,,110825,s0.5_ecm1_top_fitness_vc200_sl10_16,3875048321,500,1,"{""2"": 132}","{""2"": ""in_situ""}",1246760,,,90.0
+usspell_s1.0_ecm0_top_fitness_vc200_sl10_18,a6_usspell,1.0,0,niche,dictionary,,,110825,s1.0_ecm0_top_fitness_vc200_sl10_18,2435340472,500,1,"{""2"": 301}","{""2"": ""valley""}",1246760,,,37.9
+usspell_s1.0_ecm1_top_fitness_vc200_sl10_14,a6_usspell,1.0,1,niche,dictionary,,,110825,s1.0_ecm1_top_fitness_vc200_sl10_14,816267067,500,1,"{""1"": 298}","{""1"": ""valley""}",1246760,,,184.2
+usspell_s0.5_ecm0_top_fitness_vc200_sl10_18,a6_usspell,0.5,0,niche,dictionary,,,110825,s0.5_ecm0_top_fitness_vc200_sl10_18,359973588,500,3,"{""2"": 252, ""1"": 426, ""3"": 467}","{""2"": ""valley"", ""1"": ""in_situ"", ""3"": ""in_situ""}",1246760,,,32.0
+usspell_s0.5_ecm1_top_fitness_vc200_sl10_17,a6_usspell,0.5,1,niche,dictionary,,,110825,s0.5_ecm1_top_fitness_vc200_sl10_17,126328559,500,1,"{""2"": 170}","{""2"": ""valley""}",1246760,,,82.6
+usspell_s1.0_ecm0_top_fitness_vc200_sl10_19,a6_usspell,1.0,0,niche,dictionary,,,110825,s1.0_ecm0_top_fitness_vc200_sl10_19,1534292923,500,1,"{""2"": 207}","{""2"": ""valley""}",1246760,,,35.9
+usspell_s0.5_ecm0_top_fitness_vc200_sl10_19,a6_usspell,0.5,0,niche,dictionary,,,110825,s0.5_ecm0_top_fitness_vc200_sl10_19,912516671,500,1,"{""2"": 171}","{""2"": ""in_situ""}",1246760,,,29.7
+usspell_s1.0_ecm1_top_fitness_vc200_sl10_15,a6_usspell,1.0,1,niche,dictionary,,,110825,s1.0_ecm1_top_fitness_vc200_sl10_15,1184671185,500,2,"{""2"": 191, ""1"": 312}","{""2"": ""valley"", ""1"": ""in_situ""}",1246760,,,182.0
+usspell_s0.5_ecm1_top_fitness_vc200_sl10_18,a6_usspell,0.5,1,niche,dictionary,,,110825,s0.5_ecm1_top_fitness_vc200_sl10_18,2803249724,500,1,"{""2"": 158}","{""2"": ""in_situ""}",1246760,,,78.6
+usspell_s1.0_ecm1_top_fitness_vc200_sl10_16,a6_usspell,1.0,1,niche,dictionary,,,110825,s1.0_ecm1_top_fitness_vc200_sl10_16,3847267777,500,2,"{""2"": 177, ""1"": 487}","{""2"": ""in_situ"", ""1"": ""in_situ""}",1246760,,,168.8
+usspell_s1.0_ecm1_top_fitness_vc200_sl10_17,a6_usspell,1.0,1,niche,dictionary,,,110825,s1.0_ecm1_top_fitness_vc200_sl10_17,1590391860,500,0,{},{},1246760,,,153.4
+usspell_s0.5_ecm1_top_fitness_vc200_sl10_19,a6_usspell,0.5,1,niche,dictionary,,,110825,s0.5_ecm1_top_fitness_vc200_sl10_19,4096689825,500,1,"{""2"": 185}","{""2"": ""in_situ""}",1246760,,,74.5
+usspell_s1.0_ecm1_top_fitness_vc200_sl10_18,a6_usspell,1.0,1,niche,dictionary,,,110825,s1.0_ecm1_top_fitness_vc200_sl10_18,947773996,500,0,{},{},1246760,,,139.5
+usspell_s1.0_ecm1_top_fitness_vc200_sl10_19,a6_usspell,1.0,1,niche,dictionary,,,110825,s1.0_ecm1_top_fitness_vc200_sl10_19,2123702648,500,1,"{""1"": 467}","{""1"": ""in_situ""}",1246760,,,156.4
