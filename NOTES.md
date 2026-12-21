@@ -30,6 +30,12 @@ folder.
   `stage1_baseline` (manifest plus its per-generation file, following the `v5`/`v6` precedent). The
   per-generation data for these runs are on OSF in `bfg_additional_data_2026-10.zip`.
 
+- **December 19, 2026: corrected single-peak baseline.** Added `data/stage1_baseline_nocollapse/`
+  (manifest, README, per-generation file) and `revision_RSOS_2026-12_iter7/baseline_rerun/` (rerun and
+  comparison scripts, validation output, rows of the 42 repeated runs, original and corrected Fig. S4).
+  `data/stage1_baseline/` is unchanged. README gained a paragraph and a table row, and CITATION.cff was
+  bumped to 2.0.2 for the next release. The public dev log stays at October, per the earlier decision.
+
 ## What was copied (current)
 
 - `README.md` — overview, rewritten to cover the multi-peak work and the export structure.

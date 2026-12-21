@@ -44,6 +44,7 @@ The experiments added for the Royal Society Open Science revision (December 2026
 | Codebook (dictionary) ablation | `analysis/analyze_dict_ablation.py` |
 | Fitness-gated correction | `analysis/analyze_gate.py` |
 | Single-peak baseline figure | `analysis/make_fig2_baseline.py` |
+| Single-peak baseline, corrected stopping rule (Fig. S4) | `revision_RSOS_2026-12_iter7/baseline_rerun/` |
 | Mutation-pool sensitivity check | `analysis/pool_sensitivity.py` (data in `data/pool_sensitivity/`) |
 | Session history and decisions | `docs/BFG_Dev_Log.md` |
 | Audit report | `docs/BFG_Audit_Jul9.md` |
@@ -85,6 +86,14 @@ https://doi.org/10.17605/OSF.IO/K2PH7 in two archives:
 
 Unzip both into the repository root so that the per-generation files sit alongside the summaries in
 `data/<experiment>/`.
+
+**Corrected single-peak baseline (December 2026).** The original baseline stopped a run whenever every
+retained replicator was the same sentence, even if that sentence was not a target (42 of 160 runs). That
+rule was removed and the 42 runs were repeated with their original seeds. Each reproduced its original
+trajectory exactly up to the earlier stop. The corrected data, which the supplement's Fig. S4 now uses,
+are in `data/stage1_baseline_nocollapse/` (per-generation file included). The original
+`data/stage1_baseline/` is kept unchanged. Scripts, validation output and both figure versions are in
+`revision_RSOS_2026-12_iter7/baseline_rerun/`.
 
 ---
 
